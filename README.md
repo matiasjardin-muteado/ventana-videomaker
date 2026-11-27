@@ -46,6 +46,11 @@ Guardá tus preferencias, aprendizajes y skills personales con la
 [guía de personalización y actualizaciones](docs/tu-agente.md). La guía también
 explica cómo traer mejoras de GitHub sin perder tus experimentos.
 
+¿Hiciste un video o descubriste una técnica que vale la pena compartir?
+Decile al agente «Compartí esto con el equipo». Podés dejar una muestra para
+mirar o proponer que se sume el material editable a la base.
+[Cómo compartir y revisar aportes](docs/compartir.md).
+
 La instalación y las descargas iniciales requieren conexión. Whisper trabaja
 en tu computadora y necesita una GPU compatible cuando generás una transcripción
 nueva. Los ejemplos incluyen sus tiempos. Consultá las condiciones de

@@ -32,5 +32,6 @@ español. La salida habitual es MP4 vertical de 1080 × 1920 a 30 fps.
 Guardá las preferencias y técnicas personales que la persona pida recordar en
 su área local. Cuando pida convertir una técnica en skill, usá el prefijo
 `local-` y la carpeta del agente activo, según
-[Personalización y actualizaciones](docs/tu-agente.md). Proponé las mejoras
-para toda la base mediante un pull request cuando la persona quiera compartirlas.
+[Personalización y actualizaciones](docs/tu-agente.md). Cuando te pidan compartir algo
+con el equipo, cargá `compartir-ventana`. Usá la
+[guía de aportes](docs/compartir.md) para orientar a quien recién empieza.

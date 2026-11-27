@@ -62,13 +62,11 @@ archivos ignorados.
 
 ## Compartir una mejora con el equipo
 
-Cuando una técnica ya funciona en una pieza, abrí una rama nueva desde
-`origin/main`, copiá solo los cambios que querés compartir y proponelos en
-GitHub con un pull request. Agregá el caso de uso y cómo revisarlo. Un criterio
-de marca o estructura repetible va en [presets](../presets/README.md);
-una pieza de escena reusable va en `src/componentes/` o `src/ilustraciones/`.
-Si partís de una skill personal, copiá solo lo que querés compartir a la
-carpeta de skills del equipo, con un nombre sin el prefijo `local-`.
+Cuando una técnica ya funciona en una pieza, podés decirle al agente
+«Sumá esto a la base del equipo». La [guía para compartir](compartir.md)
+explica qué pasa con los archivos y cómo se integra la propuesta. Un criterio
+de marca o estructura repetible va en [presets](../presets/README.md).
+Una pieza de escena reusable va en `src/componentes/` o `src/ilustraciones/`.
 
 Los cambios a las skills comunes parten de `.claude/skills/`. Ejecutá
 `npm run skills:sincronizar` y subí también su copia en `.agents/skills/`.

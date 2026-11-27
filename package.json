@@ -51,6 +51,7 @@
     "fotos": "node scripts/fotos/bajar.mjs",
     "recortes": "node scripts/fotos/recortar.mjs",
     "texturas": "node scripts/fotos/texturas.mjs",
-    "skills:sincronizar": "node scripts/skills/sincronizar.mjs"
+    "skills:sincronizar": "node scripts/skills/sincronizar.mjs",
+    "aporte:preparar": "node scripts/aportes/preparar.mjs"
   }
 }
