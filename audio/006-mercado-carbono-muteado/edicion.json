@@ -1,0 +1,39 @@
+{
+  "voz": "ElevenLabs · Matias — Argentine Customer Service",
+  "modelo": "Eleven Multilingual v2",
+  "ajustes": {
+    "speed": 1,
+    "stability": 0.5,
+    "similarity": 0.75,
+    "style": 0,
+    "speakerBoost": true
+  },
+  "tramos": [
+    {
+      "original": "public/005-mercado-carbono/voces/matias.wav",
+      "desde": 0,
+      "hasta": 53.06666666666667,
+      "inicio": 0,
+      "velocidad": 1
+    },
+    {
+      "original": "audio/006-mercado-carbono-muteado/original/cierre-matias.mp3",
+      "desde": 0.12,
+      "hasta": 8.3,
+      "inicio": 53.06666666666667,
+      "velocidad": 1
+    }
+  ],
+  "originalDescargado": "audio/006-mercado-carbono-muteado/original/cierre-matias.mp3",
+  "textoTTS": "Hoy el proyecto se debate en el Senado de la Nación Argentina. ¿Vos ya sabías que existía un mercado de carbono? Para más info, muteado punto com.",
+  "verificacion": "Whisper del cierre completo y del último tramo (6.2 s): coincide. Dominio unido para el subtítulo.",
+  "duracion": 62.4,
+  "volumen": {
+    "lufs": -18.8,
+    "pico": -3
+  },
+  "volumenCierre": {
+    "lufs": -18.7,
+    "pico": -3
+  }
+}

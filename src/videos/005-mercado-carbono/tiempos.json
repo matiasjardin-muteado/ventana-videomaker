@@ -1,0 +1,159 @@
+{
+  "voz": "Paulina (macOS), provisoria",
+  "fps": 30,
+  "duracion": 59.46666666666667,
+  "escenas": [
+    {
+      "id": "gancho",
+      "inicio": 0,
+      "segundos": 6.233333333333333,
+      "frames": 187,
+      "frases": [
+        {
+          "texto": "¿Quién compra una tonelada invisible?",
+          "inicio": 0.04,
+          "fin": 1.97
+        },
+        {
+          "texto": "Te explico en un minuto de qué se trata el proyecto de mercados de carbono.",
+          "inicio": 2.07,
+          "fin": 6.01
+        }
+      ]
+    },
+    {
+      "id": "huella",
+      "inicio": 6.233333333333333,
+      "segundos": 4.9,
+      "frames": 147,
+      "frases": [
+        {
+          "texto": "Producir y consumir genera gases de efecto invernadero: nuestra huella de carbono.",
+          "inicio": 0.1,
+          "fin": 4.699999999999999
+        }
+      ]
+    },
+    {
+      "id": "reducir",
+      "inicio": 11.133333333333333,
+      "segundos": 6.533333333333333,
+      "frames": 196,
+      "frases": [
+        {
+          "texto": "Primero, hay que reducir las emisiones.",
+          "inicio": 0.1,
+          "fin": 2.45
+        },
+        {
+          "texto": "Después, compensar parte de las que todavía no podemos evitar.",
+          "inicio": 2.5500000000000003,
+          "fin": 6.3100000000000005
+        }
+      ]
+    },
+    {
+      "id": "proyectos",
+      "inicio": 17.666666666666664,
+      "segundos": 7.133333333333334,
+      "frames": 214,
+      "frases": [
+        {
+          "texto": "¿Cómo? Con proyectos que evitan emisiones o capturan gases: bosques, suelos, residuos o energía limpia.",
+          "inicio": 0.1,
+          "fin": 6.909999999999999
+        }
+      ]
+    },
+    {
+      "id": "verificar",
+      "inicio": 24.799999999999997,
+      "segundos": 4.366666666666666,
+      "frames": 131,
+      "frases": [
+        {
+          "texto": "Un experto verifica los resultados y un estándar emite los créditos.",
+          "inicio": 0.1,
+          "fin": 4.1499999999999995
+        }
+      ]
+    },
+    {
+      "id": "credito",
+      "inicio": 29.166666666666664,
+      "segundos": 6.1,
+      "frames": 183,
+      "frases": [
+        {
+          "texto": "Cada crédito representa una tonelada de dióxido de carbono equivalente evitada, reducida o retirada.",
+          "inicio": 0.1,
+          "fin": 5.89
+        }
+      ]
+    },
+    {
+      "id": "compradores",
+      "inicio": 35.266666666666666,
+      "segundos": 8,
+      "frames": 240,
+      "frases": [
+        {
+          "texto": "Empresas o países con metas de reducción compran esos créditos.",
+          "inicio": 0.1,
+          "fin": 3.72
+        },
+        {
+          "texto": "Por normas, exigencias de los mercados o compromisos ambientales.",
+          "inicio": 3.8200000000000003,
+          "fin": 7.7700000000000005
+        }
+      ]
+    },
+    {
+      "id": "mercado",
+      "inicio": 43.266666666666666,
+      "segundos": 6.233333333333333,
+      "frames": 187,
+      "frases": [
+        {
+          "texto": "Los proyectos venden reducciones verificadas y reciben un pago. Ese intercambio es el mercado de carbono.",
+          "inicio": 0.1,
+          "fin": 6.029999999999999
+        }
+      ]
+    },
+    {
+      "id": "uso",
+      "inicio": 49.5,
+      "segundos": 3.566666666666667,
+      "frames": 107,
+      "frases": [
+        {
+          "texto": "Una vez usado, el crédito no puede volver a contarse.",
+          "inicio": 0.1,
+          "fin": 3.35
+        }
+      ]
+    },
+    {
+      "id": "senado",
+      "inicio": 53.06666666666667,
+      "segundos": 4.1,
+      "frames": 123,
+      "frases": [
+        {
+          "texto": "Hoy, el proyecto de ley se debate en el Senado de la Nación Argentina.",
+          "inicio": 0.1,
+          "fin": 3.88
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "inicio": 57.16666666666667,
+      "segundos": 2.3,
+      "frames": 69,
+      "frases": []
+    }
+  ]
+}

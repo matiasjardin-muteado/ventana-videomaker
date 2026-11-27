@@ -1,0 +1,30 @@
+[
+  {
+    "id": "bosque",
+    "commons": "File:Dülmen, Börnste, Waldweg -- 2015 -- 4649.jpg",
+    "uso": "Bosque ilustrativo; no se presenta como proyecto certificado ni como paisaje de Salta",
+    "autor": "Dietmar Rabich",
+    "licencia": "CC BY-SA 4.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_B%C3%B6rnste,_Waldweg_--_2015_--_4649.jpg",
+    "descripcion": "Autumn in the Börnste hamlet, Kirchspiel, Dülmen, North Rhine-Westphalia, Germany",
+    "tamano": "4645 × 2879",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/D%C3%BClmen%2C_B%C3%B6rnste%2C_Waldweg_--_2015_--_4649.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "bajada": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/D%C3%BClmen%2C_B%C3%B6rnste%2C_Waldweg_--_2015_--_4649.jpg/3840px-D%C3%BClmen%2C_B%C3%B6rnste%2C_Waldweg_--_2015_--_4649.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "archivo": "bosque.jpg"
+  },
+  {
+    "id": "renovables",
+    "commons": "File:Wind Turbines ^ Solar Panels at Upper Holton Wind ^ Solar Farm - geograph.org.uk - 4618332.jpg",
+    "uso": "Energía eólica y solar, foto ilustrativa; no se atribuye certificación a esa instalación",
+    "autor": "Geographer",
+    "licencia": "CC BY-SA 2.0",
+    "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Wind_Turbines_%5E_Solar_Panels_at_Upper_Holton_Wind_%5E_Solar_Farm_-_geograph.org.uk_-_4618332.jpg",
+    "descripcion": "Wind Turbines & Solar Panels at Upper Holton Wind & Solar Farm",
+    "tamano": "3072 × 2304",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Wind_Turbines_%5E_Solar_Panels_at_Upper_Holton_Wind_%5E_Solar_Farm_-_geograph.org.uk_-_4618332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "bajada": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Wind_Turbines_%5E_Solar_Panels_at_Upper_Holton_Wind_%5E_Solar_Farm_-_geograph.org.uk_-_4618332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "archivo": "renovables.jpg"
+  }
+]

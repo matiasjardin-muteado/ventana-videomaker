@@ -1,0 +1,149 @@
+[
+  {
+    "text": "Hoy",
+    "startMs": 260,
+    "endMs": 540,
+    "timestampMs": 400,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 540,
+    "endMs": 960,
+    "timestampMs": 750,
+    "confidence": null
+  },
+  {
+    "text": " proyecto",
+    "startMs": 960,
+    "endMs": 1380,
+    "timestampMs": 1170,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 1380,
+    "endMs": 1640,
+    "timestampMs": 1510,
+    "confidence": null
+  },
+  {
+    "text": " debate",
+    "startMs": 1640,
+    "endMs": 1800,
+    "timestampMs": 1720,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 1800,
+    "endMs": 1920,
+    "timestampMs": 1860,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 1920,
+    "endMs": 2160,
+    "timestampMs": 2040,
+    "confidence": null
+  },
+  {
+    "text": " Senado",
+    "startMs": 2160,
+    "endMs": 2700,
+    "timestampMs": 2430,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 2700,
+    "endMs": 2800,
+    "timestampMs": 2750,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 2800,
+    "endMs": 2900,
+    "timestampMs": 2850,
+    "confidence": null
+  },
+  {
+    "text": " Nación",
+    "startMs": 2900,
+    "endMs": 3460,
+    "timestampMs": 3180,
+    "confidence": null
+  },
+  {
+    "text": " Argentina.",
+    "startMs": 3460,
+    "endMs": 3520,
+    "timestampMs": 3490,
+    "confidence": null
+  },
+  {
+    "text": " ¿Vos",
+    "startMs": 4040,
+    "endMs": 4220,
+    "timestampMs": 4130,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 4220,
+    "endMs": 4360,
+    "timestampMs": 4290,
+    "confidence": null
+  },
+  {
+    "text": " sabías",
+    "startMs": 4360,
+    "endMs": 4600,
+    "timestampMs": 4480,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 4600,
+    "endMs": 4840,
+    "timestampMs": 4720,
+    "confidence": null
+  },
+  {
+    "text": " existía",
+    "startMs": 4840,
+    "endMs": 5060,
+    "timestampMs": 4950,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 5060,
+    "endMs": 5420,
+    "timestampMs": 5240,
+    "confidence": null
+  },
+  {
+    "text": " mercado",
+    "startMs": 5420,
+    "endMs": 5560,
+    "timestampMs": 5490,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 5560,
+    "endMs": 5880,
+    "timestampMs": 5720,
+    "confidence": null
+  },
+  {
+    "text": " carbono?",
+    "startMs": 5880,
+    "endMs": 5900,
+    "timestampMs": 5890,
+    "confidence": null
+  }
+]

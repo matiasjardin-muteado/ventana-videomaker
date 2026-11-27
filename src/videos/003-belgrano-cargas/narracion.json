@@ -1,0 +1,2102 @@
+[
+  {
+    "text": "Estos",
+    "startMs": 260,
+    "endMs": 540,
+    "timestampMs": 400,
+    "confidence": null
+  },
+  {
+    "text": " días",
+    "startMs": 540,
+    "endMs": 740,
+    "timestampMs": 640,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 740,
+    "endMs": 880,
+    "timestampMs": 810,
+    "confidence": null
+  },
+  {
+    "text": " habló",
+    "startMs": 880,
+    "endMs": 1220,
+    "timestampMs": 1050,
+    "confidence": null
+  },
+  {
+    "text": " mucho",
+    "startMs": 1220,
+    "endMs": 1420,
+    "timestampMs": 1320,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 1420,
+    "endMs": 1560,
+    "timestampMs": 1490,
+    "confidence": null
+  },
+  {
+    "text": " Salta",
+    "startMs": 1560,
+    "endMs": 1880,
+    "timestampMs": 1720,
+    "confidence": null
+  },
+  {
+    "text": " sobre",
+    "startMs": 1880,
+    "endMs": 2020,
+    "timestampMs": 1950,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 2020,
+    "endMs": 2320,
+    "timestampMs": 2170,
+    "confidence": null
+  },
+  {
+    "text": " futuro",
+    "startMs": 2320,
+    "endMs": 2500,
+    "timestampMs": 2410,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 2500,
+    "endMs": 2660,
+    "timestampMs": 2580,
+    "confidence": null
+  },
+  {
+    "text": " ferrocarril",
+    "startMs": 2660,
+    "endMs": 3200,
+    "timestampMs": 2930,
+    "confidence": null
+  },
+  {
+    "text": " Belgrano",
+    "startMs": 3200,
+    "endMs": 3720,
+    "timestampMs": 3460,
+    "confidence": null
+  },
+  {
+    "text": " Cargas.",
+    "startMs": 3720,
+    "endMs": 3960,
+    "timestampMs": 3840,
+    "confidence": null
+  },
+  {
+    "text": " Pero,",
+    "startMs": 4400,
+    "endMs": 4640,
+    "timestampMs": 4520,
+    "confidence": null
+  },
+  {
+    "text": " ¿qué",
+    "startMs": 4840,
+    "endMs": 5140,
+    "timestampMs": 4990,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 5140,
+    "endMs": 5540,
+    "timestampMs": 5340,
+    "confidence": null
+  },
+  {
+    "text": " pasando",
+    "startMs": 5540,
+    "endMs": 5940,
+    "timestampMs": 5740,
+    "confidence": null
+  },
+  {
+    "text": " realmente?",
+    "startMs": 5940,
+    "endMs": 6400,
+    "timestampMs": 6170,
+    "confidence": null
+  },
+  {
+    "text": " ¿Qué",
+    "startMs": 6480,
+    "endMs": 6740,
+    "timestampMs": 6610,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 6740,
+    "endMs": 7020,
+    "timestampMs": 6880,
+    "confidence": null
+  },
+  {
+    "text": " decidió?",
+    "startMs": 7020,
+    "endMs": 7220,
+    "timestampMs": 7120,
+    "confidence": null
+  },
+  {
+    "text": " ¿Y",
+    "startMs": 7620,
+    "endMs": 7820,
+    "timestampMs": 7720,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 7820,
+    "endMs": 7940,
+    "timestampMs": 7880,
+    "confidence": null
+  },
+  {
+    "text": " qué",
+    "startMs": 7940,
+    "endMs": 8180,
+    "timestampMs": 8060,
+    "confidence": null
+  },
+  {
+    "text": " esto",
+    "startMs": 8180,
+    "endMs": 8400,
+    "timestampMs": 8290,
+    "confidence": null
+  },
+  {
+    "text": " puede",
+    "startMs": 8400,
+    "endMs": 8600,
+    "timestampMs": 8500,
+    "confidence": null
+  },
+  {
+    "text": " afectar",
+    "startMs": 8600,
+    "endMs": 9020,
+    "timestampMs": 8810,
+    "confidence": null
+  },
+  {
+    "text": " tanto",
+    "startMs": 9020,
+    "endMs": 9160,
+    "timestampMs": 9090,
+    "confidence": null
+  },
+  {
+    "text": " al",
+    "startMs": 9160,
+    "endMs": 9380,
+    "timestampMs": 9270,
+    "confidence": null
+  },
+  {
+    "text": " futuro",
+    "startMs": 9380,
+    "endMs": 9660,
+    "timestampMs": 9520,
+    "confidence": null
+  },
+  {
+    "text": " económico",
+    "startMs": 9660,
+    "endMs": 10000,
+    "timestampMs": 9830,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 10000,
+    "endMs": 10100,
+    "timestampMs": 10050,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 10100,
+    "endMs": 10300,
+    "timestampMs": 10200,
+    "confidence": null
+  },
+  {
+    "text": " provincia?",
+    "startMs": 10300,
+    "endMs": 10540,
+    "timestampMs": 10420,
+    "confidence": null
+  },
+  {
+    "text": " Te",
+    "startMs": 10900,
+    "endMs": 10980,
+    "timestampMs": 10940,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 10980,
+    "endMs": 11160,
+    "timestampMs": 11070,
+    "confidence": null
+  },
+  {
+    "text": " explico",
+    "startMs": 11160,
+    "endMs": 11420,
+    "timestampMs": 11290,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 11420,
+    "endMs": 11540,
+    "timestampMs": 11480,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 11540,
+    "endMs": 11680,
+    "timestampMs": 11610,
+    "confidence": null
+  },
+  {
+    "text": " minuto.",
+    "startMs": 11680,
+    "endMs": 11880,
+    "timestampMs": 11780,
+    "confidence": null
+  },
+  {
+    "text": " El",
+    "startMs": 12180,
+    "endMs": 12380,
+    "timestampMs": 12280,
+    "confidence": null
+  },
+  {
+    "text": " gobierno",
+    "startMs": 12380,
+    "endMs": 12800,
+    "timestampMs": 12590,
+    "confidence": null
+  },
+  {
+    "text": " nacional",
+    "startMs": 12800,
+    "endMs": 13020,
+    "timestampMs": 12910,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 13020,
+    "endMs": 13280,
+    "timestampMs": 13150,
+    "confidence": null
+  },
+  {
+    "text": " avanzando",
+    "startMs": 13280,
+    "endMs": 13580,
+    "timestampMs": 13430,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 13580,
+    "endMs": 13700,
+    "timestampMs": 13640,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 13700,
+    "endMs": 13880,
+    "timestampMs": 13790,
+    "confidence": null
+  },
+  {
+    "text": " concesión",
+    "startMs": 13880,
+    "endMs": 14260,
+    "timestampMs": 14070,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 14260,
+    "endMs": 14440,
+    "timestampMs": 14350,
+    "confidence": null
+  },
+  {
+    "text": " Belgrano",
+    "startMs": 14440,
+    "endMs": 14860,
+    "timestampMs": 14650,
+    "confidence": null
+  },
+  {
+    "text": " Cargas",
+    "startMs": 14860,
+    "endMs": 15160,
+    "timestampMs": 15010,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 15160,
+    "endMs": 15340,
+    "timestampMs": 15250,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 15340,
+    "endMs": 15600,
+    "timestampMs": 15470,
+    "confidence": null
+  },
+  {
+    "text": " próximos",
+    "startMs": 15600,
+    "endMs": 16100,
+    "timestampMs": 15850,
+    "confidence": null
+  },
+  {
+    "text": " 50",
+    "startMs": 16100,
+    "endMs": 16560,
+    "timestampMs": 16330,
+    "confidence": null
+  },
+  {
+    "text": " años.",
+    "startMs": 16560,
+    "endMs": 16660,
+    "timestampMs": 16610,
+    "confidence": null
+  },
+  {
+    "text": " Sí,",
+    "startMs": 17080,
+    "endMs": 17440,
+    "timestampMs": 17260,
+    "confidence": null
+  },
+  {
+    "text": " ¿escuchaste",
+    "startMs": 17520,
+    "endMs": 18160,
+    "timestampMs": 17840,
+    "confidence": null
+  },
+  {
+    "text": " bien?",
+    "startMs": 18160,
+    "endMs": 18380,
+    "timestampMs": 18270,
+    "confidence": null
+  },
+  {
+    "text": " 50",
+    "startMs": 19000,
+    "endMs": 19540,
+    "timestampMs": 19270,
+    "confidence": null
+  },
+  {
+    "text": " años.",
+    "startMs": 19540,
+    "endMs": 19600,
+    "timestampMs": 19570,
+    "confidence": null
+  },
+  {
+    "text": " La",
+    "startMs": 20040,
+    "endMs": 20240,
+    "timestampMs": 20140,
+    "confidence": null
+  },
+  {
+    "text": " discusión",
+    "startMs": 20240,
+    "endMs": 20780,
+    "timestampMs": 20510,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 20780,
+    "endMs": 21000,
+    "timestampMs": 20890,
+    "confidence": null
+  },
+  {
+    "text": " cómo",
+    "startMs": 21000,
+    "endMs": 21180,
+    "timestampMs": 21090,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 21180,
+    "endMs": 21300,
+    "timestampMs": 21240,
+    "confidence": null
+  },
+  {
+    "text": " va",
+    "startMs": 21300,
+    "endMs": 21400,
+    "timestampMs": 21350,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 21400,
+    "endMs": 21540,
+    "timestampMs": 21470,
+    "confidence": null
+  },
+  {
+    "text": " gestionar",
+    "startMs": 21540,
+    "endMs": 22100,
+    "timestampMs": 21820,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 22100,
+    "endMs": 22320,
+    "timestampMs": 22210,
+    "confidence": null
+  },
+  {
+    "text": " quién",
+    "startMs": 22320,
+    "endMs": 22500,
+    "timestampMs": 22410,
+    "confidence": null
+  },
+  {
+    "text": " va",
+    "startMs": 22500,
+    "endMs": 22600,
+    "timestampMs": 22550,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 22600,
+    "endMs": 22840,
+    "timestampMs": 22720,
+    "confidence": null
+  },
+  {
+    "text": " intervenir",
+    "startMs": 22840,
+    "endMs": 23200,
+    "timestampMs": 23020,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 23200,
+    "endMs": 23540,
+    "timestampMs": 23370,
+    "confidence": null
+  },
+  {
+    "text": " mejorar",
+    "startMs": 23540,
+    "endMs": 23740,
+    "timestampMs": 23640,
+    "confidence": null
+  },
+  {
+    "text": " su",
+    "startMs": 23740,
+    "endMs": 23960,
+    "timestampMs": 23850,
+    "confidence": null
+  },
+  {
+    "text": " funcionamiento.",
+    "startMs": 23960,
+    "endMs": 24340,
+    "timestampMs": 24150,
+    "confidence": null
+  },
+  {
+    "text": " El",
+    "startMs": 24620,
+    "endMs": 24980,
+    "timestampMs": 24800,
+    "confidence": null
+  },
+  {
+    "text": " problema",
+    "startMs": 24980,
+    "endMs": 25260,
+    "timestampMs": 25120,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 25260,
+    "endMs": 25600,
+    "timestampMs": 25430,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 25600,
+    "endMs": 25700,
+    "timestampMs": 25650,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 25700,
+    "endMs": 25820,
+    "timestampMs": 25760,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 25820,
+    "endMs": 26140,
+    "timestampMs": 25980,
+    "confidence": null
+  },
+  {
+    "text": " recuperación",
+    "startMs": 26140,
+    "endMs": 26680,
+    "timestampMs": 26410,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 26680,
+    "endMs": 26840,
+    "timestampMs": 26760,
+    "confidence": null
+  },
+  {
+    "text": " dos",
+    "startMs": 26840,
+    "endMs": 27040,
+    "timestampMs": 26940,
+    "confidence": null
+  },
+  {
+    "text": " ramales",
+    "startMs": 27040,
+    "endMs": 27580,
+    "timestampMs": 27310,
+    "confidence": null
+  },
+  {
+    "text": " estratégicos",
+    "startMs": 27580,
+    "endMs": 28120,
+    "timestampMs": 27850,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 28120,
+    "endMs": 28420,
+    "timestampMs": 28270,
+    "confidence": null
+  },
+  {
+    "text": " nuestra",
+    "startMs": 28420,
+    "endMs": 28700,
+    "timestampMs": 28560,
+    "confidence": null
+  },
+  {
+    "text": " provincia,",
+    "startMs": 28700,
+    "endMs": 29000,
+    "timestampMs": 28850,
+    "confidence": null
+  },
+  {
+    "text": " como",
+    "startMs": 29200,
+    "endMs": 29320,
+    "timestampMs": 29260,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 29320,
+    "endMs": 29500,
+    "timestampMs": 29410,
+    "confidence": null
+  },
+  {
+    "text": " C14",
+    "startMs": 29500,
+    "endMs": 30180,
+    "timestampMs": 29840,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 30180,
+    "endMs": 30320,
+    "timestampMs": 30250,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 30320,
+    "endMs": 30560,
+    "timestampMs": 30440,
+    "confidence": null
+  },
+  {
+    "text": " C15,",
+    "startMs": 30560,
+    "endMs": 31160,
+    "timestampMs": 30860,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 31460,
+    "endMs": 31960,
+    "timestampMs": 31710,
+    "confidence": null
+  },
+  {
+    "text": " estaría",
+    "startMs": 31960,
+    "endMs": 32460,
+    "timestampMs": 32210,
+    "confidence": null
+  },
+  {
+    "text": " garantizada",
+    "startMs": 32460,
+    "endMs": 33100,
+    "timestampMs": 32780,
+    "confidence": null
+  },
+  {
+    "text": " como",
+    "startMs": 33100,
+    "endMs": 33280,
+    "timestampMs": 33190,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 33280,
+    "endMs": 33520,
+    "timestampMs": 33400,
+    "confidence": null
+  },
+  {
+    "text": " obligación",
+    "startMs": 33520,
+    "endMs": 34000,
+    "timestampMs": 33760,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 34000,
+    "endMs": 34080,
+    "timestampMs": 34040,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 34080,
+    "endMs": 34340,
+    "timestampMs": 34210,
+    "confidence": null
+  },
+  {
+    "text": " futuro",
+    "startMs": 34340,
+    "endMs": 34580,
+    "timestampMs": 34460,
+    "confidence": null
+  },
+  {
+    "text": " concesionario.",
+    "startMs": 34580,
+    "endMs": 35060,
+    "timestampMs": 34820,
+    "confidence": null
+  },
+  {
+    "text": " ¿Y",
+    "startMs": 35340,
+    "endMs": 35480,
+    "timestampMs": 35410,
+    "confidence": null
+  },
+  {
+    "text": " por",
+    "startMs": 35480,
+    "endMs": 35560,
+    "timestampMs": 35520,
+    "confidence": null
+  },
+  {
+    "text": " qué",
+    "startMs": 35560,
+    "endMs": 35740,
+    "timestampMs": 35650,
+    "confidence": null
+  },
+  {
+    "text": " esto",
+    "startMs": 35740,
+    "endMs": 35900,
+    "timestampMs": 35820,
+    "confidence": null
+  },
+  {
+    "text": " debería",
+    "startMs": 35900,
+    "endMs": 36300,
+    "timestampMs": 36100,
+    "confidence": null
+  },
+  {
+    "text": " preocuparnos?",
+    "startMs": 36300,
+    "endMs": 36580,
+    "timestampMs": 36440,
+    "confidence": null
+  },
+  {
+    "text": " Porque",
+    "startMs": 37140,
+    "endMs": 37240,
+    "timestampMs": 37190,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 37240,
+    "endMs": 37420,
+    "timestampMs": 37330,
+    "confidence": null
+  },
+  {
+    "text": " C15",
+    "startMs": 37420,
+    "endMs": 38020,
+    "timestampMs": 37720,
+    "confidence": null
+  },
+  {
+    "text": " atraviesa",
+    "startMs": 38020,
+    "endMs": 38460,
+    "timestampMs": 38240,
+    "confidence": null
+  },
+  {
+    "text": " zonas",
+    "startMs": 38460,
+    "endMs": 38920,
+    "timestampMs": 38690,
+    "confidence": null
+  },
+  {
+    "text": " productivas",
+    "startMs": 38920,
+    "endMs": 39300,
+    "timestampMs": 39110,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 39300,
+    "endMs": 39540,
+    "timestampMs": 39420,
+    "confidence": null
+  },
+  {
+    "text": " norte",
+    "startMs": 39540,
+    "endMs": 39740,
+    "timestampMs": 39640,
+    "confidence": null
+  },
+  {
+    "text": " salteño",
+    "startMs": 39740,
+    "endMs": 40080,
+    "timestampMs": 39910,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 40440,
+    "endMs": 40560,
+    "timestampMs": 40500,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 40560,
+    "endMs": 40900,
+    "timestampMs": 40730,
+    "confidence": null
+  },
+  {
+    "text": " estratégico",
+    "startMs": 40900,
+    "endMs": 41420,
+    "timestampMs": 41160,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 41420,
+    "endMs": 41760,
+    "timestampMs": 41590,
+    "confidence": null
+  },
+  {
+    "text": " conectar",
+    "startMs": 41760,
+    "endMs": 42420,
+    "timestampMs": 42090,
+    "confidence": null
+  },
+  {
+    "text": " esa",
+    "startMs": 42420,
+    "endMs": 42800,
+    "timestampMs": 42610,
+    "confidence": null
+  },
+  {
+    "text": " producción",
+    "startMs": 42800,
+    "endMs": 43200,
+    "timestampMs": 43000,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 43200,
+    "endMs": 43360,
+    "timestampMs": 43280,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 43360,
+    "endMs": 43640,
+    "timestampMs": 43500,
+    "confidence": null
+  },
+  {
+    "text": " mercados",
+    "startMs": 43640,
+    "endMs": 44040,
+    "timestampMs": 43840,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 44040,
+    "endMs": 44140,
+    "timestampMs": 44090,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 44140,
+    "endMs": 44320,
+    "timestampMs": 44230,
+    "confidence": null
+  },
+  {
+    "text": " frontera",
+    "startMs": 44320,
+    "endMs": 44720,
+    "timestampMs": 44520,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 44720,
+    "endMs": 44840,
+    "timestampMs": 44780,
+    "confidence": null
+  },
+  {
+    "text": " Bolivia.",
+    "startMs": 44840,
+    "endMs": 45020,
+    "timestampMs": 44930,
+    "confidence": null
+  },
+  {
+    "text": " El",
+    "startMs": 45360,
+    "endMs": 45480,
+    "timestampMs": 45420,
+    "confidence": null
+  },
+  {
+    "text": " C14,",
+    "startMs": 45480,
+    "endMs": 46060,
+    "timestampMs": 45770,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 46060,
+    "endMs": 46320,
+    "timestampMs": 46190,
+    "confidence": null
+  },
+  {
+    "text": " cambio,",
+    "startMs": 46320,
+    "endMs": 46540,
+    "timestampMs": 46430,
+    "confidence": null
+  },
+  {
+    "text": " conecta",
+    "startMs": 46760,
+    "endMs": 47120,
+    "timestampMs": 46940,
+    "confidence": null
+  },
+  {
+    "text": " Salta",
+    "startMs": 47120,
+    "endMs": 47420,
+    "timestampMs": 47270,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 47420,
+    "endMs": 47740,
+    "timestampMs": 47580,
+    "confidence": null
+  },
+  {
+    "text": " Chile",
+    "startMs": 47740,
+    "endMs": 48020,
+    "timestampMs": 47880,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 48020,
+    "endMs": 48220,
+    "timestampMs": 48120,
+    "confidence": null
+  },
+  {
+    "text": " través",
+    "startMs": 48220,
+    "endMs": 48460,
+    "timestampMs": 48340,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 48460,
+    "endMs": 48720,
+    "timestampMs": 48590,
+    "confidence": null
+  },
+  {
+    "text": " paso",
+    "startMs": 48720,
+    "endMs": 48860,
+    "timestampMs": 48790,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 48860,
+    "endMs": 49000,
+    "timestampMs": 48930,
+    "confidence": null
+  },
+  {
+    "text": " Socompa,",
+    "startMs": 49000,
+    "endMs": 49380,
+    "timestampMs": 49190,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 49740,
+    "endMs": 50040,
+    "timestampMs": 49890,
+    "confidence": null
+  },
+  {
+    "text": " conexión",
+    "startMs": 50040,
+    "endMs": 50860,
+    "timestampMs": 50450,
+    "confidence": null
+  },
+  {
+    "text": " fundamental",
+    "startMs": 50860,
+    "endMs": 51300,
+    "timestampMs": 51080,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 51300,
+    "endMs": 51440,
+    "timestampMs": 51370,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 51440,
+    "endMs": 51660,
+    "timestampMs": 51550,
+    "confidence": null
+  },
+  {
+    "text": " integración",
+    "startMs": 51660,
+    "endMs": 52300,
+    "timestampMs": 51980,
+    "confidence": null
+  },
+  {
+    "text": " comercial",
+    "startMs": 52300,
+    "endMs": 52580,
+    "timestampMs": 52440,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 52580,
+    "endMs": 52700,
+    "timestampMs": 52640,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 52700,
+    "endMs": 52880,
+    "timestampMs": 52790,
+    "confidence": null
+  },
+  {
+    "text": " Pacífico.",
+    "startMs": 52880,
+    "endMs": 53240,
+    "timestampMs": 53060,
+    "confidence": null
+  },
+  {
+    "text": " Hablamos",
+    "startMs": 53500,
+    "endMs": 53800,
+    "timestampMs": 53650,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 53800,
+    "endMs": 53980,
+    "timestampMs": 53890,
+    "confidence": null
+  },
+  {
+    "text": " corredores",
+    "startMs": 53980,
+    "endMs": 54380,
+    "timestampMs": 54180,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 54380,
+    "endMs": 54640,
+    "timestampMs": 54510,
+    "confidence": null
+  },
+  {
+    "text": " pueden",
+    "startMs": 54640,
+    "endMs": 54920,
+    "timestampMs": 54780,
+    "confidence": null
+  },
+  {
+    "text": " facilitar",
+    "startMs": 54920,
+    "endMs": 55280,
+    "timestampMs": 55100,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 55280,
+    "endMs": 55640,
+    "timestampMs": 55460,
+    "confidence": null
+  },
+  {
+    "text": " transporte",
+    "startMs": 55640,
+    "endMs": 55960,
+    "timestampMs": 55800,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 55960,
+    "endMs": 56160,
+    "timestampMs": 56060,
+    "confidence": null
+  },
+  {
+    "text": " granos,",
+    "startMs": 56160,
+    "endMs": 56600,
+    "timestampMs": 56380,
+    "confidence": null
+  },
+  {
+    "text": " productos",
+    "startMs": 56860,
+    "endMs": 57300,
+    "timestampMs": 57080,
+    "confidence": null
+  },
+  {
+    "text": " industriales",
+    "startMs": 57300,
+    "endMs": 57800,
+    "timestampMs": 57550,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 57800,
+    "endMs": 58100,
+    "timestampMs": 57950,
+    "confidence": null
+  },
+  {
+    "text": " minerales.",
+    "startMs": 58100,
+    "endMs": 58460,
+    "timestampMs": 58280,
+    "confidence": null
+  },
+  {
+    "text": " Si",
+    "startMs": 58780,
+    "endMs": 58980,
+    "timestampMs": 58880,
+    "confidence": null
+  },
+  {
+    "text": " estos",
+    "startMs": 58980,
+    "endMs": 59180,
+    "timestampMs": 59080,
+    "confidence": null
+  },
+  {
+    "text": " ramales",
+    "startMs": 59180,
+    "endMs": 59540,
+    "timestampMs": 59360,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 59540,
+    "endMs": 59680,
+    "timestampMs": 59610,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 59680,
+    "endMs": 60000,
+    "timestampMs": 59840,
+    "confidence": null
+  },
+  {
+    "text": " recuperan,",
+    "startMs": 60000,
+    "endMs": 60500,
+    "timestampMs": 60250,
+    "confidence": null
+  },
+  {
+    "text": " Salta",
+    "startMs": 60600,
+    "endMs": 60980,
+    "timestampMs": 60790,
+    "confidence": null
+  },
+  {
+    "text": " corre",
+    "startMs": 60980,
+    "endMs": 61160,
+    "timestampMs": 61070,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 61160,
+    "endMs": 61300,
+    "timestampMs": 61230,
+    "confidence": null
+  },
+  {
+    "text": " riesgo",
+    "startMs": 61300,
+    "endMs": 61540,
+    "timestampMs": 61420,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 61540,
+    "endMs": 61880,
+    "timestampMs": 61710,
+    "confidence": null
+  },
+  {
+    "text": " seguir",
+    "startMs": 61880,
+    "endMs": 62240,
+    "timestampMs": 62060,
+    "confidence": null
+  },
+  {
+    "text": " dependiendo",
+    "startMs": 62240,
+    "endMs": 62680,
+    "timestampMs": 62460,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 62680,
+    "endMs": 62880,
+    "timestampMs": 62780,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 62880,
+    "endMs": 63100,
+    "timestampMs": 62990,
+    "confidence": null
+  },
+  {
+    "text": " logística",
+    "startMs": 63100,
+    "endMs": 63840,
+    "timestampMs": 63470,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 63840,
+    "endMs": 64120,
+    "timestampMs": 63980,
+    "confidence": null
+  },
+  {
+    "text": " cara",
+    "startMs": 64120,
+    "endMs": 64160,
+    "timestampMs": 64140,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 64440,
+    "endMs": 64720,
+    "timestampMs": 64580,
+    "confidence": null
+  },
+  {
+    "text": " perder",
+    "startMs": 64720,
+    "endMs": 65120,
+    "timestampMs": 64920,
+    "confidence": null
+  },
+  {
+    "text": " oportunidades",
+    "startMs": 65120,
+    "endMs": 65680,
+    "timestampMs": 65400,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 65680,
+    "endMs": 66060,
+    "timestampMs": 65870,
+    "confidence": null
+  },
+  {
+    "text": " desarrollar",
+    "startMs": 66060,
+    "endMs": 66360,
+    "timestampMs": 66210,
+    "confidence": null
+  },
+  {
+    "text": " su",
+    "startMs": 66360,
+    "endMs": 66700,
+    "timestampMs": 66530,
+    "confidence": null
+  },
+  {
+    "text": " producción.",
+    "startMs": 66700,
+    "endMs": 66900,
+    "timestampMs": 66800,
+    "confidence": null
+  },
+  {
+    "text": " Pensemos",
+    "startMs": 67060,
+    "endMs": 67380,
+    "timestampMs": 67220,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 67380,
+    "endMs": 67500,
+    "timestampMs": 67440,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 67500,
+    "endMs": 67700,
+    "timestampMs": 67600,
+    "confidence": null
+  },
+  {
+    "text": " productor",
+    "startMs": 67700,
+    "endMs": 68060,
+    "timestampMs": 67880,
+    "confidence": null
+  },
+  {
+    "text": " salteño",
+    "startMs": 68060,
+    "endMs": 68540,
+    "timestampMs": 68300,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 68540,
+    "endMs": 68820,
+    "timestampMs": 68680,
+    "confidence": null
+  },
+  {
+    "text": " quiere",
+    "startMs": 68820,
+    "endMs": 68820,
+    "timestampMs": 68820,
+    "confidence": null
+  },
+  {
+    "text": " vender",
+    "startMs": 69060,
+    "endMs": 69320,
+    "timestampMs": 69190,
+    "confidence": null
+  },
+  {
+    "text": " maíz.",
+    "startMs": 69320,
+    "endMs": 69660,
+    "timestampMs": 69490,
+    "confidence": null
+  },
+  {
+    "text": " No",
+    "startMs": 69840,
+    "endMs": 70000,
+    "timestampMs": 69920,
+    "confidence": null
+  },
+  {
+    "text": " alcanza",
+    "startMs": 70000,
+    "endMs": 70380,
+    "timestampMs": 70190,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 70380,
+    "endMs": 70620,
+    "timestampMs": 70500,
+    "confidence": null
+  },
+  {
+    "text": " producir",
+    "startMs": 70620,
+    "endMs": 71160,
+    "timestampMs": 70890,
+    "confidence": null
+  },
+  {
+    "text": " mucho",
+    "startMs": 71160,
+    "endMs": 71420,
+    "timestampMs": 71290,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 71420,
+    "endMs": 71660,
+    "timestampMs": 71540,
+    "confidence": null
+  },
+  {
+    "text": " producir",
+    "startMs": 71660,
+    "endMs": 72100,
+    "timestampMs": 71880,
+    "confidence": null
+  },
+  {
+    "text": " bien.",
+    "startMs": 72100,
+    "endMs": 72380,
+    "timestampMs": 72240,
+    "confidence": null
+  },
+  {
+    "text": " También",
+    "startMs": 72520,
+    "endMs": 72800,
+    "timestampMs": 72660,
+    "confidence": null
+  },
+  {
+    "text": " tiene",
+    "startMs": 72800,
+    "endMs": 72940,
+    "timestampMs": 72870,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 72940,
+    "endMs": 73180,
+    "timestampMs": 73060,
+    "confidence": null
+  },
+  {
+    "text": " trasladar",
+    "startMs": 73180,
+    "endMs": 73500,
+    "timestampMs": 73340,
+    "confidence": null
+  },
+  {
+    "text": " ese",
+    "startMs": 73700,
+    "endMs": 73860,
+    "timestampMs": 73780,
+    "confidence": null
+  },
+  {
+    "text": " maíz",
+    "startMs": 73860,
+    "endMs": 74420,
+    "timestampMs": 74140,
+    "confidence": null
+  },
+  {
+    "text": " hasta",
+    "startMs": 74420,
+    "endMs": 74660,
+    "timestampMs": 74540,
+    "confidence": null
+  },
+  {
+    "text": " su",
+    "startMs": 74660,
+    "endMs": 74960,
+    "timestampMs": 74810,
+    "confidence": null
+  },
+  {
+    "text": " comprador.",
+    "startMs": 74960,
+    "endMs": 75340,
+    "timestampMs": 75150,
+    "confidence": null
+  },
+  {
+    "text": " Y",
+    "startMs": 75500,
+    "endMs": 75680,
+    "timestampMs": 75590,
+    "confidence": null
+  },
+  {
+    "text": " Salta",
+    "startMs": 75680,
+    "endMs": 76360,
+    "timestampMs": 76020,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 76360,
+    "endMs": 76580,
+    "timestampMs": 76470,
+    "confidence": null
+  },
+  {
+    "text": " lejos",
+    "startMs": 76580,
+    "endMs": 76820,
+    "timestampMs": 76700,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 76820,
+    "endMs": 76940,
+    "timestampMs": 76880,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 76940,
+    "endMs": 77200,
+    "timestampMs": 77070,
+    "confidence": null
+  },
+  {
+    "text": " principales",
+    "startMs": 77200,
+    "endMs": 77620,
+    "timestampMs": 77410,
+    "confidence": null
+  },
+  {
+    "text": " puertos",
+    "startMs": 77620,
+    "endMs": 77900,
+    "timestampMs": 77760,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 77900,
+    "endMs": 78100,
+    "timestampMs": 78000,
+    "confidence": null
+  },
+  {
+    "text": " exportación.",
+    "startMs": 78100,
+    "endMs": 78440,
+    "timestampMs": 78270,
+    "confidence": null
+  },
+  {
+    "text": " Eso",
+    "startMs": 78800,
+    "endMs": 79220,
+    "timestampMs": 79010,
+    "confidence": null
+  },
+  {
+    "text": " significa",
+    "startMs": 79220,
+    "endMs": 79500,
+    "timestampMs": 79360,
+    "confidence": null
+  },
+  {
+    "text": " recorrer",
+    "startMs": 79500,
+    "endMs": 80180,
+    "timestampMs": 79840,
+    "confidence": null
+  },
+  {
+    "text": " cientos",
+    "startMs": 80180,
+    "endMs": 80580,
+    "timestampMs": 80380,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 80580,
+    "endMs": 80760,
+    "timestampMs": 80670,
+    "confidence": null
+  },
+  {
+    "text": " kilómetros",
+    "startMs": 80760,
+    "endMs": 81180,
+    "timestampMs": 80970,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 81180,
+    "endMs": 81340,
+    "timestampMs": 81260,
+    "confidence": null
+  },
+  {
+    "text": " afrontar",
+    "startMs": 81340,
+    "endMs": 81900,
+    "timestampMs": 81620,
+    "confidence": null
+  },
+  {
+    "text": " costos",
+    "startMs": 81900,
+    "endMs": 82180,
+    "timestampMs": 82040,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 82180,
+    "endMs": 82440,
+    "timestampMs": 82310,
+    "confidence": null
+  },
+  {
+    "text": " transporte",
+    "startMs": 82440,
+    "endMs": 82740,
+    "timestampMs": 82590,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 82740,
+    "endMs": 82860,
+    "timestampMs": 82800,
+    "confidence": null
+  },
+  {
+    "text": " logística",
+    "startMs": 82860,
+    "endMs": 83220,
+    "timestampMs": 83040,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 83400,
+    "endMs": 83660,
+    "timestampMs": 83530,
+    "confidence": null
+  },
+  {
+    "text": " afectan",
+    "startMs": 83660,
+    "endMs": 83940,
+    "timestampMs": 83800,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 83940,
+    "endMs": 84020,
+    "timestampMs": 83980,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 84020,
+    "endMs": 84240,
+    "timestampMs": 84130,
+    "confidence": null
+  },
+  {
+    "text": " rentabilidad.",
+    "startMs": 84240,
+    "endMs": 84740,
+    "timestampMs": 84490,
+    "confidence": null
+  },
+  {
+    "text": " Por",
+    "startMs": 84920,
+    "endMs": 85020,
+    "timestampMs": 84970,
+    "confidence": null
+  },
+  {
+    "text": " eso",
+    "startMs": 85020,
+    "endMs": 85160,
+    "timestampMs": 85090,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 85160,
+    "endMs": 85320,
+    "timestampMs": 85240,
+    "confidence": null
+  },
+  {
+    "text": " discusión",
+    "startMs": 85320,
+    "endMs": 86180,
+    "timestampMs": 85750,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 86180,
+    "endMs": 86320,
+    "timestampMs": 86250,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 86320,
+    "endMs": 86600,
+    "timestampMs": 86460,
+    "confidence": null
+  },
+  {
+    "text": " solamente",
+    "startMs": 86680,
+    "endMs": 86960,
+    "timestampMs": 86820,
+    "confidence": null
+  },
+  {
+    "text": " sobre",
+    "startMs": 86960,
+    "endMs": 87180,
+    "timestampMs": 87070,
+    "confidence": null
+  },
+  {
+    "text": " trenes,",
+    "startMs": 87180,
+    "endMs": 87540,
+    "timestampMs": 87360,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 87720,
+    "endMs": 87980,
+    "timestampMs": 87850,
+    "confidence": null
+  },
+  {
+    "text": " sobre",
+    "startMs": 87980,
+    "endMs": 88300,
+    "timestampMs": 88140,
+    "confidence": null
+  },
+  {
+    "text": " cómo",
+    "startMs": 88300,
+    "endMs": 88520,
+    "timestampMs": 88410,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 88520,
+    "endMs": 88800,
+    "timestampMs": 88660,
+    "confidence": null
+  },
+  {
+    "text": " conecta",
+    "startMs": 88800,
+    "endMs": 89260,
+    "timestampMs": 89030,
+    "confidence": null
+  },
+  {
+    "text": " Salta",
+    "startMs": 89260,
+    "endMs": 89580,
+    "timestampMs": 89420,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 89580,
+    "endMs": 89740,
+    "timestampMs": 89660,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 89740,
+    "endMs": 89860,
+    "timestampMs": 89800,
+    "confidence": null
+  },
+  {
+    "text": " NOA",
+    "startMs": 89860,
+    "endMs": 90140,
+    "timestampMs": 90000,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 90140,
+    "endMs": 90300,
+    "timestampMs": 90220,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 90300,
+    "endMs": 90340,
+    "timestampMs": 90320,
+    "confidence": null
+  },
+  {
+    "text": " mercados,",
+    "startMs": 90540,
+    "endMs": 91040,
+    "timestampMs": 90790,
+    "confidence": null
+  },
+  {
+    "text": " cómo",
+    "startMs": 91240,
+    "endMs": 91460,
+    "timestampMs": 91350,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 91460,
+    "endMs": 91640,
+    "timestampMs": 91550,
+    "confidence": null
+  },
+  {
+    "text": " hace",
+    "startMs": 91640,
+    "endMs": 91860,
+    "timestampMs": 91750,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 91860,
+    "endMs": 92240,
+    "timestampMs": 92050,
+    "confidence": null
+  },
+  {
+    "text": " competitiva",
+    "startMs": 92240,
+    "endMs": 92620,
+    "timestampMs": 92430,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 92620,
+    "endMs": 93000,
+    "timestampMs": 92810,
+    "confidence": null
+  },
+  {
+    "text": " producción",
+    "startMs": 93000,
+    "endMs": 93260,
+    "timestampMs": 93130,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 93260,
+    "endMs": 93540,
+    "timestampMs": 93400,
+    "confidence": null
+  },
+  {
+    "text": " norte",
+    "startMs": 93540,
+    "endMs": 93960,
+    "timestampMs": 93750,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 93960,
+    "endMs": 94180,
+    "timestampMs": 94070,
+    "confidence": null
+  },
+  {
+    "text": " qué",
+    "startMs": 94180,
+    "endMs": 94420,
+    "timestampMs": 94300,
+    "confidence": null
+  },
+  {
+    "text": " infraestructura",
+    "startMs": 94420,
+    "endMs": 95400,
+    "timestampMs": 94910,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 95400,
+    "endMs": 95440,
+    "timestampMs": 95420,
+    "confidence": null
+  },
+  {
+    "text": " necesita",
+    "startMs": 95840,
+    "endMs": 96040,
+    "timestampMs": 95940,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 96040,
+    "endMs": 96220,
+    "timestampMs": 96130,
+    "confidence": null
+  },
+  {
+    "text": " crecer.",
+    "startMs": 96220,
+    "endMs": 96580,
+    "timestampMs": 96400,
+    "confidence": null
+  },
+  {
+    "text": " Para",
+    "startMs": 96740,
+    "endMs": 96900,
+    "timestampMs": 96820,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 96900,
+    "endMs": 97380,
+    "timestampMs": 97140,
+    "confidence": null
+  },
+  {
+    "text": " información,",
+    "startMs": 97380,
+    "endMs": 97820,
+    "timestampMs": 97600,
+    "confidence": null
+  },
+  {
+    "text": " buscanos",
+    "startMs": 97920,
+    "endMs": 98280,
+    "timestampMs": 98100,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 98280,
+    "endMs": 98440,
+    "timestampMs": 98360,
+    "confidence": null
+  },
+  {
+    "text": " muteado",
+    "startMs": 98440,
+    "endMs": 99000,
+    "timestampMs": 98720,
+    "confidence": null
+  },
+  {
+    "text": ".com.",
+    "startMs": 99000,
+    "endMs": 99320,
+    "timestampMs": 99160,
+    "confidence": null
+  }
+]

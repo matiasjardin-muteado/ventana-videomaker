@@ -1,0 +1,101 @@
+[
+  {
+    "id": "gancho",
+    "titulo": "La tonelada invisible",
+    "fuentes": [1],
+    "frases": [
+      "¿Quién compra una tonelada invisible?",
+      "Te explico en un minuto de qué se trata el proyecto de mercados de carbono."
+    ],
+    "visual": "La pregunta aparece desde el primer fotograma; una tonelada de papel aparece y se vuelve invisible. Golpe EN UN MINUTO y cambio de encuadre al proyecto de mercados de carbono. Firma Flavia Royon, Senadora Nacional por Salta, visible sin locución."
+  },
+  {
+    "id": "huella",
+    "titulo": "Todo deja huella",
+    "fuentes": [2, 3],
+    "frases": [
+      "Producir y consumir genera gases de efecto invernadero: nuestra huella de carbono."
+    ],
+    "visual": "Auto, consumo y planta industrial se unen en una huella. Después aparece una huella industrial mayor; sin proporciones numéricas inventadas."
+  },
+  {
+    "id": "reducir",
+    "titulo": "Reducir primero",
+    "fuentes": [5],
+    "frases": [
+      "Primero, hay que reducir las emisiones.",
+      "Después, compensar parte de las que todavía no podemos evitar."
+    ],
+    "visual": "La misma huella se achica por etapas. Se muestran tres medidas y el remanente, rotulado como esquema conceptual."
+  },
+  {
+    "id": "proyectos",
+    "titulo": "Quién genera las reducciones",
+    "fuentes": [6],
+    "frases": [
+      "¿Cómo? Con proyectos que evitan emisiones o capturan gases: bosques, suelos, residuos o energía limpia."
+    ],
+    "visual": "Cinco recortes conectados. Cada proyecto conserva su rótulo y aporta una unidad gráfica común."
+  },
+  {
+    "id": "verificar",
+    "titulo": "Del resultado al crédito",
+    "fuentes": [8],
+    "frases": [
+      "Un experto verifica los resultados y un estándar emite los créditos."
+    ],
+    "visual": "Una hoja viaja del proyecto a una mesa de medición y al certificado. Tres acciones rotuladas: reducir, verificar y emitir."
+  },
+  {
+    "id": "credito",
+    "titulo": "Un crédito una tonelada",
+    "fuentes": [9],
+    "frases": [
+      "Cada crédito representa una tonelada de dióxido de carbono equivalente evitada, reducida o retirada."
+    ],
+    "visual": "Una unidad, un certificado. Ecuación 1 crédito = 1 t CO₂e. Nota: conocidos como bonos, técnicamente créditos de carbono."
+  },
+  {
+    "id": "compradores",
+    "titulo": "Quién compra",
+    "fuentes": [4, 10],
+    "frases": [
+      "Empresas o países con metas de reducción compran esos créditos.",
+      "Por normas, exigencias de los mercados o compromisos ambientales."
+    ],
+    "visual": "Compradores conectados con tres motivos: normas, mercado, compromiso. Fotos ilustrativas sin atribuir compras a empresas específicas."
+  },
+  {
+    "id": "mercado",
+    "titulo": "El intercambio",
+    "fuentes": [10, 11],
+    "frases": [
+      "Los proyectos venden reducciones verificadas y reciben un pago. Ese intercambio es el mercado de carbono."
+    ],
+    "visual": "Proyecto → crédito → comprador. La contraprestación vuelve al proyecto como pago, sin cifras. La huella remanente continúa visible."
+  },
+  {
+    "id": "uso",
+    "titulo": "Se utiliza una sola vez",
+    "fuentes": [11],
+    "frases": ["Una vez usado, el crédito no puede volver a contarse."],
+    "visual": "Sello USADO sobre el mismo certificado. Se bloquea una segunda utilización con una marca de tinta."
+  },
+  {
+    "id": "senado",
+    "titulo": "Hoy se debate",
+    "fuentes": [],
+    "frases": [
+      "Hoy, el proyecto de ley se debate en el Senado de la Nación Argentina."
+    ],
+    "visual": "Recorte del Congreso de la Nación. HOY SE DEBATE. Fecha editorial: 29 de octubre de 2026. Dato expresamente indicado por el usuario."
+  },
+  {
+    "id": "cierre",
+    "titulo": "Flavia Royon",
+    "fuentes": [],
+    "frases": [],
+    "visual": "Firma final visual, sin locución. Cierre musical.",
+    "silencio": 1.3
+  }
+]

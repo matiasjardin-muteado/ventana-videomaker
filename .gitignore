@@ -1,0 +1,19 @@
+/node_modules/
+/dist/
+/out/
+.DS_Store
+._*
+*.log
+.env
+.env.*
+!.env.example
+
+# Pedidos en curso y datos personales de cada clon.
+/pedidos/
+/personal/
+/AGENTS.local.md
+/AGENTS.override.md
+/CLAUDE.local.md
+/.claude/settings.local.json
+/.agents/skills/local-*/
+/.claude/skills/local-*/

@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Para",
+    "startMs": 360,
+    "endMs": 540,
+    "timestampMs": 450,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 540,
+    "endMs": 820,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " info,",
+    "startMs": 820,
+    "endMs": 1120,
+    "timestampMs": 970,
+    "confidence": null
+  },
+  {
+    "text": " muteado",
+    "startMs": 1340,
+    "endMs": 1680,
+    "timestampMs": 1510,
+    "confidence": null
+  },
+  {
+    "text": ".com",
+    "startMs": 1680,
+    "endMs": 1940,
+    "timestampMs": 1810,
+    "confidence": null
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "original": "audio/005-mercado-carbono/variantes/elevenlabs/original/agustin-toma2.mp3",
+  "nombre": "ElevenLabs · Agustín — Fast and Energetic",
+  "edicion": [
+    {
+      "escena": "gancho",
+      "texto": "¿Quién compra una tonelada invisible?",
+      "desde": 0.06070299999999999,
+      "hasta": 2.44814,
+      "inicio": 0.04,
+      "fin": 1.97,
+      "velocidad": 1.2370139896373056
+    },
+    {
+      "escena": "gancho",
+      "texto": "Te explico en un minuto de qué se trata el proyecto de mercados de carbono.",
+      "desde": 2.89662,
+      "hasta": 6.13247,
+      "inicio": 2.07,
+      "fin": 6.01,
+      "velocidad": 0.8212817258883248
+    },
+    {
+      "escena": "huella",
+      "texto": "Producir y consumir genera gases de efecto invernadero: nuestra huella de carbono.",
+      "desde": 6.57583,
+      "hasta": 12.058,
+      "inicio": 6.333333333333333,
+      "fin": 10.933333333333334,
+      "velocidad": 1.1917760869565217
+    },
+    {
+      "escena": "reducir",
+      "texto": "Primero, hay que reducir las emisiones.",
+      "desde": 12.5269,
+      "hasta": 14.9883,
+      "inicio": 11.233333333333333,
+      "fin": 13.583333333333332,
+      "velocidad": 1.0474042553191496
+    },
+    {
+      "escena": "reducir",
+      "texto": "Después, compensar parte de las que todavía no podemos evitar.",
+      "desde": 15.4428,
+      "hasta": 19.0468,
+      "inicio": 13.683333333333334,
+      "fin": 17.443333333333335,
+      "velocidad": 0.9585106382978722
+    },
+    {
+      "escena": "proyectos",
+      "texto": "¿Cómo? Con proyectos que evitan emisiones o capturan gases: bosques, suelos, residuos o energía limpia.",
+      "desde": 19.4168,
+      "hasta": 26.939700000000002,
+      "inicio": 17.766666666666666,
+      "fin": 24.576666666666664,
+      "velocidad": 1.1046842878120418
+    },
+    {
+      "escena": "verificar",
+      "texto": "Un experto verifica los resultados y un estándar emite los créditos.",
+      "desde": 27.3739,
+      "hasta": 31.6829,
+      "inicio": 24.9,
+      "fin": 28.949999999999996,
+      "velocidad": 1.0639506172839517
+    },
+    {
+      "escena": "credito",
+      "texto": "Cada crédito representa una tonelada de dióxido de carbono equivalente evitada, reducida o retirada.",
+      "desde": 32.151500000000006,
+      "hasta": 38.7558,
+      "inicio": 29.266666666666666,
+      "fin": 35.056666666666665,
+      "velocidad": 1.1406390328151979
+    },
+    {
+      "escena": "compradores",
+      "texto": "Empresas o países con metas de reducción compran esos créditos.",
+      "desde": 39.230700000000006,
+      "hasta": 43.341499999999996,
+      "inicio": 35.36666666666667,
+      "fin": 38.986666666666665,
+      "velocidad": 1.1355801104972358
+    },
+    {
+      "escena": "compradores",
+      "texto": "Por normas, exigencias de los mercados o compromisos ambientales.",
+      "desde": 43.913500000000006,
+      "hasta": 47.6644,
+      "inicio": 39.086666666666666,
+      "fin": 43.03666666666667,
+      "velocidad": 0.9495949367088586
+    },
+    {
+      "escena": "mercado",
+      "texto": "Los proyectos venden reducciones verificadas y reciben un pago. Ese intercambio es el mercado de carbono.",
+      "desde": 48.068000000000005,
+      "hasta": 54.7911,
+      "inicio": 43.36666666666667,
+      "fin": 49.29666666666667,
+      "velocidad": 1.1337436762225963
+    },
+    {
+      "escena": "uso",
+      "texto": "Una vez usado, el crédito no puede volver a contarse.",
+      "desde": 55.298500000000004,
+      "hasta": 58.497499999999995,
+      "inicio": 49.6,
+      "fin": 52.85,
+      "velocidad": 0.9843076923076896
+    },
+    {
+      "escena": "senado",
+      "texto": "Hoy, el proyecto de ley se debate en el Senado de la Nación Argentina.",
+      "desde": 58.896800000000006,
+      "hasta": 63.0537,
+      "inicio": 53.16666666666667,
+      "fin": 56.94666666666667,
+      "velocidad": 1.0997089947089926
+    }
+  ],
+  "duracion": 59.47,
+  "volumen": {
+    "lufs": -18,
+    "pico": -3
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "proveedor": "ElevenLabs",
+  "voz": "Agustín - Fast and Energetic",
+  "modelo": "Eleven Multilingual v2",
+  "velocidad": 1,
+  "estabilidad": 0.5,
+  "similitud": 0.75,
+  "estilo": 0,
+  "speaker_boost": true,
+  "archivo_descargado": "ElevenLabs_2026-10-29T14_34_20_Agustín - Fast and Energetic_pvc_s50_m2.mp3",
+  "fecha": "2026-10-29",
+  "archivo_utilizado": "original/agustin-toma2.mp3",
+  "verificacion": "Transcripción local de la toma seleccionada: 147 palabras coinciden con el guion, ignorando puntuación y mayúsculas.",
+  "toma_descartada": "original/agustin.mp3; dos discrepancias repetidas en la transcripción."
+}

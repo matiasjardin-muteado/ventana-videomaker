@@ -1,0 +1,56 @@
+{
+  "name": "ventana-videomaker",
+  "version": "1.0.0",
+  "description": "Videos explicativos animados con Remotion",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matiasjardin-muteado/ventana-videomaker.git"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@huggingface/transformers": "4.2.0",
+    "@mediabunny/server": "1.56.1",
+    "@remotion/cli": "4.0.534",
+    "@remotion/google-fonts": "4.0.534",
+    "@remotion/layout-utils": "4.0.534",
+    "@remotion/media": "4.0.534",
+    "@remotion/paths": "4.0.534",
+    "@remotion/whisper-webgpu": "4.0.534",
+    "mammoth": "^1.13.0",
+    "mediabunny": "1.56.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.534"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.534",
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "eslint": "9.39.5",
+    "ffmpeg-static": "^5.3.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render",
+    "transcribir": "node scripts/transcribir.mjs",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "capturas": "node scripts/capturas.mjs",
+    "sonidos": "node scripts/sonido/efectos.mjs",
+    "voz": "node scripts/voz/editar.mjs",
+    "silencios": "node scripts/voz/silencios.mjs",
+    "pausas": "node scripts/voz/pausas.mjs",
+    "pedido": "node scripts/pedidos/procesar.mjs",
+    "pedidos": "node scripts/pedidos/cola.mjs",
+    "medir": "node scripts/lib/audio.mjs medir",
+    "convertir": "node scripts/lib/audio.mjs convertir",
+    "fotos": "node scripts/fotos/bajar.mjs",
+    "recortes": "node scripts/fotos/recortar.mjs",
+    "texturas": "node scripts/fotos/texturas.mjs",
+    "skills:sincronizar": "node scripts/skills/sincronizar.mjs"
+  }
+}

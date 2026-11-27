@@ -1,0 +1,128 @@
+{
+  "original": "audio/005-mercado-carbono/variantes/valentino/original/valentino.mp3",
+  "nombre": "CapCut · Valentino",
+  "edicion": [
+    {
+      "escena": "gancho",
+      "texto": "¿Quién compra una tonelada invisible?",
+      "desde": 0.047641699999999995,
+      "hasta": 2.2367999999999997,
+      "inicio": 0.04,
+      "fin": 1.97,
+      "velocidad": 1.1342789119170984
+    },
+    {
+      "escena": "gancho",
+      "texto": "Te explico en un minuto de qué se trata el proyecto de mercados de carbono.",
+      "desde": 2.55281,
+      "hasta": 7.13283,
+      "inicio": 2.07,
+      "fin": 6.01,
+      "velocidad": 1.1624416243654823
+    },
+    {
+      "escena": "huella",
+      "texto": "Producir y consumir genera gases de efecto invernadero: nuestra huella de carbono.",
+      "desde": 7.64365,
+      "hasta": 13.631300000000001,
+      "inicio": 6.333333333333333,
+      "fin": 10.933333333333334,
+      "velocidad": 1.301663043478261
+    },
+    {
+      "escena": "reducir",
+      "texto": "Primero, hay que reducir las emisiones.",
+      "desde": 14.1055,
+      "hasta": 16.7023,
+      "inicio": 11.233333333333333,
+      "fin": 13.583333333333332,
+      "velocidad": 1.1050212765957457
+    },
+    {
+      "escena": "reducir",
+      "texto": "Después, compensar parte de las que todavía no podemos evitar.",
+      "desde": 17.0947,
+      "hasta": 21.4009,
+      "inicio": 13.683333333333334,
+      "fin": 17.443333333333335,
+      "velocidad": 1.1452659574468083
+    },
+    {
+      "escena": "proyectos",
+      "texto": "¿Cómo? Con proyectos que evitan emisiones o capturan gases: bosques, suelos, residuos o energía limpia.",
+      "desde": 21.933799999999998,
+      "hasta": 30.5978,
+      "inicio": 17.766666666666666,
+      "fin": 24.576666666666664,
+      "velocidad": 1.2722466960352428
+    },
+    {
+      "escena": "verificar",
+      "texto": "Un experto verifica los resultados y un estándar emite los créditos.",
+      "desde": 31.066399999999998,
+      "hasta": 36.040299999999995,
+      "inicio": 24.9,
+      "fin": 28.949999999999996,
+      "velocidad": 1.2281234567901236
+    },
+    {
+      "escena": "credito",
+      "texto": "Cada crédito representa una tonelada de dióxido de carbono equivalente evitada, reducida o retirada.",
+      "desde": 36.368700000000004,
+      "hasta": 44.3987,
+      "inicio": 29.266666666666666,
+      "fin": 35.056666666666665,
+      "velocidad": 1.386873920552676
+    },
+    {
+      "escena": "compradores",
+      "texto": "Empresas o países con metas de reducción compran esos créditos.",
+      "desde": 44.8992,
+      "hasta": 49.4535,
+      "inicio": 35.36666666666667,
+      "fin": 38.986666666666665,
+      "velocidad": 1.2580939226519339
+    },
+    {
+      "escena": "compradores",
+      "texto": "Por normas, exigencias de los mercados o compromisos ambientales.",
+      "desde": 49.816100000000006,
+      "hasta": 54.196999999999996,
+      "inicio": 39.086666666666666,
+      "fin": 43.03666666666667,
+      "velocidad": 1.1090886075949333
+    },
+    {
+      "escena": "mercado",
+      "texto": "Los proyectos venden reducciones verificadas y reciben un pago. Ese intercambio es el mercado de carbono.",
+      "desde": 54.578700000000005,
+      "hasta": 62.7063,
+      "inicio": 43.36666666666667,
+      "fin": 49.29666666666667,
+      "velocidad": 1.3705902192242823
+    },
+    {
+      "escena": "uso",
+      "texto": "Una vez usado, el crédito no puede volver a contarse.",
+      "desde": 63.207,
+      "hasta": 67.3714,
+      "inicio": 49.6,
+      "fin": 52.85,
+      "velocidad": 1.281353846153844
+    },
+    {
+      "escena": "senado",
+      "texto": "Hoy, el proyecto de ley se debate en el Senado de la Nación Argentina.",
+      "desde": 68.1948,
+      "hasta": 73.2929,
+      "inicio": 53.16666666666667,
+      "fin": 56.94666666666667,
+      "velocidad": 1.348703703703704
+    }
+  ],
+  "duracion": 59.47,
+  "volumen": {
+    "lufs": -17.7,
+    "pico": -3
+  }
+}

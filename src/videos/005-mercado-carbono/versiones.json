@@ -1,0 +1,4146 @@
+{
+  "elevenlabs": {
+    "nombre": "ElevenLabs · Agustín — Fast and Energetic",
+    "archivo": "005-mercado-carbono/voces/elevenlabs.wav",
+    "version": "ddf4af2edda9",
+    "palabras": [
+      {
+        "text": "¿Quién",
+        "startMs": 71.76762779499524,
+        "endMs": 653.8144001286737,
+        "timestampMs": 362.7910139618344,
+        "confidence": null
+      },
+      {
+        "text": "compra",
+        "startMs": 653.8144001286737,
+        "endMs": 896.3338886010398,
+        "timestampMs": 775.0741443648567,
+        "confidence": null
+      },
+      {
+        "text": "una",
+        "startMs": 896.3338886010398,
+        "endMs": 1138.8533770734057,
+        "timestampMs": 1017.5936328372226,
+        "confidence": null
+      },
+      {
+        "text": "tonelada",
+        "startMs": 1138.8533770734057,
+        "endMs": 1591.5564222218222,
+        "timestampMs": 1365.2048996476137,
+        "confidence": null
+      },
+      {
+        "text": "invisible?",
+        "startMs": 1591.5564222218222,
+        "endMs": 1720.900149407084,
+        "timestampMs": 1656.2282858144533,
+        "confidence": null
+      },
+      {
+        "text": "Te",
+        "startMs": 2195.876415779471,
+        "endMs": 2415.046031181915,
+        "timestampMs": 2305.4612234806923,
+        "confidence": null
+      },
+      {
+        "text": "explico",
+        "startMs": 2415.046031181915,
+        "endMs": 2731.6243645410013,
+        "timestampMs": 2573.3351978614583,
+        "confidence": null
+      },
+      {
+        "text": "en",
+        "startMs": 2731.6243645410013,
+        "endMs": 2853.385261986804,
+        "timestampMs": 2792.504813263903,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 2853.385261986804,
+        "endMs": 3072.5548773892488,
+        "timestampMs": 2962.9700696880263,
+        "confidence": null
+      },
+      {
+        "text": "minuto",
+        "startMs": 3072.5548773892488,
+        "endMs": 3462.1897492158164,
+        "timestampMs": 3267.3723133025323,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 3462.1897492158164,
+        "endMs": 3583.9506466616185,
+        "timestampMs": 3523.0701979387177,
+        "confidence": null
+      },
+      {
+        "text": "qué",
+        "startMs": 3583.9506466616185,
+        "endMs": 3754.4159030857427,
+        "timestampMs": 3669.1832748736806,
+        "confidence": null
+      },
+      {
+        "text": "se",
+        "startMs": 3754.4159030857427,
+        "endMs": 4046.642056955668,
+        "timestampMs": 3900.528980020706,
+        "confidence": null
+      },
+      {
+        "text": "trata",
+        "startMs": 4046.642056955668,
+        "endMs": 4192.755133890631,
+        "timestampMs": 4119.69859542315,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 4192.755133890631,
+        "endMs": 4582.3900057171995,
+        "timestampMs": 4387.572569803915,
+        "confidence": null
+      },
+      {
+        "text": "proyecto",
+        "startMs": 4582.3900057171995,
+        "endMs": 4850.263980097964,
+        "timestampMs": 4716.326992907582,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 4850.263980097964,
+        "endMs": 5093.78577498957,
+        "timestampMs": 4972.024877543768,
+        "confidence": null
+      },
+      {
+        "text": "mercados",
+        "startMs": 5093.78577498957,
+        "endMs": 5410.3641083486555,
+        "timestampMs": 5252.074941669112,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 5410.3641083486555,
+        "endMs": 5799.998980175225,
+        "timestampMs": 5605.18154426194,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 5799.998980175225,
+        "endMs": 5848.703339153546,
+        "timestampMs": 5824.351159664386,
+        "confidence": null
+      },
+      {
+        "text": "Producir",
+        "startMs": 6554.994099052017,
+        "endMs": 6890.627616436557,
+        "timestampMs": 6722.810857744287,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 6890.627616436557,
+        "endMs": 7108.789402736507,
+        "timestampMs": 6999.708509586532,
+        "confidence": null
+      },
+      {
+        "text": "consumir",
+        "startMs": 7108.789402736507,
+        "endMs": 7914.309844459403,
+        "timestampMs": 7511.549623597955,
+        "confidence": null
+      },
+      {
+        "text": "genera",
+        "startMs": 7914.309844459403,
+        "endMs": 8333.851741190078,
+        "timestampMs": 8124.0807928247405,
+        "confidence": null
+      },
+      {
+        "text": "gases",
+        "startMs": 8333.851741190078,
+        "endMs": 8518.450175751574,
+        "timestampMs": 8426.150958470824,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 8518.450175751574,
+        "endMs": 8786.956989659204,
+        "timestampMs": 8652.703582705388,
+        "confidence": null
+      },
+      {
+        "text": "efecto",
+        "startMs": 8786.956989659204,
+        "endMs": 8921.21039661302,
+        "timestampMs": 8854.083693136112,
+        "confidence": null
+      },
+      {
+        "text": "invernadero:",
+        "startMs": 8921.21039661302,
+        "endMs": 9340.752293343694,
+        "timestampMs": 9130.981344978358,
+        "confidence": null
+      },
+      {
+        "text": "nuestra",
+        "startMs": 9928.110948766636,
+        "endMs": 10246.96279028195,
+        "timestampMs": 10087.536869524294,
+        "confidence": null
+      },
+      {
+        "text": "huella",
+        "startMs": 10246.96279028195,
+        "endMs": 10515.469604189584,
+        "timestampMs": 10381.216197235766,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 10515.469604189584,
+        "endMs": 10817.539769835666,
+        "timestampMs": 10666.504687012624,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 10817.539769835666,
+        "endMs": 10817.539769835666,
+        "timestampMs": 10817.539769835666,
+        "confidence": null
+      },
+      {
+        "text": "Primero,",
+        "startMs": 11455.88350803066,
+        "endMs": 11837.779989707753,
+        "timestampMs": 11646.831748869206,
+        "confidence": null
+      },
+      {
+        "text": "hay",
+        "startMs": 12219.676471384848,
+        "endMs": 12372.435064055686,
+        "timestampMs": 12296.055767720267,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 12372.435064055686,
+        "endMs": 12601.572953061943,
+        "timestampMs": 12487.004008558813,
+        "confidence": null
+      },
+      {
+        "text": "reducir",
+        "startMs": 12601.572953061943,
+        "endMs": 12964.37461065518,
+        "timestampMs": 12782.973781858562,
+        "confidence": null
+      },
+      {
+        "text": "las",
+        "startMs": 12964.37461065518,
+        "endMs": 13117.133203326019,
+        "timestampMs": 13040.7539069906,
+        "confidence": null
+      },
+      {
+        "text": "emisiones.",
+        "startMs": 13117.133203326019,
+        "endMs": 13556.314157254677,
+        "timestampMs": 13336.723680290348,
+        "confidence": null
+      },
+      {
+        "text": "Después,",
+        "startMs": 13993.397706252314,
+        "endMs": 14535.906030336666,
+        "timestampMs": 14264.651868294488,
+        "confidence": null
+      },
+      {
+        "text": "compensar",
+        "startMs": 14932.35442101369,
+        "endMs": 15558.325564187939,
+        "timestampMs": 15245.339992600815,
+        "confidence": null
+      },
+      {
+        "text": "parte",
+        "startMs": 15558.325564187939,
+        "endMs": 15725.25120236774,
+        "timestampMs": 15641.788383277839,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 15725.25120236774,
+        "endMs": 15850.44543100259,
+        "timestampMs": 15787.848316685166,
+        "confidence": null
+      },
+      {
+        "text": "las",
+        "startMs": 15850.44543100259,
+        "endMs": 15996.505364409917,
+        "timestampMs": 15923.475397706252,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 15996.505364409917,
+        "endMs": 16330.356640769516,
+        "timestampMs": 16163.431002589718,
+        "confidence": null
+      },
+      {
+        "text": "todavía",
+        "startMs": 16330.356640769516,
+        "endMs": 16601.610802811687,
+        "timestampMs": 16465.983721790602,
+        "confidence": null
+      },
+      {
+        "text": "no",
+        "startMs": 16601.610802811687,
+        "endMs": 16893.73066962634,
+        "timestampMs": 16747.670736219014,
+        "confidence": null
+      },
+      {
+        "text": "podemos",
+        "startMs": 16893.73066962634,
+        "endMs": 17248.447650758415,
+        "timestampMs": 17071.08916019238,
+        "confidence": null
+      },
+      {
+        "text": "evitar.",
+        "startMs": 17248.447650758415,
+        "endMs": 17290.179060303366,
+        "timestampMs": 17269.31335553089,
+        "confidence": null
+      },
+      {
+        "text": "¿Cómo?",
+        "startMs": 17823.877582669804,
+        "endMs": 18004.924785211377,
+        "timestampMs": 17914.40118394059,
+        "confidence": null
+      },
+      {
+        "text": "Con",
+        "startMs": 18801.532476394295,
+        "endMs": 19091.208000460814,
+        "timestampMs": 18946.370238427557,
+        "confidence": null
+      },
+      {
+        "text": "proyectos",
+        "startMs": 19091.208000460814,
+        "endMs": 19453.30240554396,
+        "timestampMs": 19272.255203002387,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 19453.30240554396,
+        "endMs": 19580.03544732306,
+        "timestampMs": 19516.668926433515,
+        "confidence": null
+      },
+      {
+        "text": "evitan",
+        "startMs": 19580.03544732306,
+        "endMs": 19924.025132152048,
+        "timestampMs": 19752.030289737555,
+        "confidence": null
+      },
+      {
+        "text": "emisiones",
+        "startMs": 19924.025132152048,
+        "endMs": 20648.213942318343,
+        "timestampMs": 20286.119537235194,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 20648.213942318343,
+        "endMs": 20883.575305622388,
+        "timestampMs": 20765.894623970366,
+        "confidence": null
+      },
+      {
+        "text": "capturan",
+        "startMs": 20883.575305622388,
+        "endMs": 21354.298032230476,
+        "timestampMs": 21118.936668926435,
+        "confidence": null
+      },
+      {
+        "text": "gases:",
+        "startMs": 21354.298032230476,
+        "endMs": 21390.507472738795,
+        "timestampMs": 21372.40275248463,
+        "confidence": null
+      },
+      {
+        "text": "bosques,",
+        "startMs": 22060.38212214261,
+        "endMs": 22350.05764620913,
+        "timestampMs": 22205.21988417587,
+        "confidence": null
+      },
+      {
+        "text": "suelos,",
+        "startMs": 22494.895408242384,
+        "endMs": 23146.66533739205,
+        "timestampMs": 22820.78037281722,
+        "confidence": null
+      },
+      {
+        "text": "residuos",
+        "startMs": 23327.712539933622,
+        "endMs": 23816.53998679587,
+        "timestampMs": 23572.126263364746,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 23816.53998679587,
+        "endMs": 24051.901350099914,
+        "timestampMs": 23934.22066844789,
+        "confidence": null
+      },
+      {
+        "text": "energía",
+        "startMs": 24051.901350099914,
+        "endMs": 24377.786314674744,
+        "timestampMs": 24214.84383238733,
+        "confidence": null
+      },
+      {
+        "text": "limpia.",
+        "startMs": 24377.786314674744,
+        "endMs": 24522.624076708,
+        "timestampMs": 24450.205195691375,
+        "confidence": null
+      },
+      {
+        "text": "Un",
+        "startMs": 25074.91413320956,
+        "endMs": 25300.488512415875,
+        "timestampMs": 25187.701322812718,
+        "confidence": null
+      },
+      {
+        "text": "experto",
+        "startMs": 25300.488512415875,
+        "endMs": 25676.44581109306,
+        "timestampMs": 25488.467161754466,
+        "confidence": null
+      },
+      {
+        "text": "verifica",
+        "startMs": 25676.44581109306,
+        "endMs": 26071.200974704105,
+        "timestampMs": 25873.823392898583,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 26071.200974704105,
+        "endMs": 26541.14759805059,
+        "timestampMs": 26306.17428637735,
+        "confidence": null
+      },
+      {
+        "text": "resultados",
+        "startMs": 26541.14759805059,
+        "endMs": 27142.67927593409,
+        "timestampMs": 26841.913436992338,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 27142.67927593409,
+        "endMs": 27293.062195404964,
+        "timestampMs": 27217.870735669523,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 27293.062195404964,
+        "endMs": 27537.434439545134,
+        "timestampMs": 27415.248317475052,
+        "confidence": null
+      },
+      {
+        "text": "estándar",
+        "startMs": 27537.434439545134,
+        "endMs": 28138.966117428634,
+        "timestampMs": 27838.200278486886,
+        "confidence": null
+      },
+      {
+        "text": "emite",
+        "startMs": 28138.966117428634,
+        "endMs": 28402.136226502666,
+        "timestampMs": 28270.55117196565,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 28402.136226502666,
+        "endMs": 28590.11487584126,
+        "timestampMs": 28496.12555117196,
+        "confidence": null
+      },
+      {
+        "text": "créditos.",
+        "startMs": 28590.11487584126,
+        "endMs": 28872.08284984915,
+        "timestampMs": 28731.0988628452,
+        "confidence": null
+      },
+      {
+        "text": "Cada",
+        "startMs": 29484.527000085793,
+        "endMs": 29730.003432107358,
+        "timestampMs": 29607.265216096577,
+        "confidence": null
+      },
+      {
+        "text": "crédito",
+        "startMs": 29730.003432107358,
+        "endMs": 30256.02435786785,
+        "timestampMs": 29993.0138949876,
+        "confidence": null
+      },
+      {
+        "text": "representa",
+        "startMs": 30256.02435786785,
+        "endMs": 30746.977221910973,
+        "timestampMs": 30501.50078988941,
+        "confidence": null
+      },
+      {
+        "text": "una",
+        "startMs": 30746.977221910973,
+        "endMs": 30957.385592215167,
+        "timestampMs": 30852.18140706307,
+        "confidence": null
+      },
+      {
+        "text": "tonelada",
+        "startMs": 30957.385592215167,
+        "endMs": 31395.73636368224,
+        "timestampMs": 31176.560977948702,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 31395.73636368224,
+        "endMs": 31536.008610551708,
+        "timestampMs": 31465.872487116972,
+        "confidence": null
+      },
+      {
+        "text": "dióxido",
+        "startMs": 31536.008610551708,
+        "endMs": 31886.689227725365,
+        "timestampMs": 31711.348919138534,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 31886.689227725365,
+        "endMs": 32202.30178318166,
+        "timestampMs": 32044.495505453513,
+        "confidence": null
+      },
+      {
+        "text": "carbono",
+        "startMs": 32202.30178318166,
+        "endMs": 32552.98240035532,
+        "timestampMs": 32377.64209176849,
+        "confidence": null
+      },
+      {
+        "text": "equivalente",
+        "startMs": 32886.1289866703,
+        "endMs": 33271.87766556132,
+        "timestampMs": 33079.00332611581,
+        "confidence": null
+      },
+      {
+        "text": "evitada,",
+        "startMs": 33271.87766556132,
+        "endMs": 34008.30696162601,
+        "timestampMs": 33640.09231359367,
+        "confidence": null
+      },
+      {
+        "text": "reducida",
+        "startMs": 34253.78339364757,
+        "endMs": 34586.92997996255,
+        "timestampMs": 34420.356686805055,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 34586.92997996255,
+        "endMs": 34779.80431940806,
+        "timestampMs": 34683.367149685306,
+        "confidence": null
+      },
+      {
+        "text": "retirada.",
+        "startMs": 34779.80431940806,
+        "endMs": 34990.21268971226,
+        "timestampMs": 34885.00850456016,
+        "confidence": null
+      },
+      {
+        "text": "Empresas",
+        "startMs": 35639.038467775936,
+        "endMs": 36026.50562745288,
+        "timestampMs": 35832.7720476144,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 36026.50562745288,
+        "endMs": 36343.52421264312,
+        "timestampMs": 36185.014920048,
+        "confidence": null
+      },
+      {
+        "text": "países",
+        "startMs": 36343.52421264312,
+        "endMs": 36607.70636696831,
+        "timestampMs": 36475.61528980572,
+        "confidence": null
+      },
+      {
+        "text": "con",
+        "startMs": 36607.70636696831,
+        "endMs": 36801.43994680678,
+        "timestampMs": 36704.57315688755,
+        "confidence": null
+      },
+      {
+        "text": "metas",
+        "startMs": 36801.43994680678,
+        "endMs": 36977.561383023574,
+        "timestampMs": 36889.500664915184,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 36977.561383023574,
+        "endMs": 37153.68281924037,
+        "timestampMs": 37065.62210113197,
+        "confidence": null
+      },
+      {
+        "text": "reducción",
+        "startMs": 37153.68281924037,
+        "endMs": 38122.35071843274,
+        "timestampMs": 37638.01676883656,
+        "confidence": null
+      },
+      {
+        "text": "compran",
+        "startMs": 38122.35071843274,
+        "endMs": 38404.14501637962,
+        "timestampMs": 38263.247867406186,
+        "confidence": null
+      },
+      {
+        "text": "esos",
+        "startMs": 38404.14501637962,
+        "endMs": 38650.71502708313,
+        "timestampMs": 38527.43002173138,
+        "confidence": null
+      },
+      {
+        "text": "créditos.",
+        "startMs": 38650.71502708313,
+        "endMs": 38897.28503778664,
+        "timestampMs": 38774.000032434895,
+        "confidence": null
+      },
+      {
+        "text": "Por",
+        "startMs": 39283.06619744594,
+        "endMs": 39535.80554000373,
+        "timestampMs": 39409.43586872483,
+        "confidence": null
+      },
+      {
+        "text": "normas,",
+        "startMs": 39535.80554000373,
+        "endMs": 40125.53067263856,
+        "timestampMs": 39830.66810632114,
+        "confidence": null
+      },
+      {
+        "text": "exigencias",
+        "startMs": 40462.51646271561,
+        "endMs": 41010.11837159082,
+        "timestampMs": 40736.31741715321,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 41010.11837159082,
+        "endMs": 41157.54965474953,
+        "timestampMs": 41083.83401317018,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 41157.54965474953,
+        "endMs": 41389.2273854275,
+        "timestampMs": 41273.38852008851,
+        "confidence": null
+      },
+      {
+        "text": "mercados",
+        "startMs": 41389.2273854275,
+        "endMs": 41768.336399264175,
+        "timestampMs": 41578.78189234584,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 41768.336399264175,
+        "endMs": 41768.336399264175,
+        "timestampMs": 41768.336399264175,
+        "confidence": null
+      },
+      {
+        "text": "compromisos",
+        "startMs": 42000.014129942145,
+        "endMs": 42547.61603881735,
+        "timestampMs": 42273.81508437975,
+        "confidence": null
+      },
+      {
+        "text": "ambientales.",
+        "startMs": 42547.61603881735,
+        "endMs": 43036.66666666667,
+        "timestampMs": 42863.54021701459,
+        "confidence": null
+      },
+      {
+        "text": "Los",
+        "startMs": 43536.0171151205,
+        "endMs": 43853.549205971445,
+        "timestampMs": 43694.78316054597,
+        "confidence": null
+      },
+      {
+        "text": "proyectos",
+        "startMs": 43853.549205971445,
+        "endMs": 44435.69137253152,
+        "timestampMs": 44144.620289251485,
+        "confidence": null
+      },
+      {
+        "text": "venden",
+        "startMs": 44435.69137253152,
+        "endMs": 44859.06749366611,
+        "timestampMs": 44647.37943309882,
+        "confidence": null
+      },
+      {
+        "text": "reducciones",
+        "startMs": 44859.06749366611,
+        "endMs": 45317.724958228595,
+        "timestampMs": 45088.396225947356,
+        "confidence": null
+      },
+      {
+        "text": "verificadas",
+        "startMs": 45317.724958228595,
+        "endMs": 45988.07048335837,
+        "timestampMs": 45652.89772079347,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 45988.07048335837,
+        "endMs": 46270.32123078143,
+        "timestampMs": 46129.1958570699,
+        "confidence": null
+      },
+      {
+        "text": "reciben",
+        "startMs": 46270.32123078143,
+        "endMs": 46552.5719782045,
+        "timestampMs": 46411.446604492965,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 46552.5719782045,
+        "endMs": 46693.69735191603,
+        "timestampMs": 46623.134665060265,
+        "confidence": null
+      },
+      {
+        "text": "pago.",
+        "startMs": 46693.69735191603,
+        "endMs": 47240.558175048216,
+        "timestampMs": 46967.127763482116,
+        "confidence": null
+      },
+      {
+        "text": "Ese",
+        "startMs": 47611.01228104099,
+        "endMs": 47681.57496789675,
+        "timestampMs": 47646.29362446887,
+        "confidence": null
+      },
+      {
+        "text": "intercambio",
+        "startMs": 47840.34101332222,
+        "endMs": 48422.48317988229,
+        "timestampMs": 48131.41209660226,
+        "confidence": null
+      },
+      {
+        "text": "es",
+        "startMs": 48422.48317988229,
+        "endMs": 48528.327210165946,
+        "timestampMs": 48475.40519502413,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 48528.327210165946,
+        "endMs": 48775.296614161125,
+        "timestampMs": 48651.81191216354,
+        "confidence": null
+      },
+      {
+        "text": "mercado",
+        "startMs": 48775.296614161125,
+        "endMs": 48916.42198787266,
+        "timestampMs": 48845.85930101689,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 48916.42198787266,
+        "endMs": 49181.03206358178,
+        "timestampMs": 49048.72702572722,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 49181.03206358178,
+        "endMs": 49296.666666666664,
+        "timestampMs": 49296.666666666664,
+        "confidence": null
+      },
+      {
+        "text": "Una",
+        "startMs": 49825.03125976868,
+        "endMs": 49987.582056892774,
+        "timestampMs": 49906.30665833073,
+        "confidence": null
+      },
+      {
+        "text": "vez",
+        "startMs": 49987.582056892774,
+        "endMs": 50211.089402938414,
+        "timestampMs": 50099.3357299156,
+        "confidence": null
+      },
+      {
+        "text": "usado,",
+        "startMs": 50211.089402938414,
+        "endMs": 50617.46639574867,
+        "timestampMs": 50414.27789934354,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 50942.567989996875,
+        "endMs": 51227.031884964046,
+        "timestampMs": 51084.799937480464,
+        "confidence": null
+      },
+      {
+        "text": "crédito",
+        "startMs": 51227.031884964046,
+        "endMs": 51552.13347921226,
+        "timestampMs": 51389.582682088156,
+        "confidence": null
+      },
+      {
+        "text": "no",
+        "startMs": 51552.13347921226,
+        "endMs": 51816.27852453892,
+        "timestampMs": 51684.20600187559,
+        "confidence": null
+      },
+      {
+        "text": "puede",
+        "startMs": 51816.27852453892,
+        "endMs": 52060.10472022507,
+        "timestampMs": 51938.191622382,
+        "confidence": null
+      },
+      {
+        "text": "volver",
+        "startMs": 52060.10472022507,
+        "endMs": 52222.65551734918,
+        "timestampMs": 52141.38011878713,
+        "confidence": null
+      },
+      {
+        "text": "a",
+        "startMs": 52222.65551734918,
+        "endMs": 52446.16286339482,
+        "timestampMs": 52334.409190372,
+        "confidence": null
+      },
+      {
+        "text": "contarse.",
+        "startMs": 52446.16286339482,
+        "endMs": 52850,
+        "timestampMs": 52720.46733354173,
+        "confidence": null
+      },
+      {
+        "text": "Hoy,",
+        "startMs": 53406.00271035307,
+        "endMs": 53424.189339812525,
+        "timestampMs": 53415.0960250828,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 53897.041705758296,
+        "endMs": 54188.02777710955,
+        "timestampMs": 54042.53474143392,
+        "confidence": null
+      },
+      {
+        "text": "proyecto",
+        "startMs": 54188.02777710955,
+        "endMs": 54460.82721900134,
+        "timestampMs": 54324.42749805544,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 54460.82721900134,
+        "endMs": 54697.25340197423,
+        "timestampMs": 54579.04031048779,
+        "confidence": null
+      },
+      {
+        "text": "ley",
+        "startMs": 54697.25340197423,
+        "endMs": 55079.17262062274,
+        "timestampMs": 54888.21301129848,
+        "confidence": null
+      },
+      {
+        "text": "se",
+        "startMs": 55079.17262062274,
+        "endMs": 55351.972062514535,
+        "timestampMs": 55215.57234156864,
+        "confidence": null
+      },
+      {
+        "text": "debate",
+        "startMs": 55351.972062514535,
+        "endMs": 55552.024986568525,
+        "timestampMs": 55451.99852454152,
+        "confidence": null
+      },
+      {
+        "text": "en",
+        "startMs": 55552.024986568525,
+        "endMs": 55642.95813386578,
+        "timestampMs": 55597.49156021715,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 55642.95813386578,
+        "endMs": 55824.82442846032,
+        "timestampMs": 55733.89128116304,
+        "confidence": null
+      },
+      {
+        "text": "Senado",
+        "startMs": 55824.82442846032,
+        "endMs": 56097.62387035211,
+        "timestampMs": 55961.22414940621,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 56097.62387035211,
+        "endMs": 56188.55701764937,
+        "timestampMs": 56143.09044400074,
+        "confidence": null
+      },
+      {
+        "text": "la",
+        "startMs": 56188.55701764937,
+        "endMs": 56279.490164946634,
+        "timestampMs": 56234.02359129801,
+        "confidence": null
+      },
+      {
+        "text": "Nación",
+        "startMs": 56279.490164946634,
+        "endMs": 56734.15590143296,
+        "timestampMs": 56506.8230331898,
+        "confidence": null
+      },
+      {
+        "text": "Argentina.",
+        "startMs": 56734.15590143296,
+        "endMs": 56825.08904873023,
+        "timestampMs": 56779.622475081596,
+        "confidence": null
+      }
+    ]
+  },
+  "matias": {
+    "nombre": "ElevenLabs · Matias — Argentine Customer Service",
+    "archivo": "005-mercado-carbono/voces/matias.wav",
+    "version": "1e65710084f3",
+    "palabras": [
+      {
+        "text": "¿Quién",
+        "startMs": 69.99496966939296,
+        "endMs": 599.5515917566601,
+        "timestampMs": 334.7732807130265,
+        "confidence": null
+      },
+      {
+        "text": "compra",
+        "startMs": 599.5515917566601,
+        "endMs": 754.005606532113,
+        "timestampMs": 676.7785991443867,
+        "confidence": null
+      },
+      {
+        "text": "una",
+        "startMs": 754.005606532113,
+        "endMs": 952.5893398148381,
+        "timestampMs": 853.2974731734757,
+        "confidence": null
+      },
+      {
+        "text": "tonelada",
+        "startMs": 952.5893398148381,
+        "endMs": 1460.0811026484691,
+        "timestampMs": 1206.3352212316533,
+        "confidence": null
+      },
+      {
+        "text": "invisible?",
+        "startMs": 1460.0811026484691,
+        "endMs": 1970,
+        "timestampMs": 1757.9567025725567,
+        "confidence": null
+      },
+      {
+        "text": "Te",
+        "startMs": 2170.4747344912766,
+        "endMs": 2434.347774569377,
+        "timestampMs": 2302.4112545303274,
+        "confidence": null
+      },
+      {
+        "text": "explico",
+        "startMs": 2434.347774569377,
+        "endMs": 2962.0938547255787,
+        "timestampMs": 2698.2208146474786,
+        "confidence": null
+      },
+      {
+        "text": "en",
+        "startMs": 2962.0938547255787,
+        "endMs": 3083.881411684702,
+        "timestampMs": 3022.9876332051404,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 3083.881411684702,
+        "endMs": 3246.2648209635336,
+        "timestampMs": 3165.073116324118,
+        "confidence": null
+      },
+      {
+        "text": "minuto",
+        "startMs": 3246.2648209635336,
+        "endMs": 3794.308827279589,
+        "timestampMs": 3520.2868241215606,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 3794.308827279589,
+        "endMs": 3956.69223655842,
+        "timestampMs": 3875.5005319190045,
+        "confidence": null
+      },
+      {
+        "text": "qué",
+        "startMs": 3956.69223655842,
+        "endMs": 4098.777719677397,
+        "timestampMs": 4027.734978117908,
+        "confidence": null
+      },
+      {
+        "text": "se",
+        "startMs": 4098.777719677397,
+        "endMs": 4342.352833595644,
+        "timestampMs": 4220.56527663652,
+        "confidence": null
+      },
+      {
+        "text": "trata",
+        "startMs": 4342.352833595644,
+        "endMs": 4464.140390554768,
+        "timestampMs": 4403.246612075206,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 4464.140390554768,
+        "endMs": 4748.311356792721,
+        "timestampMs": 4606.225873673744,
+        "confidence": null
+      },
+      {
+        "text": "proyecto",
+        "startMs": 4748.311356792721,
+        "endMs": 5012.184396870822,
+        "timestampMs": 4880.2478768317715,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 5012.184396870822,
+        "endMs": 5235.461584629215,
+        "timestampMs": 5123.822990750019,
+        "confidence": null
+      },
+      {
+        "text": "mercados",
+        "startMs": 5235.461584629215,
+        "endMs": 5519.63255086717,
+        "timestampMs": 5377.547067748193,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 5519.63255086717,
+        "endMs": 5844.399369424831,
+        "timestampMs": 5682.015960146,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 5844.399369424831,
+        "endMs": 6010,
+        "timestampMs": 6010,
+        "confidence": null
+      },
+      {
+        "text": "Producir",
+        "startMs": 6512.139051005852,
+        "endMs": 7036.069202089252,
+        "timestampMs": 6774.104126547552,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 7036.069202089252,
+        "endMs": 7288.331867425704,
+        "timestampMs": 7162.200534757479,
+        "confidence": null
+      },
+      {
+        "text": "consumir",
+        "startMs": 7288.331867425704,
+        "endMs": 7889.881300151092,
+        "timestampMs": 7589.106583788397,
+        "confidence": null
+      },
+      {
+        "text": "genera",
+        "startMs": 7889.881300151092,
+        "endMs": 8297.382528771514,
+        "timestampMs": 8093.631914461302,
+        "confidence": null
+      },
+      {
+        "text": "gases",
+        "startMs": 8297.382528771514,
+        "endMs": 8452.621092055484,
+        "timestampMs": 8375.0018104135,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 8452.621092055484,
+        "endMs": 8704.883757391937,
+        "timestampMs": 8578.75242472371,
+        "confidence": null
+      },
+      {
+        "text": "efecto",
+        "startMs": 8704.883757391937,
+        "endMs": 8860.122320675908,
+        "timestampMs": 8782.503039033923,
+        "confidence": null
+      },
+      {
+        "text": "invernadero:",
+        "startMs": 8860.122320675908,
+        "endMs": 9636.31513709576,
+        "timestampMs": 9248.218728885833,
+        "confidence": null
+      },
+      {
+        "text": "nuestra",
+        "startMs": 9946.792263663701,
+        "endMs": 10276.674210642139,
+        "timestampMs": 10111.73323715292,
+        "confidence": null
+      },
+      {
+        "text": "huella",
+        "startMs": 10276.674210642139,
+        "endMs": 10490.127235157597,
+        "timestampMs": 10383.400722899867,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 10490.127235157597,
+        "endMs": 10800.60436172554,
+        "timestampMs": 10645.36579844157,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 10800.60436172554,
+        "endMs": 10917.033284188516,
+        "timestampMs": 10858.818822957026,
+        "confidence": null
+      },
+      {
+        "text": "Primero,",
+        "startMs": 11464.32293001247,
+        "endMs": 12114.65860366593,
+        "timestampMs": 11789.4907668392,
+        "confidence": null
+      },
+      {
+        "text": "hay",
+        "startMs": 12114.65860366593,
+        "endMs": 12259.17764225559,
+        "timestampMs": 12186.91812296076,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 12259.17764225559,
+        "endMs": 12500.042706571685,
+        "timestampMs": 12379.610174413638,
+        "confidence": null
+      },
+      {
+        "text": "reducir",
+        "startMs": 12500.042706571685,
+        "endMs": 12885.42680947744,
+        "timestampMs": 12692.734758024564,
+        "confidence": null
+      },
+      {
+        "text": "las",
+        "startMs": 12885.42680947744,
+        "endMs": 13054.03235449871,
+        "timestampMs": 12969.729581988075,
+        "confidence": null
+      },
+      {
+        "text": "emisiones.",
+        "startMs": 13054.03235449871,
+        "endMs": 13583.333333333332,
+        "timestampMs": 13463.502963836074,
+        "confidence": null
+      },
+      {
+        "text": "Después,",
+        "startMs": 14013.465324080375,
+        "endMs": 14422.77271284075,
+        "timestampMs": 14218.119018460562,
+        "confidence": null
+      },
+      {
+        "text": "compensar",
+        "startMs": 14755.334966208555,
+        "endMs": 15522.786320134257,
+        "timestampMs": 15139.060643171408,
+        "confidence": null
+      },
+      {
+        "text": "parte",
+        "startMs": 15522.786320134257,
+        "endMs": 15727.440014514445,
+        "timestampMs": 15625.113167324353,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 15727.440014514445,
+        "endMs": 15855.348573502062,
+        "timestampMs": 15791.394294008252,
+        "confidence": null
+      },
+      {
+        "text": "las",
+        "startMs": 15855.348573502062,
+        "endMs": 15983.257132489683,
+        "timestampMs": 15919.302852995874,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 15983.257132489683,
+        "endMs": 16264.655962262437,
+        "timestampMs": 16123.956547376061,
+        "confidence": null
+      },
+      {
+        "text": "todavía",
+        "startMs": 16264.655962262437,
+        "endMs": 16520.473080237673,
+        "timestampMs": 16392.564521250057,
+        "confidence": null
+      },
+      {
+        "text": "no",
+        "startMs": 16520.473080237673,
+        "endMs": 16827.45362180796,
+        "timestampMs": 16673.963351022812,
+        "confidence": null
+      },
+      {
+        "text": "podemos",
+        "startMs": 16827.45362180796,
+        "endMs": 17134.43416337824,
+        "timestampMs": 16980.943892593095,
+        "confidence": null
+      },
+      {
+        "text": "evitar.",
+        "startMs": 17262.342722365855,
+        "endMs": 17443.333333333336,
+        "timestampMs": 17443.333333333336,
+        "confidence": null
+      },
+      {
+        "text": "¿Cómo?",
+        "startMs": 17824.116983597185,
+        "endMs": 18241.179175470294,
+        "timestampMs": 18032.64807953374,
+        "confidence": null
+      },
+      {
+        "text": "Con",
+        "startMs": 18679.094476937054,
+        "endMs": 18929.33179206092,
+        "timestampMs": 18804.213134498983,
+        "confidence": null
+      },
+      {
+        "text": "proyectos",
+        "startMs": 18929.33179206092,
+        "endMs": 19200.422216778432,
+        "timestampMs": 19064.877004419675,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 19200.422216778432,
+        "endMs": 19325.540874340364,
+        "timestampMs": 19262.981545559403,
+        "confidence": null
+      },
+      {
+        "text": "evitan",
+        "startMs": 19325.540874340364,
+        "endMs": 19638.337518245193,
+        "timestampMs": 19481.939196292777,
+        "confidence": null
+      },
+      {
+        "text": "emisiones",
+        "startMs": 19638.337518245193,
+        "endMs": 20263.93080605485,
+        "timestampMs": 19951.13416215002,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 20263.93080605485,
+        "endMs": 20493.315011585062,
+        "timestampMs": 20378.622908819958,
+        "confidence": null
+      },
+      {
+        "text": "capturan",
+        "startMs": 20493.315011585062,
+        "endMs": 21014.642751426443,
+        "timestampMs": 20753.97888150575,
+        "confidence": null
+      },
+      {
+        "text": "gases:",
+        "startMs": 21014.642751426443,
+        "endMs": 21244.026956956648,
+        "timestampMs": 21129.334854191544,
+        "confidence": null
+      },
+      {
+        "text": "bosques,",
+        "startMs": 21848.76713517265,
+        "endMs": 22349.24176542038,
+        "timestampMs": 22099.004450296514,
+        "confidence": null
+      },
+      {
+        "text": "suelos,",
+        "startMs": 22495.213532575963,
+        "endMs": 22953.98194363638,
+        "timestampMs": 22724.59773810617,
+        "confidence": null
+      },
+      {
+        "text": "residuos",
+        "startMs": 23245.925477947556,
+        "endMs": 23746.400108195277,
+        "timestampMs": 23496.162793071417,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 23746.400108195277,
+        "endMs": 23996.63742331914,
+        "timestampMs": 23871.51876575721,
+        "confidence": null
+      },
+      {
+        "text": "energía",
+        "startMs": 23996.63742331914,
+        "endMs": 24351.140286411282,
+        "timestampMs": 24173.88885486521,
+        "confidence": null
+      },
+      {
+        "text": "limpia.",
+        "startMs": 24351.140286411282,
+        "endMs": 24497.11205356687,
+        "timestampMs": 24424.126169989075,
+        "confidence": null
+      },
+      {
+        "text": "Un",
+        "startMs": 25036.412258729928,
+        "endMs": 25346.711359952853,
+        "timestampMs": 25191.56180934139,
+        "confidence": null
+      },
+      {
+        "text": "experto",
+        "startMs": 25346.711359952853,
+        "endMs": 25800.22543097097,
+        "timestampMs": 25573.46839546191,
+        "confidence": null
+      },
+      {
+        "text": "verifica",
+        "startMs": 25800.22543097097,
+        "endMs": 26206.00117872403,
+        "timestampMs": 26003.113304847502,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 26206.00117872403,
+        "endMs": 26778.861057904815,
+        "timestampMs": 26492.431118314424,
+        "confidence": null
+      },
+      {
+        "text": "resultados",
+        "startMs": 26778.861057904815,
+        "endMs": 27280.113452188005,
+        "timestampMs": 27029.48725504641,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 27280.113452188005,
+        "endMs": 27399.459260350668,
+        "timestampMs": 27339.786356269335,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 27399.459260350668,
+        "endMs": 27590.41255341093,
+        "timestampMs": 27494.935906880797,
+        "confidence": null
+      },
+      {
+        "text": "estándar",
+        "startMs": 27590.41255341093,
+        "endMs": 27972.31913953145,
+        "timestampMs": 27781.365846471188,
+        "confidence": null
+      },
+      {
+        "text": "emite",
+        "startMs": 27972.31913953145,
+        "endMs": 28282.618240754382,
+        "timestampMs": 28127.46869014292,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 28282.618240754382,
+        "endMs": 28521.30985707971,
+        "timestampMs": 28401.96404891704,
+        "confidence": null
+      },
+      {
+        "text": "créditos.",
+        "startMs": 28521.30985707971,
+        "endMs": 28783.870635037565,
+        "timestampMs": 28652.590246058637,
+        "confidence": null
+      },
+      {
+        "text": "Cada",
+        "startMs": 29488.897559291065,
+        "endMs": 29721.09352894652,
+        "timestampMs": 29604.995544118792,
+        "confidence": null
+      },
+      {
+        "text": "crédito",
+        "startMs": 29721.09352894652,
+        "endMs": 30707.926399982174,
+        "timestampMs": 30214.509964464345,
+        "confidence": null
+      },
+      {
+        "text": "representa",
+        "startMs": 30707.926399982174,
+        "endMs": 30940.122369637626,
+        "timestampMs": 30824.024384809898,
+        "confidence": null
+      },
+      {
+        "text": "una",
+        "startMs": 30940.122369637626,
+        "endMs": 31114.269346879213,
+        "timestampMs": 31027.19585825842,
+        "confidence": null
+      },
+      {
+        "text": "tonelada",
+        "startMs": 31114.269346879213,
+        "endMs": 31598.010950328062,
+        "timestampMs": 31356.140148603637,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 31598.010950328062,
+        "endMs": 31772.15792756965,
+        "timestampMs": 31685.08443894886,
+        "confidence": null
+      },
+      {
+        "text": "dióxido",
+        "startMs": 31772.15792756965,
+        "endMs": 32159.15121032874,
+        "timestampMs": 31965.65456894919,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 32159.15121032874,
+        "endMs": 32468.745836535996,
+        "timestampMs": 32313.948523432366,
+        "confidence": null
+      },
+      {
+        "text": "carbono",
+        "startMs": 32468.745836535996,
+        "endMs": 32700.941806191444,
+        "timestampMs": 32584.84382136372,
+        "confidence": null
+      },
+      {
+        "text": "equivalente",
+        "startMs": 32700.941806191444,
+        "endMs": 33087.93508895052,
+        "timestampMs": 32894.43844757099,
+        "confidence": null
+      },
+      {
+        "text": "evitada,",
+        "startMs": 33087.93508895052,
+        "endMs": 33494.278035847565,
+        "timestampMs": 33339.48072274394,
+        "confidence": null
+      },
+      {
+        "text": "reducida",
+        "startMs": 33919.97064688255,
+        "endMs": 34500.46057102117,
+        "timestampMs": 34210.21560895187,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 34500.46057102117,
+        "endMs": 34752.006204814585,
+        "timestampMs": 34626.23338791788,
+        "confidence": null
+      },
+      {
+        "text": "retirada.",
+        "startMs": 34752.006204814585,
+        "endMs": 35056.666666666664,
+        "timestampMs": 35056.666666666664,
+        "confidence": null
+      },
+      {
+        "text": "Empresas",
+        "startMs": 35581.002693889124,
+        "endMs": 36155.85027647809,
+        "timestampMs": 35868.426485183605,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 36155.85027647809,
+        "endMs": 36484.334609386075,
+        "timestampMs": 36320.09244293209,
+        "confidence": null
+      },
+      {
+        "text": "países",
+        "startMs": 36484.334609386075,
+        "endMs": 36730.69785906706,
+        "timestampMs": 36607.51623422657,
+        "confidence": null
+      },
+      {
+        "text": "con",
+        "startMs": 36730.69785906706,
+        "endMs": 36936.00056713455,
+        "timestampMs": 36833.34921310081,
+        "confidence": null
+      },
+      {
+        "text": "metas",
+        "startMs": 36936.00056713455,
+        "endMs": 37120.77300439529,
+        "timestampMs": 37028.386785764924,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 37120.77300439529,
+        "endMs": 37326.07571246278,
+        "timestampMs": 37223.42435842904,
+        "confidence": null
+      },
+      {
+        "text": "reducción",
+        "startMs": 37326.07571246278,
+        "endMs": 37531.37842053027,
+        "timestampMs": 37428.727066496525,
+        "confidence": null
+      },
+      {
+        "text": "compran",
+        "startMs": 38003.574649085494,
+        "endMs": 38332.058981993476,
+        "timestampMs": 38167.81681553949,
+        "confidence": null
+      },
+      {
+        "text": "esos",
+        "startMs": 38332.058981993476,
+        "endMs": 38598.95250248121,
+        "timestampMs": 38465.50574223734,
+        "confidence": null
+      },
+      {
+        "text": "créditos.",
+        "startMs": 38598.95250248121,
+        "endMs": 38986.666666666664,
+        "timestampMs": 38986.666666666664,
+        "confidence": null
+      },
+      {
+        "text": "Por",
+        "startMs": 39263.00920097843,
+        "endMs": 39554.083535468286,
+        "timestampMs": 39408.54636822335,
+        "confidence": null
+      },
+      {
+        "text": "normas,",
+        "startMs": 39554.083535468286,
+        "endMs": 39966.43884266223,
+        "timestampMs": 39760.261189065255,
+        "confidence": null
+      },
+      {
+        "text": "exigencias",
+        "startMs": 40136.23220444799,
+        "endMs": 40645.61228980523,
+        "timestampMs": 40390.92224712661,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 40645.61228980523,
+        "endMs": 40791.14945705015,
+        "timestampMs": 40718.3808734277,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 40791.14945705015,
+        "endMs": 41057.96759699918,
+        "timestampMs": 40924.558527024674,
+        "confidence": null
+      },
+      {
+        "text": "mercados",
+        "startMs": 41057.96759699918,
+        "endMs": 41664.37246051971,
+        "timestampMs": 41361.17002875944,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 41664.37246051971,
+        "endMs": 41955.44679500957,
+        "timestampMs": 41809.909627764646,
+        "confidence": null
+      },
+      {
+        "text": "compromisos",
+        "startMs": 41955.44679500957,
+        "endMs": 42246.52112949942,
+        "timestampMs": 42100.98396225449,
+        "confidence": null
+      },
+      {
+        "text": "ambientales.",
+        "startMs": 42464.82688036682,
+        "endMs": 43036.66666666667,
+        "timestampMs": 42901.43838210159,
+        "confidence": null
+      },
+      {
+        "text": "Los",
+        "startMs": 43518.80964688584,
+        "endMs": 43784.47233900797,
+        "timestampMs": 43651.6409929469,
+        "confidence": null
+      },
+      {
+        "text": "proyectos",
+        "startMs": 43784.47233900797,
+        "endMs": 44091.0062145335,
+        "timestampMs": 43937.739276770735,
+        "confidence": null
+      },
+      {
+        "text": "venden",
+        "startMs": 44091.0062145335,
+        "endMs": 44458.846865164145,
+        "timestampMs": 44274.92653984882,
+        "confidence": null
+      },
+      {
+        "text": "reducciones",
+        "startMs": 44458.846865164145,
+        "endMs": 44887.9942908999,
+        "timestampMs": 44673.42057803202,
+        "confidence": null
+      },
+      {
+        "text": "verificadas",
+        "startMs": 44887.9942908999,
+        "endMs": 45644.11118386289,
+        "timestampMs": 45266.0527373814,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 45644.11118386289,
+        "endMs": 45848.467100879905,
+        "timestampMs": 45746.2891423714,
+        "confidence": null
+      },
+      {
+        "text": "reciben",
+        "startMs": 45848.467100879905,
+        "endMs": 46073.25860959865,
+        "timestampMs": 45960.86285523928,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 46073.25860959865,
+        "endMs": 46195.87215980886,
+        "timestampMs": 46134.56538470375,
+        "confidence": null
+      },
+      {
+        "text": "pago.",
+        "startMs": 46195.87215980886,
+        "endMs": 46379.79248512418,
+        "timestampMs": 46287.832322466515,
+        "confidence": null
+      },
+      {
+        "text": "Ese",
+        "startMs": 47360.70088680589,
+        "endMs": 47605.92798722632,
+        "timestampMs": 47483.3144370161,
+        "confidence": null
+      },
+      {
+        "text": "intercambio",
+        "startMs": 47605.92798722632,
+        "endMs": 48239.431329979096,
+        "timestampMs": 47922.67965860271,
+        "confidence": null
+      },
+      {
+        "text": "es",
+        "startMs": 48239.431329979096,
+        "endMs": 48341.60928848761,
+        "timestampMs": 48290.520309233354,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 48341.60928848761,
+        "endMs": 48668.57875571485,
+        "timestampMs": 48505.09402210123,
+        "confidence": null
+      },
+      {
+        "text": "mercado",
+        "startMs": 48668.57875571485,
+        "endMs": 48811.62789762677,
+        "timestampMs": 48740.103326670804,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 48811.62789762677,
+        "endMs": 49159.032956555704,
+        "timestampMs": 48985.330427091234,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 49159.032956555704,
+        "endMs": 49296.666666666664,
+        "timestampMs": 49296.666666666664,
+        "confidence": null
+      },
+      {
+        "text": "Una",
+        "startMs": 49799.138225579896,
+        "endMs": 49971.87274590942,
+        "timestampMs": 49885.50548574466,
+        "confidence": null
+      },
+      {
+        "text": "vez",
+        "startMs": 49971.87274590942,
+        "endMs": 50193.959986333095,
+        "timestampMs": 50082.91636612125,
+        "confidence": null
+      },
+      {
+        "text": "usado,",
+        "startMs": 50193.959986333095,
+        "endMs": 50810.86898750997,
+        "timestampMs": 50502.41448692153,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 50835.54534755704,
+        "endMs": 51106.985308074865,
+        "timestampMs": 50971.265327815956,
+        "confidence": null
+      },
+      {
+        "text": "crédito",
+        "startMs": 51106.985308074865,
+        "endMs": 51452.45434873392,
+        "timestampMs": 51279.7198284044,
+        "confidence": null
+      },
+      {
+        "text": "no",
+        "startMs": 51452.45434873392,
+        "endMs": 51674.5415891576,
+        "timestampMs": 51563.497968945754,
+        "confidence": null
+      },
+      {
+        "text": "puede",
+        "startMs": 51674.5415891576,
+        "endMs": 51945.981549675416,
+        "timestampMs": 51810.26156941651,
+        "confidence": null
+      },
+      {
+        "text": "volver",
+        "startMs": 51945.981549675416,
+        "endMs": 52143.39243005201,
+        "timestampMs": 52044.686989863716,
+        "confidence": null
+      },
+      {
+        "text": "a",
+        "startMs": 52143.39243005201,
+        "endMs": 52390.15603052277,
+        "timestampMs": 52266.77423028739,
+        "confidence": null
+      },
+      {
+        "text": "contarse.",
+        "startMs": 52390.15603052277,
+        "endMs": 52488.86147071107,
+        "timestampMs": 52439.508750616915,
+        "confidence": null
+      },
+      {
+        "text": "Hoy,",
+        "startMs": 53399.444903764954,
+        "endMs": 53580.90909899098,
+        "timestampMs": 53490.17700137796,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 53722.04791750012,
+        "endMs": 53964.000177801485,
+        "timestampMs": 53843.0240476508,
+        "confidence": null
+      },
+      {
+        "text": "proyecto",
+        "startMs": 53964.000177801485,
+        "endMs": 54185.78974974441,
+        "timestampMs": 54074.894963772946,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 54185.78974974441,
+        "endMs": 54427.74201004578,
+        "timestampMs": 54306.7658798951,
+        "confidence": null
+      },
+      {
+        "text": "ley",
+        "startMs": 54427.74201004578,
+        "endMs": 54810.8330888563,
+        "timestampMs": 54619.287549451044,
+        "confidence": null
+      },
+      {
+        "text": "se",
+        "startMs": 54810.8330888563,
+        "endMs": 55113.273414233016,
+        "timestampMs": 54962.053251544654,
+        "confidence": null
+      },
+      {
+        "text": "debate",
+        "startMs": 55113.273414233016,
+        "endMs": 55476.20180468508,
+        "timestampMs": 55294.73760945904,
+        "confidence": null
+      },
+      {
+        "text": "en",
+        "startMs": 55476.20180468508,
+        "endMs": 55577.01524647731,
+        "timestampMs": 55526.60852558119,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 55577.01524647731,
+        "endMs": 55758.47944170334,
+        "timestampMs": 55667.74734409033,
+        "confidence": null
+      },
+      {
+        "text": "Senado",
+        "startMs": 55758.47944170334,
+        "endMs": 56020.59439036316,
+        "timestampMs": 55889.536916033256,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 56020.59439036316,
+        "endMs": 56121.407832155404,
+        "timestampMs": 56071.00111125929,
+        "confidence": null
+      },
+      {
+        "text": "la",
+        "startMs": 56121.407832155404,
+        "endMs": 56222.221273947645,
+        "timestampMs": 56171.81455305153,
+        "confidence": null
+      },
+      {
+        "text": "Nación",
+        "startMs": 56222.221273947645,
+        "endMs": 56726.28848290884,
+        "timestampMs": 56474.25487842825,
+        "confidence": null
+      },
+      {
+        "text": "Argentina.",
+        "startMs": 56726.28848290884,
+        "endMs": 56946.66666666667,
+        "timestampMs": 56887.58998977643,
+        "confidence": null
+      }
+    ]
+  },
+  "barbie": {
+    "nombre": "ElevenLabs · Barbie — Warm Bright Professional",
+    "archivo": "005-mercado-carbono/voces/barbie.wav",
+    "version": "b1f92195c270",
+    "palabras": [
+      {
+        "text": "¿Quién",
+        "startMs": 86.17016823659368,
+        "endMs": 621.9901848194651,
+        "timestampMs": 354.08017652802937,
+        "confidence": null
+      },
+      {
+        "text": "compra",
+        "startMs": 621.9901848194651,
+        "endMs": 807.4663444058436,
+        "timestampMs": 714.7282646126544,
+        "confidence": null
+      },
+      {
+        "text": "una",
+        "startMs": 807.4663444058436,
+        "endMs": 1013.5509661684865,
+        "timestampMs": 910.5086552871652,
+        "confidence": null
+      },
+      {
+        "text": "tonelada",
+        "startMs": 1013.5509661684865,
+        "endMs": 1569.9794449276221,
+        "timestampMs": 1291.7652055480542,
+        "confidence": null
+      },
+      {
+        "text": "invisible?",
+        "startMs": 1569.9794449276221,
+        "endMs": 1673.0217558089435,
+        "timestampMs": 1621.500600368283,
+        "confidence": null
+      },
+      {
+        "text": "Te",
+        "startMs": 2181.625536193746,
+        "endMs": 2497.725789715777,
+        "timestampMs": 2339.6756629547613,
+        "confidence": null
+      },
+      {
+        "text": "explico",
+        "startMs": 2497.725789715777,
+        "endMs": 2813.826043237808,
+        "timestampMs": 2655.775916476792,
+        "confidence": null
+      },
+      {
+        "text": "en",
+        "startMs": 2813.826043237808,
+        "endMs": 2940.26614464662,
+        "timestampMs": 2877.046093942214,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 2940.26614464662,
+        "endMs": 3172.0729972294425,
+        "timestampMs": 3056.169570938031,
+        "confidence": null
+      },
+      {
+        "text": "minuto",
+        "startMs": 3172.0729972294425,
+        "endMs": 3488.173250751473,
+        "timestampMs": 3330.1231239904578,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 3488.173250751473,
+        "endMs": 3614.613352160285,
+        "timestampMs": 3551.393301455879,
+        "confidence": null
+      },
+      {
+        "text": "qué",
+        "startMs": 3614.613352160285,
+        "endMs": 3762.1268038039,
+        "timestampMs": 3688.370077982093,
+        "confidence": null
+      },
+      {
+        "text": "se",
+        "startMs": 3762.1268038039,
+        "endMs": 4057.153707091129,
+        "timestampMs": 3909.6402554475144,
+        "confidence": null
+      },
+      {
+        "text": "trata",
+        "startMs": 4057.153707091129,
+        "endMs": 4204.667158734744,
+        "timestampMs": 4130.910432912936,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 4204.667158734744,
+        "endMs": 4583.98746296118,
+        "timestampMs": 4394.327310847962,
+        "confidence": null
+      },
+      {
+        "text": "proyecto",
+        "startMs": 4583.98746296118,
+        "endMs": 4836.867665778805,
+        "timestampMs": 4710.427564369993,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 4836.867665778805,
+        "endMs": 5110.821218831232,
+        "timestampMs": 4973.844442305018,
+        "confidence": null
+      },
+      {
+        "text": "mercados",
+        "startMs": 5110.821218831232,
+        "endMs": 5426.921472353262,
+        "timestampMs": 5268.871345592246,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 5426.921472353262,
+        "endMs": 5890.5351775189065,
+        "timestampMs": 5658.728324936084,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 5890.5351775189065,
+        "endMs": 5911.608527753709,
+        "timestampMs": 5901.071852636308,
+        "confidence": null
+      },
+      {
+        "text": "Producir",
+        "startMs": 6518.5772375382785,
+        "endMs": 6880.177297115405,
+        "timestampMs": 6699.377267326841,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 6880.177297115405,
+        "endMs": 7165.651028360505,
+        "timestampMs": 7022.914162737955,
+        "confidence": null
+      },
+      {
+        "text": "consumir",
+        "startMs": 7165.651028360505,
+        "endMs": 7793.693237099724,
+        "timestampMs": 7479.672132730115,
+        "confidence": null
+      },
+      {
+        "text": "genera",
+        "startMs": 7793.693237099724,
+        "endMs": 8231.419625008877,
+        "timestampMs": 8012.5564310542995,
+        "confidence": null
+      },
+      {
+        "text": "gases",
+        "startMs": 8231.419625008877,
+        "endMs": 8421.735445838944,
+        "timestampMs": 8326.57753542391,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 8421.735445838944,
+        "endMs": 8726.24075916705,
+        "timestampMs": 8573.988102502995,
+        "confidence": null
+      },
+      {
+        "text": "efecto",
+        "startMs": 8726.24075916705,
+        "endMs": 8878.493415831104,
+        "timestampMs": 8802.367087499077,
+        "confidence": null
+      },
+      {
+        "text": "invernadero:",
+        "startMs": 8878.493415831104,
+        "endMs": 9658.788281234378,
+        "timestampMs": 9268.640848532741,
+        "confidence": null
+      },
+      {
+        "text": "nuestra",
+        "startMs": 10039.419922894509,
+        "endMs": 10210.70416164157,
+        "timestampMs": 10125.06204226804,
+        "confidence": null
+      },
+      {
+        "text": "huella",
+        "startMs": 10210.70416164157,
+        "endMs": 10439.08314663765,
+        "timestampMs": 10324.893654139609,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 10439.08314663765,
+        "endMs": 10800.683206214775,
+        "timestampMs": 10619.883176426214,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 10800.683206214775,
+        "endMs": 10819.714788297784,
+        "timestampMs": 10810.198997256279,
+        "confidence": null
+      },
+      {
+        "text": "Primero,",
+        "startMs": 11490.76579718231,
+        "endMs": 11927.832798623702,
+        "timestampMs": 11709.299297903008,
+        "confidence": null
+      },
+      {
+        "text": "hay",
+        "startMs": 12299.339749848885,
+        "endMs": 12430.459850281304,
+        "timestampMs": 12364.899800065094,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 12430.459850281304,
+        "endMs": 12670.846701074068,
+        "timestampMs": 12550.653275677685,
+        "confidence": null
+      },
+      {
+        "text": "reducir",
+        "startMs": 12670.846701074068,
+        "endMs": 13042.353652299249,
+        "timestampMs": 12856.60017668666,
+        "confidence": null
+      },
+      {
+        "text": "las",
+        "startMs": 13042.353652299249,
+        "endMs": 13239.033802947877,
+        "timestampMs": 13140.693727623562,
+        "confidence": null
+      },
+      {
+        "text": "emisiones.",
+        "startMs": 13239.033802947877,
+        "endMs": 13583.333333333332,
+        "timestampMs": 13523.127353884782,
+        "confidence": null
+      },
+      {
+        "text": "Después,",
+        "startMs": 14076.197139029853,
+        "endMs": 14495.310688060386,
+        "timestampMs": 14285.75391354512,
+        "confidence": null
+      },
+      {
+        "text": "compensar",
+        "startMs": 14804.131197872362,
+        "endMs": 15399.713609652596,
+        "timestampMs": 15101.922403762479,
+        "confidence": null
+      },
+      {
+        "text": "parte",
+        "startMs": 15399.713609652596,
+        "endMs": 15576.182472402294,
+        "timestampMs": 15487.948041027448,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 15576.182472402294,
+        "endMs": 15708.53411946457,
+        "timestampMs": 15642.358295933436,
+        "confidence": null
+      },
+      {
+        "text": "las",
+        "startMs": 15708.53411946457,
+        "endMs": 15862.944374370558,
+        "timestampMs": 15785.739246917565,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 15862.944374370558,
+        "endMs": 16171.764884182532,
+        "timestampMs": 16017.354629276546,
+        "confidence": null
+      },
+      {
+        "text": "todavía",
+        "startMs": 16171.764884182532,
+        "endMs": 16414.40957046337,
+        "timestampMs": 16293.087227322949,
+        "confidence": null
+      },
+      {
+        "text": "no",
+        "startMs": 16414.40957046337,
+        "endMs": 16767.34729596277,
+        "timestampMs": 16590.878433213067,
+        "confidence": null
+      },
+      {
+        "text": "podemos",
+        "startMs": 16767.34729596277,
+        "endMs": 17230.578060680728,
+        "timestampMs": 16998.96267832175,
+        "confidence": null
+      },
+      {
+        "text": "evitar.",
+        "startMs": 17230.578060680728,
+        "endMs": 17340.87109989929,
+        "timestampMs": 17285.724580290007,
+        "confidence": null
+      },
+      {
+        "text": "¿Cómo?",
+        "startMs": 17811.38448493453,
+        "endMs": 18020.873363306513,
+        "timestampMs": 17916.12892412052,
+        "confidence": null
+      },
+      {
+        "text": "Con",
+        "startMs": 18762.14170216122,
+        "endMs": 19019.974167849818,
+        "timestampMs": 18891.05793500552,
+        "confidence": null
+      },
+      {
+        "text": "proyectos",
+        "startMs": 19019.974167849818,
+        "endMs": 19438.95192459378,
+        "timestampMs": 19229.4630462218,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 19438.95192459378,
+        "endMs": 19551.753628332543,
+        "timestampMs": 19495.35277646316,
+        "confidence": null
+      },
+      {
+        "text": "evitan",
+        "startMs": 19551.753628332543,
+        "endMs": 19841.81515223221,
+        "timestampMs": 19696.784390282377,
+        "confidence": null
+      },
+      {
+        "text": "emisiones",
+        "startMs": 19841.81515223221,
+        "endMs": 20228.563850765102,
+        "timestampMs": 20035.18950149866,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 20228.563850765102,
+        "endMs": 20421.938200031553,
+        "timestampMs": 20325.251025398327,
+        "confidence": null
+      },
+      {
+        "text": "capturan",
+        "startMs": 20421.938200031553,
+        "endMs": 20905.374073197665,
+        "timestampMs": 20663.656136614605,
+        "confidence": null
+      },
+      {
+        "text": "gases:",
+        "startMs": 20905.374073197665,
+        "endMs": 21308.237300836092,
+        "timestampMs": 21106.805687016877,
+        "confidence": null
+      },
+      {
+        "text": "bosques,",
+        "startMs": 21646.642412052373,
+        "endMs": 22291.223576273856,
+        "timestampMs": 21968.932994163115,
+        "confidence": null
+      },
+      {
+        "text": "suelos,",
+        "startMs": 22452.36886732923,
+        "endMs": 23177.5226770784,
+        "timestampMs": 22814.945772203817,
+        "confidence": null
+      },
+      {
+        "text": "residuos",
+        "startMs": 23338.667968133774,
+        "endMs": 23805.98931219435,
+        "timestampMs": 23572.32864016406,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 23805.98931219435,
+        "endMs": 24047.70724877741,
+        "timestampMs": 23926.84828048588,
+        "confidence": null
+      },
+      {
+        "text": "energía",
+        "startMs": 24047.70724877741,
+        "endMs": 24402.226889099224,
+        "timestampMs": 24224.967068938317,
+        "confidence": null
+      },
+      {
+        "text": "limpia.",
+        "startMs": 24402.226889099224,
+        "endMs": 24576.666666666664,
+        "timestampMs": 24490.856799179677,
+        "confidence": null
+      },
+      {
+        "text": "Un",
+        "startMs": 25041.782908992416,
+        "endMs": 25279.458965330443,
+        "timestampMs": 25160.620937161428,
+        "confidence": null
+      },
+      {
+        "text": "experto",
+        "startMs": 25279.458965330443,
+        "endMs": 25681.679983748643,
+        "timestampMs": 25480.56947453954,
+        "confidence": null
+      },
+      {
+        "text": "verifica",
+        "startMs": 25681.679983748643,
+        "endMs": 26083.901002166844,
+        "timestampMs": 25882.79049295774,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 26083.901002166844,
+        "endMs": 26614.10143553629,
+        "timestampMs": 26349.00121885157,
+        "confidence": null
+      },
+      {
+        "text": "resultados",
+        "startMs": 26614.10143553629,
+        "endMs": 27253.998510292524,
+        "timestampMs": 26934.049972914407,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 27253.998510292524,
+        "endMs": 27363.695151679305,
+        "timestampMs": 27308.84683098591,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 27363.695151679305,
+        "endMs": 27601.371208017328,
+        "timestampMs": 27482.533179848317,
+        "confidence": null
+      },
+      {
+        "text": "estándar",
+        "startMs": 27601.371208017328,
+        "endMs": 28149.85441495124,
+        "timestampMs": 27875.612811484287,
+        "confidence": null
+      },
+      {
+        "text": "emite",
+        "startMs": 28149.85441495124,
+        "endMs": 28442.37879198266,
+        "timestampMs": 28296.11660346695,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 28442.37879198266,
+        "endMs": 28661.772074756223,
+        "timestampMs": 28552.075433369446,
+        "confidence": null
+      },
+      {
+        "text": "créditos.",
+        "startMs": 28661.772074756223,
+        "endMs": 28949.999999999996,
+        "timestampMs": 28844.599810400865,
+        "confidence": null
+      },
+      {
+        "text": "Cada",
+        "startMs": 29474.34780137975,
+        "endMs": 29730.98798686169,
+        "timestampMs": 29602.667894120717,
+        "confidence": null
+      },
+      {
+        "text": "crédito",
+        "startMs": 29730.98798686169,
+        "endMs": 30362.717674201867,
+        "timestampMs": 30046.85283053178,
+        "confidence": null
+      },
+      {
+        "text": "representa",
+        "startMs": 30362.717674201867,
+        "endMs": 30698.324070601335,
+        "timestampMs": 30530.520872401605,
+        "confidence": null
+      },
+      {
+        "text": "una",
+        "startMs": 30698.324070601335,
+        "endMs": 30935.222703353902,
+        "timestampMs": 30816.773386977624,
+        "confidence": null
+      },
+      {
+        "text": "tonelada",
+        "startMs": 30935.222703353902,
+        "endMs": 31507.727732505933,
+        "timestampMs": 31221.475217929918,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 31507.727732505933,
+        "endMs": 31665.660154340985,
+        "timestampMs": 31586.693943423463,
+        "confidence": null
+      },
+      {
+        "text": "dióxido",
+        "startMs": 31665.660154340985,
+        "endMs": 32099.974314387353,
+        "timestampMs": 31882.817234364167,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 32099.974314387353,
+        "endMs": 32475.06381624558,
+        "timestampMs": 32287.51906531647,
+        "confidence": null
+      },
+      {
+        "text": "carbono",
+        "startMs": 32475.06381624558,
+        "endMs": 32771.187107186284,
+        "timestampMs": 32623.125461715936,
+        "confidence": null
+      },
+      {
+        "text": "equivalente",
+        "startMs": 32771.187107186284,
+        "endMs": 33304.20903087956,
+        "timestampMs": 33037.69806903293,
+        "confidence": null
+      },
+      {
+        "text": "evitada,",
+        "startMs": 33304.20903087956,
+        "endMs": 33797.74784911407,
+        "timestampMs": 33550.97843999682,
+        "confidence": null
+      },
+      {
+        "text": "reducida",
+        "startMs": 33935.93871821974,
+        "endMs": 34468.96064191301,
+        "timestampMs": 34202.44968006638,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 34468.96064191301,
+        "endMs": 34745.34238012433,
+        "timestampMs": 34607.151511018674,
+        "confidence": null
+      },
+      {
+        "text": "retirada.",
+        "startMs": 34745.34238012433,
+        "endMs": 35021.72411833567,
+        "timestampMs": 34883.53324923,
+        "confidence": null
+      },
+      {
+        "text": "Empresas",
+        "startMs": 35577.863535693694,
+        "endMs": 35951.27453657353,
+        "timestampMs": 35764.56903613361,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 35951.27453657353,
+        "endMs": 36302.72018446043,
+        "timestampMs": 36126.99736051697,
+        "confidence": null
+      },
+      {
+        "text": "países",
+        "startMs": 36302.72018446043,
+        "endMs": 36610.235126361455,
+        "timestampMs": 36456.47765541094,
+        "confidence": null
+      },
+      {
+        "text": "con",
+        "startMs": 36610.235126361455,
+        "endMs": 36829.888656290765,
+        "timestampMs": 36720.06189132611,
+        "confidence": null
+      },
+      {
+        "text": "metas",
+        "startMs": 36829.888656290765,
+        "endMs": 37049.54218622008,
+        "timestampMs": 36939.71542125542,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 37049.54218622008,
+        "endMs": 37269.195716149385,
+        "timestampMs": 37159.36895118473,
+        "confidence": null
+      },
+      {
+        "text": "reducción",
+        "startMs": 37269.195716149385,
+        "endMs": 37906.19095294439,
+        "timestampMs": 37587.693334546886,
+        "confidence": null
+      },
+      {
+        "text": "compran",
+        "startMs": 37906.19095294439,
+        "endMs": 38279.60195382421,
+        "timestampMs": 38092.896453384295,
+        "confidence": null
+      },
+      {
+        "text": "esos",
+        "startMs": 38279.60195382421,
+        "endMs": 38609.08224871818,
+        "timestampMs": 38444.3421012712,
+        "confidence": null
+      },
+      {
+        "text": "créditos.",
+        "startMs": 38609.08224871818,
+        "endMs": 38986.666666666664,
+        "timestampMs": 38817.75310215103,
+        "confidence": null
+      },
+      {
+        "text": "Por",
+        "startMs": 39267.88692175899,
+        "endMs": 39568.6674281363,
+        "timestampMs": 39418.27717494764,
+        "confidence": null
+      },
+      {
+        "text": "normas,",
+        "startMs": 39568.6674281363,
+        "endMs": 39976.86954393408,
+        "timestampMs": 39772.76848603518,
+        "confidence": null
+      },
+      {
+        "text": "exigencias",
+        "startMs": 40213.19708465911,
+        "endMs": 40771.78945364554,
+        "timestampMs": 40492.49326915232,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 40771.78945364554,
+        "endMs": 40922.179706834184,
+        "timestampMs": 40846.984580239856,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 40922.179706834184,
+        "endMs": 41179.99156944331,
+        "timestampMs": 41051.08563813875,
+        "confidence": null
+      },
+      {
+        "text": "mercados",
+        "startMs": 41179.99156944331,
+        "endMs": 41738.58393842974,
+        "timestampMs": 41459.28775393652,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 41738.58393842974,
+        "endMs": 42039.364444807055,
+        "timestampMs": 41888.97419161839,
+        "confidence": null
+      },
+      {
+        "text": "compromisos",
+        "startMs": 42039.364444807055,
+        "endMs": 42576.47249190939,
+        "timestampMs": 42307.91846835822,
+        "confidence": null
+      },
+      {
+        "text": "ambientales.",
+        "startMs": 42576.47249190939,
+        "endMs": 43036.66666666667,
+        "timestampMs": 42952.448124881026,
+        "confidence": null
+      },
+      {
+        "text": "Los",
+        "startMs": 43508.81237580295,
+        "endMs": 43771.892924811684,
+        "timestampMs": 43640.35265030732,
+        "confidence": null
+      },
+      {
+        "text": "proyectos",
+        "startMs": 43771.892924811684,
+        "endMs": 44314.49655714219,
+        "timestampMs": 44043.194740976935,
+        "confidence": null
+      },
+      {
+        "text": "venden",
+        "startMs": 44314.49655714219,
+        "endMs": 44626.90470909007,
+        "timestampMs": 44470.70063311614,
+        "confidence": null
+      },
+      {
+        "text": "reducciones",
+        "startMs": 44626.90470909007,
+        "endMs": 45037.96806691621,
+        "timestampMs": 44832.436388003145,
+        "confidence": null
+      },
+      {
+        "text": "verificadas",
+        "startMs": 45037.96806691621,
+        "endMs": 45794.32464531633,
+        "timestampMs": 45416.146356116275,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 45794.32464531633,
+        "endMs": 46024.52012569897,
+        "timestampMs": 45909.422385507656,
+        "confidence": null
+      },
+      {
+        "text": "reciben",
+        "startMs": 46024.52012569897,
+        "endMs": 46287.600674707704,
+        "timestampMs": 46156.060400203336,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 46287.600674707704,
+        "endMs": 46402.69841489903,
+        "timestampMs": 46345.14954480337,
+        "confidence": null
+      },
+      {
+        "text": "pago.",
+        "startMs": 46402.69841489903,
+        "endMs": 46830.20430703822,
+        "timestampMs": 46616.451360968626,
+        "confidence": null
+      },
+      {
+        "text": "Ese",
+        "startMs": 47356.36540505569,
+        "endMs": 47767.428762881835,
+        "timestampMs": 47561.89708396876,
+        "confidence": null
+      },
+      {
+        "text": "intercambio",
+        "startMs": 47767.428762881835,
+        "endMs": 48342.91746383845,
+        "timestampMs": 48055.17311336014,
+        "confidence": null
+      },
+      {
+        "text": "es",
+        "startMs": 48342.91746383845,
+        "endMs": 48441.57266971672,
+        "timestampMs": 48392.24506677758,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 48441.57266971672,
+        "endMs": 48704.653218725456,
+        "timestampMs": 48573.11294422109,
+        "confidence": null
+      },
+      {
+        "text": "mercado",
+        "startMs": 48704.653218725456,
+        "endMs": 48836.19349322982,
+        "timestampMs": 48770.42335597763,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 48836.19349322982,
+        "endMs": 49165.044179490746,
+        "timestampMs": 49000.618836360285,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 49165.044179490746,
+        "endMs": 49296.666666666664,
+        "timestampMs": 49296.666666666664,
+        "confidence": null
+      },
+      {
+        "text": "Una",
+        "startMs": 49764.15263652679,
+        "endMs": 49949.321995271064,
+        "timestampMs": 49856.73731589893,
+        "confidence": null
+      },
+      {
+        "text": "vez",
+        "startMs": 49949.321995271064,
+        "endMs": 50134.49135401533,
+        "timestampMs": 50041.90667464319,
+        "confidence": null
+      },
+      {
+        "text": "usado,",
+        "startMs": 50134.49135401533,
+        "endMs": 50634.448622624855,
+        "timestampMs": 50384.46998832008,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 50875.1687889924,
+        "endMs": 51152.9228271088,
+        "timestampMs": 51014.0458080506,
+        "confidence": null
+      },
+      {
+        "text": "crédito",
+        "startMs": 51152.9228271088,
+        "endMs": 51634.363159843895,
+        "timestampMs": 51393.64299347635,
+        "confidence": null
+      },
+      {
+        "text": "no",
+        "startMs": 51634.363159843895,
+        "endMs": 51856.566390337015,
+        "timestampMs": 51745.46477509045,
+        "confidence": null
+      },
+      {
+        "text": "puede",
+        "startMs": 51856.566390337015,
+        "endMs": 52078.769620830135,
+        "timestampMs": 51967.66800558357,
+        "confidence": null
+      },
+      {
+        "text": "volver",
+        "startMs": 52078.769620830135,
+        "endMs": 52245.422043699975,
+        "timestampMs": 52162.095832265055,
+        "confidence": null
+      },
+      {
+        "text": "a",
+        "startMs": 52245.422043699975,
+        "endMs": 52486.14221006752,
+        "timestampMs": 52365.78212688374,
+        "confidence": null
+      },
+      {
+        "text": "contarse.",
+        "startMs": 52486.14221006752,
+        "endMs": 52850,
+        "timestampMs": 52754.63778024671,
+        "confidence": null
+      },
+      {
+        "text": "Hoy,",
+        "startMs": 53391.64918245102,
+        "endMs": 53611.95029949814,
+        "timestampMs": 53501.79974097458,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 53850.609842965845,
+        "endMs": 54144.344665695324,
+        "timestampMs": 53997.47725433057,
+        "confidence": null
+      },
+      {
+        "text": "proyecto",
+        "startMs": 54144.344665695324,
+        "endMs": 54401.362635583624,
+        "timestampMs": 54272.85365063947,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 54401.362635583624,
+        "endMs": 54640.022179051324,
+        "timestampMs": 54520.69240731747,
+        "confidence": null
+      },
+      {
+        "text": "ley",
+        "startMs": 54640.022179051324,
+        "endMs": 54933.7570017808,
+        "timestampMs": 54786.88959041607,
+        "confidence": null
+      },
+      {
+        "text": "se",
+        "startMs": 54933.7570017808,
+        "endMs": 55227.49182451029,
+        "timestampMs": 55080.62441314555,
+        "confidence": null
+      },
+      {
+        "text": "debate",
+        "startMs": 55227.49182451029,
+        "endMs": 55447.792941557396,
+        "timestampMs": 55337.64238303384,
+        "confidence": null
+      },
+      {
+        "text": "en",
+        "startMs": 55447.792941557396,
+        "endMs": 55521.22664723977,
+        "timestampMs": 55484.50979439858,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 55521.22664723977,
+        "endMs": 55704.8109114457,
+        "timestampMs": 55613.01877934273,
+        "confidence": null
+      },
+      {
+        "text": "Senado",
+        "startMs": 55704.8109114457,
+        "endMs": 55943.4704549134,
+        "timestampMs": 55824.14068317955,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 55943.4704549134,
+        "endMs": 56053.621013436954,
+        "timestampMs": 55998.545734175175,
+        "confidence": null
+      },
+      {
+        "text": "la",
+        "startMs": 56053.621013436954,
+        "endMs": 56145.41314553991,
+        "timestampMs": 56099.51707948843,
+        "confidence": null
+      },
+      {
+        "text": "Nación",
+        "startMs": 56145.41314553991,
+        "endMs": 56696.16593815769,
+        "timestampMs": 56420.7895418488,
+        "confidence": null
+      },
+      {
+        "text": "Argentina.",
+        "startMs": 56696.16593815769,
+        "endMs": 56946.66666666667,
+        "timestampMs": 56870.57098915332,
+        "confidence": null
+      }
+    ]
+  },
+  "valentino": {
+    "nombre": "CapCut · Valentino",
+    "archivo": "005-mercado-carbono/voces/valentino.wav",
+    "version": "c55ad5b0016b",
+    "palabras": [
+      {
+        "text": "¿Quién",
+        "startMs": 86.15998715122612,
+        "endMs": 562.2333711545666,
+        "timestampMs": 324.19667915289637,
+        "confidence": null
+      },
+      {
+        "text": "compra",
+        "startMs": 562.2333711545666,
+        "endMs": 756.1891942670387,
+        "timestampMs": 659.2112827108026,
+        "confidence": null
+      },
+      {
+        "text": "una",
+        "startMs": 756.1891942670387,
+        "endMs": 985.4097124908694,
+        "timestampMs": 870.7994533789539,
+        "confidence": null
+      },
+      {
+        "text": "tonelada",
+        "startMs": 985.4097124908694,
+        "endMs": 1496.7477916055682,
+        "timestampMs": 1241.0787520482188,
+        "confidence": null
+      },
+      {
+        "text": "invisible?",
+        "startMs": 1496.7477916055682,
+        "endMs": 1761.2330049407574,
+        "timestampMs": 1628.990398273163,
+        "confidence": null
+      },
+      {
+        "text": "Te",
+        "startMs": 2179.416247090624,
+        "endMs": 2420.2885576918875,
+        "timestampMs": 2299.8524023912555,
+        "confidence": null
+      },
+      {
+        "text": "explico",
+        "startMs": 2420.2885576918875,
+        "endMs": 2712.7763634219937,
+        "timestampMs": 2566.532460556941,
+        "confidence": null
+      },
+      {
+        "text": "en",
+        "startMs": 2712.7763634219937,
+        "endMs": 2816.007353679678,
+        "timestampMs": 2764.3918585508354,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 2816.007353679678,
+        "endMs": 2988.0590041091523,
+        "timestampMs": 2902.033178894415,
+        "confidence": null
+      },
+      {
+        "text": "minuto",
+        "startMs": 2988.0590041091523,
+        "endMs": 3624.6501106982064,
+        "timestampMs": 3306.3545574036793,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 3624.6501106982064,
+        "endMs": 3762.291431041785,
+        "timestampMs": 3693.470770869996,
+        "confidence": null
+      },
+      {
+        "text": "qué",
+        "startMs": 3762.291431041785,
+        "endMs": 3899.932751385364,
+        "timestampMs": 3831.112091213575,
+        "confidence": null
+      },
+      {
+        "text": "se",
+        "startMs": 3899.932751385364,
+        "endMs": 4175.215392072523,
+        "timestampMs": 4037.574071728944,
+        "confidence": null
+      },
+      {
+        "text": "trata",
+        "startMs": 4175.215392072523,
+        "endMs": 4312.856712416103,
+        "timestampMs": 4244.036052244313,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 4312.856712416103,
+        "endMs": 4639.7548482321035,
+        "timestampMs": 4476.305780324102,
+        "confidence": null
+      },
+      {
+        "text": "proyecto",
+        "startMs": 4639.7548482321035,
+        "endMs": 4863.42199379042,
+        "timestampMs": 4751.588421011262,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 4863.42199379042,
+        "endMs": 5069.883974305789,
+        "timestampMs": 4966.652984048104,
+        "confidence": null
+      },
+      {
+        "text": "mercados",
+        "startMs": 5069.883974305789,
+        "endMs": 5465.602770293579,
+        "timestampMs": 5267.743372299684,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 5465.602770293579,
+        "endMs": 5844.116401238422,
+        "timestampMs": 5654.859585766001,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 5844.116401238422,
+        "endMs": 5861.32156628137,
+        "timestampMs": 5852.718983759896,
+        "confidence": null
+      },
+      {
+        "text": "Producir",
+        "startMs": 6499.543783175926,
+        "endMs": 6991.222488511074,
+        "timestampMs": 6745.383135843499,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 6991.222488511074,
+        "endMs": 7221.696881636925,
+        "timestampMs": 7106.459685073999,
+        "confidence": null
+      },
+      {
+        "text": "consumir",
+        "startMs": 7221.696881636925,
+        "endMs": 7882.39014193103,
+        "timestampMs": 7552.043511783977,
+        "confidence": null
+      },
+      {
+        "text": "genera",
+        "startMs": 7882.39014193103,
+        "endMs": 8281.879090015838,
+        "timestampMs": 8082.134615973434,
+        "confidence": null
+      },
+      {
+        "text": "gases",
+        "startMs": 8281.879090015838,
+        "endMs": 8481.623564058242,
+        "timestampMs": 8381.75132703704,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 8481.623564058242,
+        "endMs": 8773.557795350986,
+        "timestampMs": 8627.590679704614,
+        "confidence": null
+      },
+      {
+        "text": "efecto",
+        "startMs": 8773.557795350986,
+        "endMs": 8927.207390768219,
+        "timestampMs": 8850.382593059603,
+        "confidence": null
+      },
+      {
+        "text": "invernadero:",
+        "startMs": 8927.207390768219,
+        "endMs": 9603.265610604049,
+        "timestampMs": 9265.236500686135,
+        "confidence": null
+      },
+      {
+        "text": "nuestra",
+        "startMs": 9987.389599147133,
+        "endMs": 10171.769113647813,
+        "timestampMs": 10079.579356397473,
+        "confidence": null
+      },
+      {
+        "text": "huella",
+        "startMs": 10171.769113647813,
+        "endMs": 10432.97342585711,
+        "timestampMs": 10302.371269752462,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 10432.97342585711,
+        "endMs": 10771.002535775026,
+        "timestampMs": 10601.987980816066,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 10771.002535775026,
+        "endMs": 10786.367495316748,
+        "timestampMs": 10778.685015545885,
+        "confidence": null
+      },
+      {
+        "text": "Primero,",
+        "startMs": 11427.447242760321,
+        "endMs": 11789.431223043746,
+        "timestampMs": 11608.439232902032,
+        "confidence": null
+      },
+      {
+        "text": "hay",
+        "startMs": 12006.621611213803,
+        "endMs": 12151.415203327171,
+        "timestampMs": 12079.018407270485,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 12151.415203327171,
+        "endMs": 12386.704790511398,
+        "timestampMs": 12269.059996919283,
+        "confidence": null
+      },
+      {
+        "text": "reducir",
+        "startMs": 12386.704790511398,
+        "endMs": 12821.085566851509,
+        "timestampMs": 12603.895178681452,
+        "confidence": null
+      },
+      {
+        "text": "las",
+        "startMs": 12821.085566851509,
+        "endMs": 13020.176756007391,
+        "timestampMs": 12920.631161429452,
+        "confidence": null
+      },
+      {
+        "text": "emisiones.",
+        "startMs": 13020.176756007391,
+        "endMs": 13508.855129390018,
+        "timestampMs": 13264.515942698707,
+        "confidence": null
+      },
+      {
+        "text": "Después,",
+        "startMs": 13949.908968464075,
+        "endMs": 14456.341554038363,
+        "timestampMs": 14203.125261251222,
+        "confidence": null
+      },
+      {
+        "text": "compensar",
+        "startMs": 14770.679020946543,
+        "endMs": 15381.89076215689,
+        "timestampMs": 15076.284891551719,
+        "confidence": null
+      },
+      {
+        "text": "parte",
+        "startMs": 15381.89076215689,
+        "endMs": 15539.05949561098,
+        "timestampMs": 15460.475128883936,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 15539.05949561098,
+        "endMs": 15661.301843853049,
+        "timestampMs": 15600.180669732015,
+        "confidence": null
+      },
+      {
+        "text": "las",
+        "startMs": 15661.301843853049,
+        "endMs": 15801.00738470113,
+        "timestampMs": 15731.154614277091,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 15801.00738470113,
+        "endMs": 16132.808044215317,
+        "timestampMs": 15966.907714458224,
+        "confidence": null
+      },
+      {
+        "text": "todavía",
+        "startMs": 16132.808044215317,
+        "endMs": 16482.071896335518,
+        "timestampMs": 16307.439970275418,
+        "confidence": null
+      },
+      {
+        "text": "no",
+        "startMs": 16482.071896335518,
+        "endMs": 16866.262133667737,
+        "timestampMs": 16674.167015001625,
+        "confidence": null
+      },
+      {
+        "text": "podemos",
+        "startMs": 16866.262133667737,
+        "endMs": 17267.915563605962,
+        "timestampMs": 17067.08884863685,
+        "confidence": null
+      },
+      {
+        "text": "evitar.",
+        "startMs": 17267.915563605962,
+        "endMs": 17285.378756211972,
+        "timestampMs": 17276.64715990897,
+        "confidence": null
+      },
+      {
+        "text": "¿Cómo?",
+        "startMs": 17802.980378578024,
+        "endMs": 17960.182594644506,
+        "timestampMs": 17881.581486611263,
+        "confidence": null
+      },
+      {
+        "text": "Con",
+        "startMs": 18510.39035087719,
+        "endMs": 18793.35433979686,
+        "timestampMs": 18651.872345337026,
+        "confidence": null
+      },
+      {
+        "text": "proyectos",
+        "startMs": 18793.35433979686,
+        "endMs": 19154.91943674977,
+        "timestampMs": 18974.136888273315,
+        "confidence": null
+      },
+      {
+        "text": "que",
+        "startMs": 19154.91943674977,
+        "endMs": 19296.401431209604,
+        "timestampMs": 19225.660433979683,
+        "confidence": null
+      },
+      {
+        "text": "evitan",
+        "startMs": 19296.401431209604,
+        "endMs": 19626.526084949215,
+        "timestampMs": 19461.463758079408,
+        "confidence": null
+      },
+      {
+        "text": "emisiones",
+        "startMs": 19626.526084949215,
+        "endMs": 20098.13273314866,
+        "timestampMs": 19862.32940904894,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 20098.13273314866,
+        "endMs": 20349.65627885503,
+        "timestampMs": 20223.894506001845,
+        "confidence": null
+      },
+      {
+        "text": "capturan",
+        "startMs": 20349.65627885503,
+        "endMs": 20852.703370267776,
+        "timestampMs": 20601.1798245614,
+        "confidence": null
+      },
+      {
+        "text": "gases:",
+        "startMs": 20852.703370267776,
+        "endMs": 21277.149353647274,
+        "timestampMs": 21064.926361957525,
+        "confidence": null
+      },
+      {
+        "text": "bosques,",
+        "startMs": 21481.512234533704,
+        "endMs": 21685.87511542013,
+        "timestampMs": 21583.693674976912,
+        "confidence": null
+      },
+      {
+        "text": "suelos,",
+        "startMs": 22173.20198522622,
+        "endMs": 22817.7310710988,
+        "timestampMs": 22495.46652816251,
+        "confidence": null
+      },
+      {
+        "text": "residuos",
+        "startMs": 23084.974838411817,
+        "endMs": 23792.384810710988,
+        "timestampMs": 23438.6798245614,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 23792.384810710988,
+        "endMs": 24075.348799630654,
+        "timestampMs": 23933.866805170823,
+        "confidence": null
+      },
+      {
+        "text": "energía",
+        "startMs": 24075.348799630654,
+        "endMs": 24358.31278855032,
+        "timestampMs": 24216.83079409049,
+        "confidence": null
+      },
+      {
+        "text": "limpia.",
+        "startMs": 24358.31278855032,
+        "endMs": 24576.666666666664,
+        "timestampMs": 24499.794783010155,
+        "confidence": null
+      },
+      {
+        "text": "Un",
+        "startMs": 25041.353867186714,
+        "endMs": 25285.628983292787,
+        "timestampMs": 25163.49142523975,
+        "confidence": null
+      },
+      {
+        "text": "experto",
+        "startMs": 25285.628983292787,
+        "endMs": 25709.03918454332,
+        "timestampMs": 25497.334083918053,
+        "confidence": null
+      },
+      {
+        "text": "verifica",
+        "startMs": 25709.03918454332,
+        "endMs": 26083.594362572632,
+        "timestampMs": 25896.31677355797,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 26083.594362572632,
+        "endMs": 26507.004563823157,
+        "timestampMs": 26295.29946319789,
+        "confidence": null
+      },
+      {
+        "text": "resultados",
+        "startMs": 26507.004563823157,
+        "endMs": 27060.69482699692,
+        "timestampMs": 26783.84969541004,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 27060.69482699692,
+        "endMs": 27174.68988117976,
+        "timestampMs": 27117.69235408834,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 27174.68988117976,
+        "endMs": 27386.39498180502,
+        "timestampMs": 27280.54243149239,
+        "confidence": null
+      },
+      {
+        "text": "estándar",
+        "startMs": 27386.39498180502,
+        "endMs": 28005.22527594041,
+        "timestampMs": 27695.810128872716,
+        "confidence": null
+      },
+      {
+        "text": "emite",
+        "startMs": 28005.22527594041,
+        "endMs": 28347.210438488906,
+        "timestampMs": 28176.217857214662,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 28347.210438488906,
+        "endMs": 28558.91553911418,
+        "timestampMs": 28453.062988801546,
+        "confidence": null
+      },
+      {
+        "text": "créditos.",
+        "startMs": 28558.91553911418,
+        "endMs": 28852.045678441467,
+        "timestampMs": 28705.480608777823,
+        "confidence": null
+      },
+      {
+        "text": "Cada",
+        "startMs": 29433.444624325442,
+        "endMs": 29678.600290577,
+        "timestampMs": 29556.022457451225,
+        "confidence": null
+      },
+      {
+        "text": "crédito",
+        "startMs": 29678.600290577,
+        "endMs": 30183.33254462432,
+        "timestampMs": 29930.966417600663,
+        "confidence": null
+      },
+      {
+        "text": "representa",
+        "startMs": 30183.33254462432,
+        "endMs": 30515.013740141134,
+        "timestampMs": 30349.173142382726,
+        "confidence": null
+      },
+      {
+        "text": "una",
+        "startMs": 30515.013740141134,
+        "endMs": 30731.327563304272,
+        "timestampMs": 30623.170651722703,
+        "confidence": null
+      },
+      {
+        "text": "tonelada",
+        "startMs": 30731.327563304272,
+        "endMs": 31192.797052718965,
+        "timestampMs": 30962.06230801162,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 31192.797052718965,
+        "endMs": 31351.427189705268,
+        "timestampMs": 31272.112121212118,
+        "confidence": null
+      },
+      {
+        "text": "dióxido",
+        "startMs": 31351.427189705268,
+        "endMs": 31784.054836031544,
+        "timestampMs": 31567.74101286841,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 31784.054836031544,
+        "endMs": 32115.73603154836,
+        "timestampMs": 31949.895433789956,
+        "confidence": null
+      },
+      {
+        "text": "carbono",
+        "startMs": 32115.73603154836,
+        "endMs": 32591.626442507262,
+        "timestampMs": 32353.681237027806,
+        "confidence": null
+      },
+      {
+        "text": "equivalente",
+        "startMs": 32591.626442507262,
+        "endMs": 33110.77961809879,
+        "timestampMs": 32851.20303030303,
+        "confidence": null
+      },
+      {
+        "text": "evitada,",
+        "startMs": 33110.77961809879,
+        "endMs": 33716.45832295558,
+        "timestampMs": 33413.61897052719,
+        "confidence": null
+      },
+      {
+        "text": "reducida",
+        "startMs": 33918.35122457451,
+        "endMs": 34524.02992943129,
+        "timestampMs": 34221.190577002904,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 34524.02992943129,
+        "endMs": 34769.18559568286,
+        "timestampMs": 34646.607762557076,
+        "confidence": null
+      },
+      {
+        "text": "retirada.",
+        "startMs": 34769.18559568286,
+        "endMs": 34985.49941884599,
+        "timestampMs": 34877.342507264424,
+        "confidence": null
+      },
+      {
+        "text": "Empresas",
+        "startMs": 35605.75851393189,
+        "endMs": 36082.67044331731,
+        "timestampMs": 35844.21447862459,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 36082.67044331731,
+        "endMs": 36400.61172957425,
+        "timestampMs": 36241.64108644577,
+        "confidence": null
+      },
+      {
+        "text": "países",
+        "startMs": 36400.61172957425,
+        "endMs": 36670.86182289265,
+        "timestampMs": 36535.73677623345,
+        "confidence": null
+      },
+      {
+        "text": "con",
+        "startMs": 36670.86182289265,
+        "endMs": 36861.62659464681,
+        "timestampMs": 36766.244208769735,
+        "confidence": null
+      },
+      {
+        "text": "metas",
+        "startMs": 36861.62659464681,
+        "endMs": 37052.39136640098,
+        "timestampMs": 36957.008980523904,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 37052.39136640098,
+        "endMs": 37243.15613815515,
+        "timestampMs": 37147.77375227807,
+        "confidence": null
+      },
+      {
+        "text": "reducción",
+        "startMs": 37243.15613815515,
+        "endMs": 38022.11228948467,
+        "timestampMs": 37632.6342138199,
+        "confidence": null
+      },
+      {
+        "text": "compran",
+        "startMs": 38022.11228948467,
+        "endMs": 38149.28880398744,
+        "timestampMs": 38085.70054673605,
+        "confidence": null
+      },
+      {
+        "text": "esos",
+        "startMs": 38371.8477043673,
+        "endMs": 38610.303669060006,
+        "timestampMs": 38491.07568671366,
+        "confidence": null
+      },
+      {
+        "text": "créditos.",
+        "startMs": 38610.303669060006,
+        "endMs": 38986.666666666664,
+        "timestampMs": 38848.75963375272,
+        "confidence": null
+      },
+      {
+        "text": "Por",
+        "startMs": 39288.544134766824,
+        "endMs": 39541.00367504394,
+        "timestampMs": 39414.77390490538,
+        "confidence": null
+      },
+      {
+        "text": "normas,",
+        "startMs": 39541.00367504394,
+        "endMs": 39973.79145837613,
+        "timestampMs": 39757.39756671003,
+        "confidence": null
+      },
+      {
+        "text": "exigencias",
+        "startMs": 40262.316647264255,
+        "endMs": 40839.36702504052,
+        "timestampMs": 40550.84183615239,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 40839.36702504052,
+        "endMs": 40983.62961948458,
+        "timestampMs": 40911.49832226255,
+        "confidence": null
+      },
+      {
+        "text": "los",
+        "startMs": 40983.62961948458,
+        "endMs": 41218.05633545618,
+        "timestampMs": 41100.842977470376,
+        "confidence": null
+      },
+      {
+        "text": "mercados",
+        "startMs": 41218.05633545618,
+        "endMs": 41632.81129448287,
+        "timestampMs": 41425.433814969525,
+        "confidence": null
+      },
+      {
+        "text": "o",
+        "startMs": 41632.81129448287,
+        "endMs": 41903.30365906549,
+        "timestampMs": 41768.05747677418,
+        "confidence": null
+      },
+      {
+        "text": "compromisos",
+        "startMs": 41903.30365906549,
+        "endMs": 42498.38686114726,
+        "timestampMs": 42200.84526010638,
+        "confidence": null
+      },
+      {
+        "text": "ambientales.",
+        "startMs": 42498.38686114726,
+        "endMs": 43036.66666666667,
+        "timestampMs": 42795.928462188145,
+        "confidence": null
+      },
+      {
+        "text": "Los",
+        "startMs": 43513.53769870564,
+        "endMs": 43776.198262709775,
+        "timestampMs": 43644.867980707706,
+        "confidence": null
+      },
+      {
+        "text": "proyectos",
+        "startMs": 43776.198262709775,
+        "endMs": 44024.26657315812,
+        "timestampMs": 43900.23241793395,
+        "confidence": null
+      },
+      {
+        "text": "venden",
+        "startMs": 44126.412348048616,
+        "endMs": 44505.81094049904,
+        "timestampMs": 44316.111644273835,
+        "confidence": null
+      },
+      {
+        "text": "reducciones",
+        "startMs": 44505.81094049904,
+        "endMs": 45001.94756139574,
+        "timestampMs": 44753.879250947386,
+        "confidence": null
+      },
+      {
+        "text": "verificadas",
+        "startMs": 45001.94756139574,
+        "endMs": 45731.560239185,
+        "timestampMs": 45366.75390029037,
+        "confidence": null
+      },
+      {
+        "text": "y",
+        "startMs": 45731.560239185,
+        "endMs": 45994.22080318913,
+        "timestampMs": 45862.890521187066,
+        "confidence": null
+      },
+      {
+        "text": "reciben",
+        "startMs": 45994.22080318913,
+        "endMs": 46359.02714208376,
+        "timestampMs": 46176.62397263645,
+        "confidence": null
+      },
+      {
+        "text": "un",
+        "startMs": 46359.02714208376,
+        "endMs": 46461.17291697426,
+        "timestampMs": 46410.100029529014,
+        "confidence": null
+      },
+      {
+        "text": "pago.",
+        "startMs": 46461.17291697426,
+        "endMs": 47044.863059205665,
+        "timestampMs": 46753.01798808997,
+        "confidence": null
+      },
+      {
+        "text": "Ese",
+        "startMs": 47263.746862542444,
+        "endMs": 47526.40742654658,
+        "timestampMs": 47395.07714454451,
+        "confidence": null
+      },
+      {
+        "text": "intercambio",
+        "startMs": 47526.40742654658,
+        "endMs": 48197.651090112704,
+        "timestampMs": 47862.02925832964,
+        "confidence": null
+      },
+      {
+        "text": "es",
+        "startMs": 48197.651090112704,
+        "endMs": 48314.38911855898,
+        "timestampMs": 48256.02010433585,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 48314.38911855898,
+        "endMs": 48693.787711009405,
+        "timestampMs": 48504.08841478419,
+        "confidence": null
+      },
+      {
+        "text": "mercado",
+        "startMs": 48693.787711009405,
+        "endMs": 48839.71024656725,
+        "timestampMs": 48766.74897878833,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 48839.71024656725,
+        "endMs": 49175.332078350315,
+        "timestampMs": 49007.52116245879,
+        "confidence": null
+      },
+      {
+        "text": "carbono.",
+        "startMs": 49175.332078350315,
+        "endMs": 49296.666666666664,
+        "timestampMs": 49296.666666666664,
+        "confidence": null
+      },
+      {
+        "text": "Una",
+        "startMs": 49781.838920372684,
+        "endMs": 49969.140812602054,
+        "timestampMs": 49875.48986648737,
+        "confidence": null
+      },
+      {
+        "text": "vez",
+        "startMs": 49969.140812602054,
+        "endMs": 49984.749303621174,
+        "timestampMs": 49976.94505811161,
+        "confidence": null
+      },
+      {
+        "text": "usado,",
+        "startMs": 50172.051195850545,
+        "endMs": 50609.088944385745,
+        "timestampMs": 50390.57007011814,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 50890.04178272981,
+        "endMs": 51139.777639035645,
+        "timestampMs": 51014.90971088272,
+        "confidence": null
+      },
+      {
+        "text": "crédito",
+        "startMs": 51139.777639035645,
+        "endMs": 51576.81538757084,
+        "timestampMs": 51358.296513303234,
+        "confidence": null
+      },
+      {
+        "text": "no",
+        "startMs": 51576.81538757084,
+        "endMs": 51842.15973489579,
+        "timestampMs": 51709.48756123331,
+        "confidence": null
+      },
+      {
+        "text": "puede",
+        "startMs": 51842.15973489579,
+        "endMs": 52107.50408222074,
+        "timestampMs": 51974.831908558255,
+        "confidence": null
+      },
+      {
+        "text": "volver",
+        "startMs": 52107.50408222074,
+        "endMs": 52310.41446546923,
+        "timestampMs": 52208.95927384497,
+        "confidence": null
+      },
+      {
+        "text": "a",
+        "startMs": 52310.41446546923,
+        "endMs": 52513.32484871771,
+        "timestampMs": 52411.86965709347,
+        "confidence": null
+      },
+      {
+        "text": "contarse.",
+        "startMs": 52513.32484871771,
+        "endMs": 52763.06070502354,
+        "timestampMs": 52638.192776870615,
+        "confidence": null
+      },
+      {
+        "text": "Hoy,",
+        "startMs": 53378.12897615452,
+        "endMs": 53526.419515767324,
+        "timestampMs": 53452.274245960914,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 53719.19721726395,
+        "endMs": 54075.09451233467,
+        "timestampMs": 53897.14586479931,
+        "confidence": null
+      },
+      {
+        "text": "proyecto",
+        "startMs": 54075.09451233467,
+        "endMs": 54267.8722138313,
+        "timestampMs": 54171.483363082974,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 54267.8722138313,
+        "endMs": 54460.64991532794,
+        "timestampMs": 54364.26106457962,
+        "confidence": null
+      },
+      {
+        "text": "ley",
+        "startMs": 54460.64991532794,
+        "endMs": 54772.06004851481,
+        "timestampMs": 54616.35498192137,
+        "confidence": null
+      },
+      {
+        "text": "se",
+        "startMs": 54772.06004851481,
+        "endMs": 55083.47018170168,
+        "timestampMs": 54927.76511510825,
+        "confidence": null
+      },
+      {
+        "text": "debate",
+        "startMs": 55083.47018170168,
+        "endMs": 55335.56409904344,
+        "timestampMs": 55209.51714037256,
+        "confidence": null
+      },
+      {
+        "text": "en",
+        "startMs": 55335.56409904344,
+        "endMs": 55424.53842281111,
+        "timestampMs": 55380.051260927285,
+        "confidence": null
+      },
+      {
+        "text": "el",
+        "startMs": 55424.53842281111,
+        "endMs": 55602.48707034648,
+        "timestampMs": 55513.512746578795,
+        "confidence": null
+      },
+      {
+        "text": "Senado",
+        "startMs": 55602.48707034648,
+        "endMs": 55928.72625749462,
+        "timestampMs": 55765.60666392055,
+        "confidence": null
+      },
+      {
+        "text": "de",
+        "startMs": 55928.72625749462,
+        "endMs": 56017.70058126231,
+        "timestampMs": 55973.213419378466,
+        "confidence": null
+      },
+      {
+        "text": "la",
+        "startMs": 56017.70058126231,
+        "endMs": 56121.50395899127,
+        "timestampMs": 56069.60227012678,
+        "confidence": null
+      },
+      {
+        "text": "Nación",
+        "startMs": 56121.50395899127,
+        "endMs": 56803.64044121012,
+        "timestampMs": 56462.572200100694,
+        "confidence": null
+      },
+      {
+        "text": "Argentina.",
+        "startMs": 56803.64044121012,
+        "endMs": 56803.64044121012,
+        "timestampMs": 56803.64044121012,
+        "confidence": null
+      }
+    ]
+  }
+}

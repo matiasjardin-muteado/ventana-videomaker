@@ -1,0 +1,6 @@
+{
+  "audio": "public/005-mercado-carbono/voces/elevenlabs.wav",
+  "verificacion": "Transcripción posterior al ajuste de tiempos; coincide con el guion salvo la segmentación de la unión equivalente / evitada, reconocida por Whisper como equivalente a evitada. No se cambió el texto enviado a la síntesis.",
+  "finReconocidoMs": 56820,
+  "revisionHumana": "Escuchar la locución antes de elegir la versión final."
+}

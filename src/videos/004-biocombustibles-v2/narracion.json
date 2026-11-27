@@ -1,0 +1,1682 @@
+[
+  {
+    "text": "Vos",
+    "startMs": 400,
+    "endMs": 1120,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 1120,
+    "endMs": 1480,
+    "timestampMs": 1300,
+    "confidence": null
+  },
+  {
+    "text": " usás",
+    "startMs": 1480,
+    "endMs": 2120,
+    "timestampMs": 1800,
+    "confidence": null
+  },
+  {
+    "text": " biocombustibles",
+    "startMs": 2120,
+    "endMs": 3420,
+    "timestampMs": 2770,
+    "confidence": null
+  },
+  {
+    "text": " todos",
+    "startMs": 3420,
+    "endMs": 3620,
+    "timestampMs": 3520,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 3620,
+    "endMs": 3880,
+    "timestampMs": 3750,
+    "confidence": null
+  },
+  {
+    "text": " días.",
+    "startMs": 3880,
+    "endMs": 3940,
+    "timestampMs": 3910,
+    "confidence": null
+  },
+  {
+    "text": " La",
+    "startMs": 4560,
+    "endMs": 4720,
+    "timestampMs": 4640,
+    "confidence": null
+  },
+  {
+    "text": " discusión",
+    "startMs": 4720,
+    "endMs": 5200,
+    "timestampMs": 4960,
+    "confidence": null
+  },
+  {
+    "text": " es,",
+    "startMs": 5200,
+    "endMs": 5520,
+    "timestampMs": 5360,
+    "confidence": null
+  },
+  {
+    "text": " ¿cuánto",
+    "startMs": 5680,
+    "endMs": 6120,
+    "timestampMs": 5900,
+    "confidence": null
+  },
+  {
+    "text": " lugar",
+    "startMs": 6120,
+    "endMs": 6260,
+    "timestampMs": 6190,
+    "confidence": null
+  },
+  {
+    "text": " le",
+    "startMs": 6260,
+    "endMs": 6460,
+    "timestampMs": 6360,
+    "confidence": null
+  },
+  {
+    "text": " vamos",
+    "startMs": 6460,
+    "endMs": 6640,
+    "timestampMs": 6550,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 6640,
+    "endMs": 6840,
+    "timestampMs": 6740,
+    "confidence": null
+  },
+  {
+    "text": " dar",
+    "startMs": 6840,
+    "endMs": 6960,
+    "timestampMs": 6900,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 6960,
+    "endMs": 7060,
+    "timestampMs": 7010,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 7060,
+    "endMs": 7360,
+    "timestampMs": 7210,
+    "confidence": null
+  },
+  {
+    "text": " futuro?",
+    "startMs": 7360,
+    "endMs": 7360,
+    "timestampMs": 7360,
+    "confidence": null
+  },
+  {
+    "text": " Cada",
+    "startMs": 8760,
+    "endMs": 8900,
+    "timestampMs": 8830,
+    "confidence": null
+  },
+  {
+    "text": " vez",
+    "startMs": 8900,
+    "endMs": 9040,
+    "timestampMs": 8970,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 9040,
+    "endMs": 9240,
+    "timestampMs": 9140,
+    "confidence": null
+  },
+  {
+    "text": " cargas",
+    "startMs": 9240,
+    "endMs": 9600,
+    "timestampMs": 9420,
+    "confidence": null
+  },
+  {
+    "text": " nafta,",
+    "startMs": 9600,
+    "endMs": 10040,
+    "timestampMs": 9820,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 10160,
+    "endMs": 10360,
+    "timestampMs": 10260,
+    "confidence": null
+  },
+  {
+    "text": " cada",
+    "startMs": 10360,
+    "endMs": 10720,
+    "timestampMs": 10540,
+    "confidence": null
+  },
+  {
+    "text": " 100",
+    "startMs": 10720,
+    "endMs": 10980,
+    "timestampMs": 10850,
+    "confidence": null
+  },
+  {
+    "text": " litros,",
+    "startMs": 10980,
+    "endMs": 11420,
+    "timestampMs": 11200,
+    "confidence": null
+  },
+  {
+    "text": " 12",
+    "startMs": 11800,
+    "endMs": 12280,
+    "timestampMs": 12040,
+    "confidence": null
+  },
+  {
+    "text": " son",
+    "startMs": 12280,
+    "endMs": 12440,
+    "timestampMs": 12360,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 12440,
+    "endMs": 12660,
+    "timestampMs": 12550,
+    "confidence": null
+  },
+  {
+    "text": " bioetanol",
+    "startMs": 12660,
+    "endMs": 13560,
+    "timestampMs": 13110,
+    "confidence": null
+  },
+  {
+    "text": " producido",
+    "startMs": 13560,
+    "endMs": 14000,
+    "timestampMs": 13780,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 14000,
+    "endMs": 14300,
+    "timestampMs": 14150,
+    "confidence": null
+  },
+  {
+    "text": " partir",
+    "startMs": 14300,
+    "endMs": 14500,
+    "timestampMs": 14400,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 14500,
+    "endMs": 14680,
+    "timestampMs": 14590,
+    "confidence": null
+  },
+  {
+    "text": " caña",
+    "startMs": 14680,
+    "endMs": 14940,
+    "timestampMs": 14810,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 14940,
+    "endMs": 15080,
+    "timestampMs": 15010,
+    "confidence": null
+  },
+  {
+    "text": " azúcar",
+    "startMs": 15080,
+    "endMs": 15580,
+    "timestampMs": 15330,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 15580,
+    "endMs": 15760,
+    "timestampMs": 15670,
+    "confidence": null
+  },
+  {
+    "text": " maíz.",
+    "startMs": 15760,
+    "endMs": 15920,
+    "timestampMs": 15840,
+    "confidence": null
+  },
+  {
+    "text": " Y",
+    "startMs": 16520,
+    "endMs": 16760,
+    "timestampMs": 16640,
+    "confidence": null
+  },
+  {
+    "text": " cuando",
+    "startMs": 16760,
+    "endMs": 16960,
+    "timestampMs": 16860,
+    "confidence": null
+  },
+  {
+    "text": " cargas",
+    "startMs": 16960,
+    "endMs": 17280,
+    "timestampMs": 17120,
+    "confidence": null
+  },
+  {
+    "text": " gasoil,",
+    "startMs": 17280,
+    "endMs": 17940,
+    "timestampMs": 17610,
+    "confidence": null
+  },
+  {
+    "text": " 7",
+    "startMs": 18220,
+    "endMs": 18520,
+    "timestampMs": 18370,
+    "confidence": null
+  },
+  {
+    "text": " litros",
+    "startMs": 18520,
+    "endMs": 18860,
+    "timestampMs": 18690,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 18860,
+    "endMs": 19100,
+    "timestampMs": 18980,
+    "confidence": null
+  },
+  {
+    "text": " medio",
+    "startMs": 19100,
+    "endMs": 19320,
+    "timestampMs": 19210,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 19320,
+    "endMs": 19580,
+    "timestampMs": 19450,
+    "confidence": null
+  },
+  {
+    "text": " cada",
+    "startMs": 19580,
+    "endMs": 19820,
+    "timestampMs": 19700,
+    "confidence": null
+  },
+  {
+    "text": " 100",
+    "startMs": 19820,
+    "endMs": 20360,
+    "timestampMs": 20090,
+    "confidence": null
+  },
+  {
+    "text": " son",
+    "startMs": 20360,
+    "endMs": 20560,
+    "timestampMs": 20460,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 20560,
+    "endMs": 20720,
+    "timestampMs": 20640,
+    "confidence": null
+  },
+  {
+    "text": " biodiesel",
+    "startMs": 20720,
+    "endMs": 21420,
+    "timestampMs": 21070,
+    "confidence": null
+  },
+  {
+    "text": " elaborado",
+    "startMs": 21420,
+    "endMs": 22420,
+    "timestampMs": 21920,
+    "confidence": null
+  },
+  {
+    "text": " principalmente",
+    "startMs": 22420,
+    "endMs": 22720,
+    "timestampMs": 22570,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 22720,
+    "endMs": 22960,
+    "timestampMs": 22840,
+    "confidence": null
+  },
+  {
+    "text": " partir",
+    "startMs": 22960,
+    "endMs": 23160,
+    "timestampMs": 23060,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 23160,
+    "endMs": 23320,
+    "timestampMs": 23240,
+    "confidence": null
+  },
+  {
+    "text": " soja.",
+    "startMs": 23320,
+    "endMs": 23520,
+    "timestampMs": 23420,
+    "confidence": null
+  },
+  {
+    "text": " Es",
+    "startMs": 24340,
+    "endMs": 24620,
+    "timestampMs": 24480,
+    "confidence": null
+  },
+  {
+    "text": " decir,",
+    "startMs": 24620,
+    "endMs": 24940,
+    "timestampMs": 24780,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 25240,
+    "endMs": 25480,
+    "timestampMs": 25360,
+    "confidence": null
+  },
+  {
+    "text": " combustible",
+    "startMs": 25480,
+    "endMs": 25860,
+    "timestampMs": 25670,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 25860,
+    "endMs": 26020,
+    "timestampMs": 25940,
+    "confidence": null
+  },
+  {
+    "text": " mueve",
+    "startMs": 26020,
+    "endMs": 26200,
+    "timestampMs": 26110,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 26200,
+    "endMs": 26260,
+    "timestampMs": 26230,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 26260,
+    "endMs": 26640,
+    "timestampMs": 26450,
+    "confidence": null
+  },
+  {
+    "text": " Argentina",
+    "startMs": 26640,
+    "endMs": 27300,
+    "timestampMs": 26970,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 27300,
+    "endMs": 27580,
+    "timestampMs": 27440,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 27580,
+    "endMs": 28080,
+    "timestampMs": 27830,
+    "confidence": null
+  },
+  {
+    "text": " sale",
+    "startMs": 28080,
+    "endMs": 28420,
+    "timestampMs": 28250,
+    "confidence": null
+  },
+  {
+    "text": " solo",
+    "startMs": 28420,
+    "endMs": 28620,
+    "timestampMs": 28520,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 28620,
+    "endMs": 28960,
+    "timestampMs": 28790,
+    "confidence": null
+  },
+  {
+    "text": " subsuelo.",
+    "startMs": 28960,
+    "endMs": 29240,
+    "timestampMs": 29100,
+    "confidence": null
+  },
+  {
+    "text": " Una",
+    "startMs": 29900,
+    "endMs": 30320,
+    "timestampMs": 30110,
+    "confidence": null
+  },
+  {
+    "text": " parte",
+    "startMs": 30320,
+    "endMs": 30800,
+    "timestampMs": 30560,
+    "confidence": null
+  },
+  {
+    "text": " nace",
+    "startMs": 30800,
+    "endMs": 31180,
+    "timestampMs": 30990,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 31180,
+    "endMs": 31600,
+    "timestampMs": 31390,
+    "confidence": null
+  },
+  {
+    "text": " nuestros",
+    "startMs": 31600,
+    "endMs": 32000,
+    "timestampMs": 31800,
+    "confidence": null
+  },
+  {
+    "text": " campos,",
+    "startMs": 32000,
+    "endMs": 32420,
+    "timestampMs": 32210,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 32580,
+    "endMs": 32960,
+    "timestampMs": 32770,
+    "confidence": null
+  },
+  {
+    "text": " transforma",
+    "startMs": 32960,
+    "endMs": 33320,
+    "timestampMs": 33140,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 33320,
+    "endMs": 33760,
+    "timestampMs": 33540,
+    "confidence": null
+  },
+  {
+    "text": " nuestras",
+    "startMs": 33760,
+    "endMs": 34040,
+    "timestampMs": 33900,
+    "confidence": null
+  },
+  {
+    "text": " industrias",
+    "startMs": 34040,
+    "endMs": 34340,
+    "timestampMs": 34190,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 34840,
+    "endMs": 35200,
+    "timestampMs": 35020,
+    "confidence": null
+  },
+  {
+    "text": " llega",
+    "startMs": 35200,
+    "endMs": 35380,
+    "timestampMs": 35290,
+    "confidence": null
+  },
+  {
+    "text": " al",
+    "startMs": 35380,
+    "endMs": 35540,
+    "timestampMs": 35460,
+    "confidence": null
+  },
+  {
+    "text": " tanque",
+    "startMs": 35540,
+    "endMs": 35880,
+    "timestampMs": 35710,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 35880,
+    "endMs": 36080,
+    "timestampMs": 35980,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 36080,
+    "endMs": 36400,
+    "timestampMs": 36240,
+    "confidence": null
+  },
+  {
+    "text": " auto",
+    "startMs": 36400,
+    "endMs": 36780,
+    "timestampMs": 36590,
+    "confidence": null
+  },
+  {
+    "text": " todos",
+    "startMs": 36780,
+    "endMs": 36980,
+    "timestampMs": 36880,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 36980,
+    "endMs": 37220,
+    "timestampMs": 37100,
+    "confidence": null
+  },
+  {
+    "text": " días.",
+    "startMs": 37220,
+    "endMs": 37280,
+    "timestampMs": 37250,
+    "confidence": null
+  },
+  {
+    "text": " Eso",
+    "startMs": 38440,
+    "endMs": 39320,
+    "timestampMs": 38880,
+    "confidence": null
+  },
+  {
+    "text": " importa",
+    "startMs": 39320,
+    "endMs": 39500,
+    "timestampMs": 39410,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 39500,
+    "endMs": 39820,
+    "timestampMs": 39660,
+    "confidence": null
+  },
+  {
+    "text": " montón,",
+    "startMs": 39820,
+    "endMs": 40040,
+    "timestampMs": 39930,
+    "confidence": null
+  },
+  {
+    "text": " porque",
+    "startMs": 40600,
+    "endMs": 40860,
+    "timestampMs": 40730,
+    "confidence": null
+  },
+  {
+    "text": " detrás",
+    "startMs": 40860,
+    "endMs": 41200,
+    "timestampMs": 41030,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 41200,
+    "endMs": 41380,
+    "timestampMs": 41290,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 41380,
+    "endMs": 41580,
+    "timestampMs": 41480,
+    "confidence": null
+  },
+  {
+    "text": " biocombustibles",
+    "startMs": 41580,
+    "endMs": 42280,
+    "timestampMs": 41930,
+    "confidence": null
+  },
+  {
+    "text": " hay",
+    "startMs": 42820,
+    "endMs": 43540,
+    "timestampMs": 43180,
+    "confidence": null
+  },
+  {
+    "text": " 53",
+    "startMs": 43540,
+    "endMs": 43880,
+    "timestampMs": 43710,
+    "confidence": null
+  },
+  {
+    "text": " plantas",
+    "startMs": 43880,
+    "endMs": 44280,
+    "timestampMs": 44080,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 44280,
+    "endMs": 44480,
+    "timestampMs": 44380,
+    "confidence": null
+  },
+  {
+    "text": " 10",
+    "startMs": 44480,
+    "endMs": 44780,
+    "timestampMs": 44630,
+    "confidence": null
+  },
+  {
+    "text": " provincias",
+    "startMs": 44780,
+    "endMs": 45540,
+    "timestampMs": 45160,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 45540,
+    "endMs": 45720,
+    "timestampMs": 45630,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 45720,
+    "endMs": 45860,
+    "timestampMs": 45790,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 45860,
+    "endMs": 46320,
+    "timestampMs": 46090,
+    "confidence": null
+  },
+  {
+    "text": " 50",
+    "startMs": 46320,
+    "endMs": 46400,
+    "timestampMs": 46360,
+    "confidence": null
+  },
+  {
+    "text": ".000",
+    "startMs": 46400,
+    "endMs": 46880,
+    "timestampMs": 46640,
+    "confidence": null
+  },
+  {
+    "text": " puestos",
+    "startMs": 46880,
+    "endMs": 47200,
+    "timestampMs": 47040,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 47200,
+    "endMs": 47560,
+    "timestampMs": 47380,
+    "confidence": null
+  },
+  {
+    "text": " trabajo.",
+    "startMs": 47560,
+    "endMs": 47600,
+    "timestampMs": 47580,
+    "confidence": null
+  },
+  {
+    "text": " ¿Qué",
+    "startMs": 48820,
+    "endMs": 49140,
+    "timestampMs": 48980,
+    "confidence": null
+  },
+  {
+    "text": " propone",
+    "startMs": 49140,
+    "endMs": 49400,
+    "timestampMs": 49270,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 49400,
+    "endMs": 49760,
+    "timestampMs": 49580,
+    "confidence": null
+  },
+  {
+    "text": " proyecto",
+    "startMs": 49760,
+    "endMs": 49960,
+    "timestampMs": 49860,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 49960,
+    "endMs": 50080,
+    "timestampMs": 50020,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 50080,
+    "endMs": 50320,
+    "timestampMs": 50200,
+    "confidence": null
+  },
+  {
+    "text": " tuvo",
+    "startMs": 50320,
+    "endMs": 50600,
+    "timestampMs": 50460,
+    "confidence": null
+  },
+  {
+    "text": " media",
+    "startMs": 50600,
+    "endMs": 50800,
+    "timestampMs": 50700,
+    "confidence": null
+  },
+  {
+    "text": " sanción",
+    "startMs": 50800,
+    "endMs": 51200,
+    "timestampMs": 51000,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 51200,
+    "endMs": 51320,
+    "timestampMs": 51260,
+    "confidence": null
+  },
+  {
+    "text": " Senado",
+    "startMs": 51320,
+    "endMs": 51640,
+    "timestampMs": 51480,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 51640,
+    "endMs": 51860,
+    "timestampMs": 51750,
+    "confidence": null
+  },
+  {
+    "text": " ahora",
+    "startMs": 51860,
+    "endMs": 52080,
+    "timestampMs": 51970,
+    "confidence": null
+  },
+  {
+    "text": " debe",
+    "startMs": 52080,
+    "endMs": 52420,
+    "timestampMs": 52250,
+    "confidence": null
+  },
+  {
+    "text": " tratar",
+    "startMs": 52420,
+    "endMs": 52640,
+    "timestampMs": 52530,
+    "confidence": null
+  },
+  {
+    "text": " diputados?",
+    "startMs": 52640,
+    "endMs": 53100,
+    "timestampMs": 52870,
+    "confidence": null
+  },
+  {
+    "text": " Llevar",
+    "startMs": 54120,
+    "endMs": 54460,
+    "timestampMs": 54290,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 54460,
+    "endMs": 54620,
+    "timestampMs": 54540,
+    "confidence": null
+  },
+  {
+    "text": " bioetanol",
+    "startMs": 54620,
+    "endMs": 55220,
+    "timestampMs": 54920,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 55220,
+    "endMs": 55380,
+    "timestampMs": 55300,
+    "confidence": null
+  },
+  {
+    "text": " naftas",
+    "startMs": 55380,
+    "endMs": 55880,
+    "timestampMs": 55630,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 55880,
+    "endMs": 56260,
+    "timestampMs": 56070,
+    "confidence": null
+  },
+  {
+    "text": " 12",
+    "startMs": 56260,
+    "endMs": 56560,
+    "timestampMs": 56410,
+    "confidence": null
+  },
+  {
+    "text": " al",
+    "startMs": 56560,
+    "endMs": 56900,
+    "timestampMs": 56730,
+    "confidence": null
+  },
+  {
+    "text": " 15",
+    "startMs": 56900,
+    "endMs": 57380,
+    "timestampMs": 57140,
+    "confidence": null
+  },
+  {
+    "text": "%",
+    "startMs": 57380,
+    "endMs": 57400,
+    "timestampMs": 57390,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 58040,
+    "endMs": 58160,
+    "timestampMs": 58100,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 58160,
+    "endMs": 58380,
+    "timestampMs": 58270,
+    "confidence": null
+  },
+  {
+    "text": " biodieselengas",
+    "startMs": 58380,
+    "endMs": 59300,
+    "timestampMs": 58840,
+    "confidence": null
+  },
+  {
+    "text": " oil",
+    "startMs": 59300,
+    "endMs": 59760,
+    "timestampMs": 59530,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 59760,
+    "endMs": 60140,
+    "timestampMs": 59950,
+    "confidence": null
+  },
+  {
+    "text": " 7",
+    "startMs": 60140,
+    "endMs": 60380,
+    "timestampMs": 60260,
+    "confidence": null
+  },
+  {
+    "text": ",5",
+    "startMs": 60380,
+    "endMs": 61120,
+    "timestampMs": 60750,
+    "confidence": null
+  },
+  {
+    "text": " al",
+    "startMs": 61120,
+    "endMs": 61300,
+    "timestampMs": 61210,
+    "confidence": null
+  },
+  {
+    "text": " 10",
+    "startMs": 61300,
+    "endMs": 61920,
+    "timestampMs": 61610,
+    "confidence": null
+  },
+  {
+    "text": "%.",
+    "startMs": 61920,
+    "endMs": 61940,
+    "timestampMs": 61930,
+    "confidence": null
+  },
+  {
+    "text": " Esto",
+    "startMs": 62900,
+    "endMs": 63220,
+    "timestampMs": 63060,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 63220,
+    "endMs": 63380,
+    "timestampMs": 63300,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 63380,
+    "endMs": 63620,
+    "timestampMs": 63500,
+    "confidence": null
+  },
+  {
+    "text": " algo",
+    "startMs": 63620,
+    "endMs": 63760,
+    "timestampMs": 63690,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 63760,
+    "endMs": 64140,
+    "timestampMs": 63950,
+    "confidence": null
+  },
+  {
+    "text": " Argentina",
+    "startMs": 64140,
+    "endMs": 64340,
+    "timestampMs": 64240,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 64340,
+    "endMs": 64620,
+    "timestampMs": 64480,
+    "confidence": null
+  },
+  {
+    "text": " inventando.",
+    "startMs": 64620,
+    "endMs": 64940,
+    "timestampMs": 64780,
+    "confidence": null
+  },
+  {
+    "text": " India",
+    "startMs": 65740,
+    "endMs": 66080,
+    "timestampMs": 65910,
+    "confidence": null
+  },
+  {
+    "text": " ya",
+    "startMs": 66080,
+    "endMs": 66340,
+    "timestampMs": 66210,
+    "confidence": null
+  },
+  {
+    "text": " usa",
+    "startMs": 66340,
+    "endMs": 66600,
+    "timestampMs": 66470,
+    "confidence": null
+  },
+  {
+    "text": " 20",
+    "startMs": 66600,
+    "endMs": 67100,
+    "timestampMs": 66850,
+    "confidence": null
+  },
+  {
+    "text": "%",
+    "startMs": 67100,
+    "endMs": 67120,
+    "timestampMs": 67110,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 67320,
+    "endMs": 67460,
+    "timestampMs": 67390,
+    "confidence": null
+  },
+  {
+    "text": " bioetanol",
+    "startMs": 67460,
+    "endMs": 67980,
+    "timestampMs": 67720,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 68000,
+    "endMs": 68160,
+    "timestampMs": 68080,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 68160,
+    "endMs": 68320,
+    "timestampMs": 68240,
+    "confidence": null
+  },
+  {
+    "text": " naftas",
+    "startMs": 68320,
+    "endMs": 68860,
+    "timestampMs": 68590,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 68860,
+    "endMs": 69100,
+    "timestampMs": 68980,
+    "confidence": null
+  },
+  {
+    "text": " Brasil",
+    "startMs": 69100,
+    "endMs": 69320,
+    "timestampMs": 69210,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 69320,
+    "endMs": 69480,
+    "timestampMs": 69400,
+    "confidence": null
+  },
+  {
+    "text": " Paraguay",
+    "startMs": 69480,
+    "endMs": 70160,
+    "timestampMs": 69820,
+    "confidence": null
+  },
+  {
+    "text": " llegan",
+    "startMs": 70160,
+    "endMs": 70420,
+    "timestampMs": 70290,
+    "confidence": null
+  },
+  {
+    "text": " al",
+    "startMs": 70420,
+    "endMs": 70660,
+    "timestampMs": 70540,
+    "confidence": null
+  },
+  {
+    "text": " 30",
+    "startMs": 70660,
+    "endMs": 71000,
+    "timestampMs": 70830,
+    "confidence": null
+  },
+  {
+    "text": "%.",
+    "startMs": 71340,
+    "endMs": 71360,
+    "timestampMs": 71350,
+    "confidence": null
+  },
+  {
+    "text": " Cada",
+    "startMs": 72160,
+    "endMs": 72380,
+    "timestampMs": 72270,
+    "confidence": null
+  },
+  {
+    "text": " litro",
+    "startMs": 72380,
+    "endMs": 72600,
+    "timestampMs": 72490,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 72600,
+    "endMs": 72740,
+    "timestampMs": 72670,
+    "confidence": null
+  },
+  {
+    "text": " biocombustible",
+    "startMs": 72740,
+    "endMs": 73500,
+    "timestampMs": 73120,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 73500,
+    "endMs": 73780,
+    "timestampMs": 73640,
+    "confidence": null
+  },
+  {
+    "text": " producimos",
+    "startMs": 73780,
+    "endMs": 74340,
+    "timestampMs": 74060,
+    "confidence": null
+  },
+  {
+    "text": " acá",
+    "startMs": 74340,
+    "endMs": 75180,
+    "timestampMs": 74760,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 75180,
+    "endMs": 75340,
+    "timestampMs": 75260,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 75340,
+    "endMs": 75700,
+    "timestampMs": 75520,
+    "confidence": null
+  },
+  {
+    "text": " litro",
+    "startMs": 75700,
+    "endMs": 76160,
+    "timestampMs": 75930,
+    "confidence": null
+  },
+  {
+    "text": " menos",
+    "startMs": 76160,
+    "endMs": 76360,
+    "timestampMs": 76260,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 76360,
+    "endMs": 76660,
+    "timestampMs": 76510,
+    "confidence": null
+  },
+  {
+    "text": " combustible",
+    "startMs": 76660,
+    "endMs": 77180,
+    "timestampMs": 76920,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 77180,
+    "endMs": 77500,
+    "timestampMs": 77340,
+    "confidence": null
+  },
+  {
+    "text": " tenemos",
+    "startMs": 77500,
+    "endMs": 77720,
+    "timestampMs": 77610,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 77720,
+    "endMs": 78000,
+    "timestampMs": 77860,
+    "confidence": null
+  },
+  {
+    "text": " comprar",
+    "startMs": 78000,
+    "endMs": 78000,
+    "timestampMs": 78000,
+    "confidence": null
+  },
+  {
+    "text": " afuera.",
+    "startMs": 78240,
+    "endMs": 78700,
+    "timestampMs": 78470,
+    "confidence": null
+  },
+  {
+    "text": " Se",
+    "startMs": 79460,
+    "endMs": 79720,
+    "timestampMs": 79590,
+    "confidence": null
+  },
+  {
+    "text": " trata",
+    "startMs": 79720,
+    "endMs": 79860,
+    "timestampMs": 79790,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 79860,
+    "endMs": 80120,
+    "timestampMs": 79990,
+    "confidence": null
+  },
+  {
+    "text": " producir",
+    "startMs": 80120,
+    "endMs": 80640,
+    "timestampMs": 80380,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 80640,
+    "endMs": 81080,
+    "timestampMs": 80860,
+    "confidence": null
+  },
+  {
+    "text": " energía",
+    "startMs": 81080,
+    "endMs": 81480,
+    "timestampMs": 81280,
+    "confidence": null
+  },
+  {
+    "text": " argentina,",
+    "startMs": 81480,
+    "endMs": 81960,
+    "timestampMs": 81720,
+    "confidence": null
+  },
+  {
+    "text": " generar",
+    "startMs": 82360,
+    "endMs": 82940,
+    "timestampMs": 82650,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 82940,
+    "endMs": 83340,
+    "timestampMs": 83140,
+    "confidence": null
+  },
+  {
+    "text": " trabajo",
+    "startMs": 83340,
+    "endMs": 83540,
+    "timestampMs": 83440,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 83540,
+    "endMs": 83640,
+    "timestampMs": 83590,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 83660,
+    "endMs": 83900,
+    "timestampMs": 83780,
+    "confidence": null
+  },
+  {
+    "text": " provincias",
+    "startMs": 83900,
+    "endMs": 84440,
+    "timestampMs": 84170,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 84440,
+    "endMs": 84680,
+    "timestampMs": 84560,
+    "confidence": null
+  },
+  {
+    "text": " depender",
+    "startMs": 84680,
+    "endMs": 85340,
+    "timestampMs": 85010,
+    "confidence": null
+  },
+  {
+    "text": " menos",
+    "startMs": 85340,
+    "endMs": 85500,
+    "timestampMs": 85420,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 85500,
+    "endMs": 85640,
+    "timestampMs": 85570,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 85640,
+    "endMs": 85900,
+    "timestampMs": 85770,
+    "confidence": null
+  },
+  {
+    "text": " combustibles",
+    "startMs": 85900,
+    "endMs": 86520,
+    "timestampMs": 86210,
+    "confidence": null
+  },
+  {
+    "text": " importados.",
+    "startMs": 86520,
+    "endMs": 86880,
+    "timestampMs": 86700,
+    "confidence": null
+  },
+  {
+    "text": " Lo",
+    "startMs": 87800,
+    "endMs": 87920,
+    "timestampMs": 87860,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 87920,
+    "endMs": 88240,
+    "timestampMs": 88080,
+    "confidence": null
+  },
+  {
+    "text": " parece",
+    "startMs": 88240,
+    "endMs": 88380,
+    "timestampMs": 88310,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 88380,
+    "endMs": 88580,
+    "timestampMs": 88480,
+    "confidence": null
+  },
+  {
+    "text": " discusión",
+    "startMs": 88580,
+    "endMs": 89280,
+    "timestampMs": 88930,
+    "confidence": null
+  },
+  {
+    "text": " técnica",
+    "startMs": 89280,
+    "endMs": 90020,
+    "timestampMs": 89650,
+    "confidence": null
+  },
+  {
+    "text": " también",
+    "startMs": 90020,
+    "endMs": 90740,
+    "timestampMs": 90380,
+    "confidence": null
+  },
+  {
+    "text": " define",
+    "startMs": 90740,
+    "endMs": 91420,
+    "timestampMs": 91080,
+    "confidence": null
+  },
+  {
+    "text": " dónde",
+    "startMs": 91420,
+    "endMs": 91680,
+    "timestampMs": 91550,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 91680,
+    "endMs": 91940,
+    "timestampMs": 91810,
+    "confidence": null
+  },
+  {
+    "text": " genera",
+    "startMs": 91940,
+    "endMs": 92520,
+    "timestampMs": 92230,
+    "confidence": null
+  },
+  {
+    "text": " trabajo,",
+    "startMs": 92520,
+    "endMs": 92880,
+    "timestampMs": 92700,
+    "confidence": null
+  },
+  {
+    "text": " qué",
+    "startMs": 93340,
+    "endMs": 93640,
+    "timestampMs": 93490,
+    "confidence": null
+  },
+  {
+    "text": " producimos",
+    "startMs": 93640,
+    "endMs": 94380,
+    "timestampMs": 94010,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 94380,
+    "endMs": 94660,
+    "timestampMs": 94520,
+    "confidence": null
+  },
+  {
+    "text": " cuánta",
+    "startMs": 94660,
+    "endMs": 95160,
+    "timestampMs": 94910,
+    "confidence": null
+  },
+  {
+    "text": " energía",
+    "startMs": 95160,
+    "endMs": 95980,
+    "timestampMs": 95570,
+    "confidence": null
+  },
+  {
+    "text": " podemos",
+    "startMs": 95980,
+    "endMs": 96440,
+    "timestampMs": 96210,
+    "confidence": null
+  },
+  {
+    "text": " hacer",
+    "startMs": 96440,
+    "endMs": 96700,
+    "timestampMs": 96570,
+    "confidence": null
+  },
+  {
+    "text": " acá.",
+    "startMs": 96700,
+    "endMs": 96760,
+    "timestampMs": 96730,
+    "confidence": null
+  }
+]

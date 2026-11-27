@@ -1,0 +1,22 @@
+{
+  "original": "original/grabacion.m4a",
+  "salida": "narracion-editada.wav",
+  "tramos": [
+    [2.08, 55.63],
+    [57.68, 66.48],
+    [84.55, 93.87],
+    [99.48, 106.77],
+    [110.96, 132.4]
+  ],
+  "descartado": [
+    "0,00 – 2,08: silencio y ruidos antes de empezar",
+    "55,63 – 57,68: arranque en falso de 'Llevar el bioetanol…'",
+    "66,48 – 84,55: dos tomas fallidas de 'No es algo que Argentina está inventando…'",
+    "93,87 – 99,48: arranque en falso de 'Cada litro de biocombustible que producimos…'",
+    "106,77 – 110,96: dos arranques en falso de 'Se trata de producir…'",
+    "132,40 – 134,21: silencio del final"
+  ],
+  "volumenLufs": -14,
+  "suavizarEses": 4.5,
+  "ruido": 8
+}

@@ -1,0 +1,78 @@
+{
+  "original": "original/grabacion.m4a",
+  "salida": "narracion-editada.wav",
+  "tramos": [
+    [3.7, 7.78],
+    [8.07, 8.75],
+    [8.83, 14.81],
+    [16.07, 17.33],
+    [18.3, 23.11],
+    [23.21, 23.78],
+    [23.92, 24.98],
+    [25.05, 26.47],
+    [31.83, 36.36],
+    [37.29, 44.08],
+    [44.44, 48.44],
+    [49.96, 51.63],
+    [68.5, 76.8],
+    [96.08, 100.41],
+    [100.7, 104.52],
+    [106.24, 111.47],
+    [123.11, 131.46],
+    [136.36, 139.15],
+    [140.12, 142.7],
+    [143.09, 146.13],
+    [146.6, 149.85],
+    [150.21, 156.41],
+    [157.54, 158.71],
+    [158.75, 160.34],
+    [167.32, 170.81],
+    [171.08, 173.88],
+    [173.98, 175.4],
+    [175.7, 177.03],
+    [178.02, 179.14],
+    [179.52, 181.21]
+  ],
+  "descartado": [
+    "0,00 – 3,30: silencio y un ruido antes de empezar",
+    "27,30 – 31,65: arranque en falso de 'La discusión es cómo se va…'",
+    "52,10 – 68,35: dos tomas de 'Porque el C15 atraviesa…' (la primera completa, la segunda trabada en 'conectar la producción'); queda la tercera",
+    "77,50 – 95,90: dos tomas fallidas de 'El C14, en cambio…' ('conexión… conexión…' e 'integración con el comercio…')",
+    "111,90 – 122,60: dos tomas cortadas de 'Si estos ramales no se recuperan…' (una termina en 'perder…', otra en 'Salta corre…')",
+    "132,30 – 136,10: parte de una pausa larga y un arranque en falso de 'Pensemos en un productor salteño que…'",
+    "160,70 – 167,20: primera toma de 'Es sobre cómo se conecta…' seguida del arranque en falso '¿Cómo hace para ser más?'; queda la repetición",
+    "182,00 – 184,64: silencio del final",
+    "Pausas, a pedido del usuario ('más dinámico'): npm run pausas -- audio/003-belgrano-cargas 0.22 --umbral -32 --margen 0.1. Toda pausa queda en unos 0,2 s y salen las respiraciones. Los tramos elegidos a mano están en tramosBase.",
+    "Sonido 'de estudio': sin reducción de ruido (fondo a −70 dB), ecualización medida contra la voz del 001 y proceso 'estudio' (expansor, compresión de radio, de-esser y agudos regenerados)."
+  ],
+  "volumenLufs": -14,
+  "suavizarEses": 2,
+  "ruido": 0,
+  "tramosBase": [
+    [3.3, 27.3],
+    [31.65, 52.1],
+    [68.35, 77.5],
+    [95.9, 104.95],
+    [106, 111.9],
+    [122.6, 132.3],
+    [136.1, 160.7],
+    [167.2, 182]
+  ],
+  "ecualizacion": {
+    "graves": [200, 8.5],
+    "bandas": [
+      [110, 4, 1],
+      [700, -4.5, 1.2],
+      [3800, 5, 1.2],
+      [6300, -6.5, 0.8],
+      [8500, 4, 0.8]
+    ],
+    "agudos": [7500, 6]
+  },
+  "estudio": {
+    "expansor": 12,
+    "compresion": "radio",
+    "deesser": 0.5,
+    "brillo": 1.5
+  }
+}

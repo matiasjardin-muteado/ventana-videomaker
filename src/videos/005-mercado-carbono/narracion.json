@@ -1,0 +1,1031 @@
+[
+  {
+    "text": " ¿Quién",
+    "startMs": 80,
+    "endMs": 540,
+    "timestampMs": 310,
+    "confidence": null
+  },
+  {
+    "text": " compra",
+    "startMs": 540,
+    "endMs": 780,
+    "timestampMs": 660,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 780,
+    "endMs": 1000,
+    "timestampMs": 890,
+    "confidence": null
+  },
+  {
+    "text": " tonelada",
+    "startMs": 1000,
+    "endMs": 1600,
+    "timestampMs": 1300,
+    "confidence": null
+  },
+  {
+    "text": " invisible?",
+    "startMs": 1600,
+    "endMs": 1800,
+    "timestampMs": 1700,
+    "confidence": null
+  },
+  {
+    "text": " Te",
+    "startMs": 2160,
+    "endMs": 2460,
+    "timestampMs": 2310,
+    "confidence": null
+  },
+  {
+    "text": " explico",
+    "startMs": 2460,
+    "endMs": 2840,
+    "timestampMs": 2650,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 2840,
+    "endMs": 2940,
+    "timestampMs": 2890,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 2940,
+    "endMs": 3140,
+    "timestampMs": 3040,
+    "confidence": null
+  },
+  {
+    "text": " minuto",
+    "startMs": 3140,
+    "endMs": 3440,
+    "timestampMs": 3290,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 3440,
+    "endMs": 3560,
+    "timestampMs": 3500,
+    "confidence": null
+  },
+  {
+    "text": " qué",
+    "startMs": 3560,
+    "endMs": 3740,
+    "timestampMs": 3650,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 3740,
+    "endMs": 4060,
+    "timestampMs": 3900,
+    "confidence": null
+  },
+  {
+    "text": " trata",
+    "startMs": 4060,
+    "endMs": 4240,
+    "timestampMs": 4150,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 4240,
+    "endMs": 4640,
+    "timestampMs": 4440,
+    "confidence": null
+  },
+  {
+    "text": " proyecto",
+    "startMs": 4640,
+    "endMs": 4840,
+    "timestampMs": 4740,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 4840,
+    "endMs": 5080,
+    "timestampMs": 4960,
+    "confidence": null
+  },
+  {
+    "text": " mercados",
+    "startMs": 5080,
+    "endMs": 5440,
+    "timestampMs": 5260,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 5440,
+    "endMs": 5840,
+    "timestampMs": 5640,
+    "confidence": null
+  },
+  {
+    "text": " carbono.",
+    "startMs": 5840,
+    "endMs": 5860,
+    "timestampMs": 5850,
+    "confidence": null
+  },
+  {
+    "text": " Producir",
+    "startMs": 6500,
+    "endMs": 6900,
+    "timestampMs": 6700,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 6900,
+    "endMs": 7180,
+    "timestampMs": 7040,
+    "confidence": null
+  },
+  {
+    "text": " consumir",
+    "startMs": 7180,
+    "endMs": 7620,
+    "timestampMs": 7400,
+    "confidence": null
+  },
+  {
+    "text": " genera",
+    "startMs": 7620,
+    "endMs": 8060,
+    "timestampMs": 7840,
+    "confidence": null
+  },
+  {
+    "text": " gases",
+    "startMs": 8060,
+    "endMs": 8240,
+    "timestampMs": 8150,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 8240,
+    "endMs": 8620,
+    "timestampMs": 8430,
+    "confidence": null
+  },
+  {
+    "text": " efecto",
+    "startMs": 8620,
+    "endMs": 8820,
+    "timestampMs": 8720,
+    "confidence": null
+  },
+  {
+    "text": " invernadero:",
+    "startMs": 8820,
+    "endMs": 9520,
+    "timestampMs": 9170,
+    "confidence": null
+  },
+  {
+    "text": " nuestra",
+    "startMs": 9900,
+    "endMs": 10100,
+    "timestampMs": 10000,
+    "confidence": null
+  },
+  {
+    "text": " huella",
+    "startMs": 10100,
+    "endMs": 10380,
+    "timestampMs": 10240,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 10380,
+    "endMs": 10740,
+    "timestampMs": 10560,
+    "confidence": null
+  },
+  {
+    "text": " carbono.",
+    "startMs": 10740,
+    "endMs": 10780,
+    "timestampMs": 10760,
+    "confidence": null
+  },
+  {
+    "text": " Primero,",
+    "startMs": 11460,
+    "endMs": 11800,
+    "timestampMs": 11630,
+    "confidence": null
+  },
+  {
+    "text": " hay",
+    "startMs": 12000,
+    "endMs": 12120,
+    "timestampMs": 12060,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 12120,
+    "endMs": 12360,
+    "timestampMs": 12240,
+    "confidence": null
+  },
+  {
+    "text": " reducir",
+    "startMs": 12360,
+    "endMs": 12760,
+    "timestampMs": 12560,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 12760,
+    "endMs": 12960,
+    "timestampMs": 12860,
+    "confidence": null
+  },
+  {
+    "text": " emisiones.",
+    "startMs": 12960,
+    "endMs": 13520,
+    "timestampMs": 13240,
+    "confidence": null
+  },
+  {
+    "text": " Después,",
+    "startMs": 14060,
+    "endMs": 14460,
+    "timestampMs": 14260,
+    "confidence": null
+  },
+  {
+    "text": " compensar",
+    "startMs": 14800,
+    "endMs": 15300,
+    "timestampMs": 15050,
+    "confidence": null
+  },
+  {
+    "text": " parte",
+    "startMs": 15300,
+    "endMs": 15460,
+    "timestampMs": 15380,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 15460,
+    "endMs": 15600,
+    "timestampMs": 15530,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 15600,
+    "endMs": 15760,
+    "timestampMs": 15680,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 15760,
+    "endMs": 16100,
+    "timestampMs": 15930,
+    "confidence": null
+  },
+  {
+    "text": " todavía",
+    "startMs": 16100,
+    "endMs": 16360,
+    "timestampMs": 16230,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 16360,
+    "endMs": 16760,
+    "timestampMs": 16560,
+    "confidence": null
+  },
+  {
+    "text": " podemos",
+    "startMs": 16760,
+    "endMs": 17200,
+    "timestampMs": 16980,
+    "confidence": null
+  },
+  {
+    "text": " evitar.",
+    "startMs": 17200,
+    "endMs": 17200,
+    "timestampMs": 17200,
+    "confidence": null
+  },
+  {
+    "text": " ¿Cómo?",
+    "startMs": 17800,
+    "endMs": 17980,
+    "timestampMs": 17890,
+    "confidence": null
+  },
+  {
+    "text": " Con",
+    "startMs": 18480,
+    "endMs": 18800,
+    "timestampMs": 18640,
+    "confidence": null
+  },
+  {
+    "text": " proyectos",
+    "startMs": 18800,
+    "endMs": 19180,
+    "timestampMs": 18990,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 19180,
+    "endMs": 19340,
+    "timestampMs": 19260,
+    "confidence": null
+  },
+  {
+    "text": " evitan",
+    "startMs": 19340,
+    "endMs": 19780,
+    "timestampMs": 19560,
+    "confidence": null
+  },
+  {
+    "text": " emisiones",
+    "startMs": 19780,
+    "endMs": 20260,
+    "timestampMs": 20020,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 20260,
+    "endMs": 20540,
+    "timestampMs": 20400,
+    "confidence": null
+  },
+  {
+    "text": " capturan",
+    "startMs": 20540,
+    "endMs": 21120,
+    "timestampMs": 20830,
+    "confidence": null
+  },
+  {
+    "text": " gases:",
+    "startMs": 21120,
+    "endMs": 21480,
+    "timestampMs": 21300,
+    "confidence": null
+  },
+  {
+    "text": " bosques,",
+    "startMs": 21700,
+    "endMs": 22240,
+    "timestampMs": 21970,
+    "confidence": null
+  },
+  {
+    "text": " suelos,",
+    "startMs": 22440,
+    "endMs": 23020,
+    "timestampMs": 22730,
+    "confidence": null
+  },
+  {
+    "text": " residuos",
+    "startMs": 23260,
+    "endMs": 23620,
+    "timestampMs": 23440,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 23620,
+    "endMs": 23920,
+    "timestampMs": 23770,
+    "confidence": null
+  },
+  {
+    "text": " energía",
+    "startMs": 23920,
+    "endMs": 24360,
+    "timestampMs": 24140,
+    "confidence": null
+  },
+  {
+    "text": " limpia.",
+    "startMs": 24360,
+    "endMs": 24500,
+    "timestampMs": 24430,
+    "confidence": null
+  },
+  {
+    "text": " Un",
+    "startMs": 25020,
+    "endMs": 25300,
+    "timestampMs": 25160,
+    "confidence": null
+  },
+  {
+    "text": " experto",
+    "startMs": 25300,
+    "endMs": 25700,
+    "timestampMs": 25500,
+    "confidence": null
+  },
+  {
+    "text": " verifica",
+    "startMs": 25700,
+    "endMs": 26220,
+    "timestampMs": 25960,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 26220,
+    "endMs": 26760,
+    "timestampMs": 26490,
+    "confidence": null
+  },
+  {
+    "text": " resultados",
+    "startMs": 26760,
+    "endMs": 27040,
+    "timestampMs": 26900,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 27040,
+    "endMs": 27220,
+    "timestampMs": 27130,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 27220,
+    "endMs": 27440,
+    "timestampMs": 27330,
+    "confidence": null
+  },
+  {
+    "text": " estándar",
+    "startMs": 27440,
+    "endMs": 27860,
+    "timestampMs": 27650,
+    "confidence": null
+  },
+  {
+    "text": " emite",
+    "startMs": 27860,
+    "endMs": 28220,
+    "timestampMs": 28040,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 28220,
+    "endMs": 28460,
+    "timestampMs": 28340,
+    "confidence": null
+  },
+  {
+    "text": " créditos.",
+    "startMs": 28460,
+    "endMs": 28840,
+    "timestampMs": 28650,
+    "confidence": null
+  },
+  {
+    "text": " Cada",
+    "startMs": 29460,
+    "endMs": 29740,
+    "timestampMs": 29600,
+    "confidence": null
+  },
+  {
+    "text": " crédito",
+    "startMs": 29740,
+    "endMs": 30320,
+    "timestampMs": 30030,
+    "confidence": null
+  },
+  {
+    "text": " representa",
+    "startMs": 30320,
+    "endMs": 30760,
+    "timestampMs": 30540,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 30760,
+    "endMs": 30980,
+    "timestampMs": 30870,
+    "confidence": null
+  },
+  {
+    "text": " tonelada",
+    "startMs": 30980,
+    "endMs": 31400,
+    "timestampMs": 31190,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 31400,
+    "endMs": 31540,
+    "timestampMs": 31470,
+    "confidence": null
+  },
+  {
+    "text": " dióxido",
+    "startMs": 31540,
+    "endMs": 32000,
+    "timestampMs": 31770,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 32000,
+    "endMs": 32380,
+    "timestampMs": 32190,
+    "confidence": null
+  },
+  {
+    "text": " carbono",
+    "startMs": 32380,
+    "endMs": 32720,
+    "timestampMs": 32550,
+    "confidence": null
+  },
+  {
+    "text": " equivalente",
+    "startMs": 32720,
+    "endMs": 33240,
+    "timestampMs": 32980,
+    "confidence": null
+  },
+  {
+    "text": " evitada,",
+    "startMs": 33240,
+    "endMs": 33860,
+    "timestampMs": 33550,
+    "confidence": null
+  },
+  {
+    "text": " reducida",
+    "startMs": 34060,
+    "endMs": 34460,
+    "timestampMs": 34260,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 34460,
+    "endMs": 34700,
+    "timestampMs": 34580,
+    "confidence": null
+  },
+  {
+    "text": " retirada.",
+    "startMs": 34700,
+    "endMs": 34960,
+    "timestampMs": 34830,
+    "confidence": null
+  },
+  {
+    "text": " Empresas",
+    "startMs": 35560,
+    "endMs": 36000,
+    "timestampMs": 35780,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 36000,
+    "endMs": 36320,
+    "timestampMs": 36160,
+    "confidence": null
+  },
+  {
+    "text": " países",
+    "startMs": 36320,
+    "endMs": 36600,
+    "timestampMs": 36460,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 36600,
+    "endMs": 36840,
+    "timestampMs": 36720,
+    "confidence": null
+  },
+  {
+    "text": " metas",
+    "startMs": 36840,
+    "endMs": 37060,
+    "timestampMs": 36950,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 37060,
+    "endMs": 37260,
+    "timestampMs": 37160,
+    "confidence": null
+  },
+  {
+    "text": " reducción",
+    "startMs": 37260,
+    "endMs": 37860,
+    "timestampMs": 37560,
+    "confidence": null
+  },
+  {
+    "text": " compran",
+    "startMs": 37860,
+    "endMs": 38180,
+    "timestampMs": 38020,
+    "confidence": null
+  },
+  {
+    "text": " esos",
+    "startMs": 38180,
+    "endMs": 38500,
+    "timestampMs": 38340,
+    "confidence": null
+  },
+  {
+    "text": " créditos.",
+    "startMs": 38500,
+    "endMs": 39060,
+    "timestampMs": 38780,
+    "confidence": null
+  },
+  {
+    "text": " Por",
+    "startMs": 39240,
+    "endMs": 39420,
+    "timestampMs": 39330,
+    "confidence": null
+  },
+  {
+    "text": " normas,",
+    "startMs": 39420,
+    "endMs": 39860,
+    "timestampMs": 39640,
+    "confidence": null
+  },
+  {
+    "text": " exigencias",
+    "startMs": 40160,
+    "endMs": 40720,
+    "timestampMs": 40440,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 40720,
+    "endMs": 40880,
+    "timestampMs": 40800,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 40880,
+    "endMs": 41120,
+    "timestampMs": 41000,
+    "confidence": null
+  },
+  {
+    "text": " mercados",
+    "startMs": 41120,
+    "endMs": 41520,
+    "timestampMs": 41320,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 41520,
+    "endMs": 41840,
+    "timestampMs": 41680,
+    "confidence": null
+  },
+  {
+    "text": " compromisos",
+    "startMs": 41840,
+    "endMs": 42420,
+    "timestampMs": 42130,
+    "confidence": null
+  },
+  {
+    "text": " ambientales.",
+    "startMs": 42420,
+    "endMs": 42900,
+    "timestampMs": 42660,
+    "confidence": null
+  },
+  {
+    "text": " Los",
+    "startMs": 43520,
+    "endMs": 43840,
+    "timestampMs": 43680,
+    "confidence": null
+  },
+  {
+    "text": " proyectos",
+    "startMs": 43840,
+    "endMs": 44240,
+    "timestampMs": 44040,
+    "confidence": null
+  },
+  {
+    "text": " venden",
+    "startMs": 44240,
+    "endMs": 44660,
+    "timestampMs": 44450,
+    "confidence": null
+  },
+  {
+    "text": " reducciones",
+    "startMs": 44660,
+    "endMs": 45040,
+    "timestampMs": 44850,
+    "confidence": null
+  },
+  {
+    "text": " verificadas",
+    "startMs": 45280,
+    "endMs": 45880,
+    "timestampMs": 45580,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 45880,
+    "endMs": 46120,
+    "timestampMs": 46000,
+    "confidence": null
+  },
+  {
+    "text": " reciben",
+    "startMs": 46120,
+    "endMs": 46460,
+    "timestampMs": 46290,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 46460,
+    "endMs": 46580,
+    "timestampMs": 46520,
+    "confidence": null
+  },
+  {
+    "text": " pago.",
+    "startMs": 46580,
+    "endMs": 46960,
+    "timestampMs": 46770,
+    "confidence": null
+  },
+  {
+    "text": " Ese",
+    "startMs": 47180,
+    "endMs": 47540,
+    "timestampMs": 47360,
+    "confidence": null
+  },
+  {
+    "text": " intercambio",
+    "startMs": 47540,
+    "endMs": 48060,
+    "timestampMs": 47800,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 48060,
+    "endMs": 48200,
+    "timestampMs": 48130,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 48200,
+    "endMs": 48560,
+    "timestampMs": 48380,
+    "confidence": null
+  },
+  {
+    "text": " mercado",
+    "startMs": 48560,
+    "endMs": 48740,
+    "timestampMs": 48650,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 48740,
+    "endMs": 49140,
+    "timestampMs": 48940,
+    "confidence": null
+  },
+  {
+    "text": " carbono.",
+    "startMs": 49140,
+    "endMs": 49460,
+    "timestampMs": 49300,
+    "confidence": null
+  },
+  {
+    "text": " Una",
+    "startMs": 49760,
+    "endMs": 50000,
+    "timestampMs": 49880,
+    "confidence": null
+  },
+  {
+    "text": " vez",
+    "startMs": 50000,
+    "endMs": 50240,
+    "timestampMs": 50120,
+    "confidence": null
+  },
+  {
+    "text": " usado,",
+    "startMs": 50240,
+    "endMs": 50660,
+    "timestampMs": 50450,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 50860,
+    "endMs": 51100,
+    "timestampMs": 50980,
+    "confidence": null
+  },
+  {
+    "text": " crédito",
+    "startMs": 51100,
+    "endMs": 51280,
+    "timestampMs": 51190,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 51440,
+    "endMs": 51700,
+    "timestampMs": 51570,
+    "confidence": null
+  },
+  {
+    "text": " puede",
+    "startMs": 51700,
+    "endMs": 51980,
+    "timestampMs": 51840,
+    "confidence": null
+  },
+  {
+    "text": " volver",
+    "startMs": 51980,
+    "endMs": 52220,
+    "timestampMs": 52100,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 52220,
+    "endMs": 52400,
+    "timestampMs": 52310,
+    "confidence": null
+  },
+  {
+    "text": " contarse.",
+    "startMs": 52400,
+    "endMs": 52980,
+    "timestampMs": 52690,
+    "confidence": null
+  },
+  {
+    "text": " Hoy,",
+    "startMs": 53380,
+    "endMs": 53520,
+    "timestampMs": 53450,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 53720,
+    "endMs": 54140,
+    "timestampMs": 53930,
+    "confidence": null
+  },
+  {
+    "text": " proyecto",
+    "startMs": 54140,
+    "endMs": 54320,
+    "timestampMs": 54230,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 54320,
+    "endMs": 54480,
+    "timestampMs": 54400,
+    "confidence": null
+  },
+  {
+    "text": " ley",
+    "startMs": 54480,
+    "endMs": 54640,
+    "timestampMs": 54560,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 54640,
+    "endMs": 54920,
+    "timestampMs": 54780,
+    "confidence": null
+  },
+  {
+    "text": " debate",
+    "startMs": 54920,
+    "endMs": 55160,
+    "timestampMs": 55040,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 55160,
+    "endMs": 55260,
+    "timestampMs": 55210,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 55260,
+    "endMs": 55480,
+    "timestampMs": 55370,
+    "confidence": null
+  },
+  {
+    "text": " Senado",
+    "startMs": 55480,
+    "endMs": 55780,
+    "timestampMs": 55630,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 55780,
+    "endMs": 55880,
+    "timestampMs": 55830,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 55880,
+    "endMs": 56020,
+    "timestampMs": 55950,
+    "confidence": null
+  },
+  {
+    "text": " Nación",
+    "startMs": 56020,
+    "endMs": 56700,
+    "timestampMs": 56360,
+    "confidence": null
+  },
+  {
+    "text": " Argentina.",
+    "startMs": 56700,
+    "endMs": 56800,
+    "timestampMs": 56750,
+    "confidence": null
+  }
+]
