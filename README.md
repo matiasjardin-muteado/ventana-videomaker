@@ -1,6 +1,6 @@
-# Ventana Videomaker
+# Ventana Video Maker
 
-Producí y editá videos explicativos de Muteado desde una conversación con
+Una herramienta de Pragmato, desarrollada para Muteado. Producí y editá videos desde una conversación con
 **Codex o Claude Code**. Pedile al agente que prepare el video de revisión y
 te pase la ruta del MP4.
 
@@ -12,9 +12,9 @@ el proyecto, abrí el HTML desde la carpeta de documentación.
 
 ### Primer video
 
-La primera práctica es crear un video desde cero a partir de una noticia.
-Traé una fuente, dos hechos confirmados y una idea de a quién le importa.
-Durante el taller escribís el guion y dirigís la producción por chat.
+La capacitación empieza con la instalación y el uso del chat. Después
+trabajás el guion, hacés un primer video desde cero, corregís el montaje y
+combinás una toma a cámara con animación y gráficos.
 
 ## Preparación
 
