@@ -51,10 +51,12 @@ la vista previa del navegador. Responder siempre en español.
    con `export default` del componente que los registra. Aparece solo en la
    vista previa.
 
-## Nivel visual que se espera
+## Criterios y estilos de referencia
 
-El usuario rechazó un primer borrador de "títulos grandes, íconos genéricos y
-tarjetas". Lo que pide es infografía documental animada:
+Elegí el tratamiento visual según la historia. Las reglas de logo se describen
+en [Marca Muteado](../presets/muteado/marca.md). Los ejemplos de abajo enseñan
+cómo resolver infografía documental y collage. Aplicá las técnicas que ayuden
+al formato elegido.
 
 - Objetos reconocibles y detallados (una planta industrial tiene silos,
   torres, chimeneas, cañerías, tanques), no tres rectángulos y dos círculos.
@@ -101,9 +103,9 @@ tarjetas". Lo que pide es infografía documental animada:
   `fotos/<NNN>/fuentes.json`. Si una foto muestra un lugar concreto, verificar
   que lo sea y decir cuál es; si no, "foto ilustrativa".
 - El papel se mueve "en dos" (`enDos`) y la cámara a 30 fps.
-- Logo chico de Muteado durante el video: `SelloMuteado` (alterna imagotipo e
-  isotipo, cambia de lugar en cada escena). Zona libre de Instagram: `ZONA` en
-  `medidas.ts` del 004.
+- Si el formato usa un sello durante el video, `SelloMuteado` permite
+  elegir imagotipo o isotipo. Retiralo antes de mostrar otro logo de marca.
+  Zona libre de Instagram: `ZONA` en `medidas.ts` del 004.
 - Estaciones de servicio: estética YPF real y contextual, nunca como sponsor
   ni en el cierre.
 

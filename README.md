@@ -1,10 +1,22 @@
 # Ventana Videomaker
 
 Producí y editá videos explicativos de Muteado desde una conversación con
-**Codex o Claude Code**. Remotion abre la vista previa en tu navegador y exporta
-el MP4 en tu computadora.
+**Codex o Claude Code**. Pedile al agente que prepare el video de revisión y
+te pase la ruta del MP4.
 
-## Primer video
+## Capacitación del equipo
+
+[Descargá la capacitación en HTML](docs/capacitacion.html) y abrila en tu
+navegador. Desde GitHub, usá el botón de descarga del archivo. Si ya clonaste
+el proyecto, abrí el HTML desde la carpeta de documentación.
+
+### Primer video
+
+La primera práctica es crear un video desde cero a partir de una noticia.
+Traé una fuente, dos hechos confirmados y una idea de a quién le importa.
+Durante el taller escribís el guion y dirigís la producción por chat.
+
+## Preparación
 
 1. Aceptá la invitación al repositorio en GitHub. Instalá [Git](https://git-scm.com/downloads),
    [Node.js 24 LTS](https://nodejs.org/en/download) y el agente que ya usás,
@@ -20,27 +32,18 @@ el MP4 en tu computadora.
    npm ci
    ```
 
-3. Abrí esa carpeta en el agente, por ejemplo con su extensión en VS Code.
-   Pegá este pedido. Si quedó pendiente la instalación, el agente puede
-   ejecutar `npm ci` desde la misma carpeta.
-
-   > Abrí la composición Biocombustibles en Remotion Studio. Mostrame qué
-   > hacen el guion y los tiempos de la primera escena. Ayudame a cambiar un
-   > rótulo conservando la locución. Revisá la escena y exportá la prueba de
-   > los primeros tres segundos a out/prueba.mp4.
-
-   El agente puede abrir Studio con `npm run dev` y exportar la prueba con
-   `npm run render -- Biocombustibles out/prueba.mp4 --frames=0-89`. Para
-   exportar el video completo, se omite el rango de frames. La primera vista
-   previa o exportación puede descargar el navegador de Remotion.
+3. Abrí esa carpeta en el agente. Si quedó pendiente la instalación, pedile
+   que ejecute `npm ci` desde la carpeta. En la capacitación, completá
+   la ficha y copiá el pedido de **Guion** al chat.
 
 ## Crear y aprender desde el chat
 
-Para un video nuevo, pasale al agente un tema, material y referencias. Pedile
-que use la ficha de [presets](presets/README.md), que te muestre el storyboard
-antes de animar y que abra la vista previa para revisar. Hay seis videos editables,
-ilustraciones, componentes, sonido, presets y herramientas en
-[el catálogo](docs/herramientas.md).
+Para un video nuevo, pasale al agente el tema, fuentes, material y referencias
+de estilo. Aprobá el guion, la voz y el storyboard. Después pedile un MP4 de
+revisión. Podés elegir un [preset](presets/README.md) o explorar otro formato.
+Cada video de Muteado lleva el logo oficial, con una sola versión visible por
+cuadro. Hay seis videos editables, ilustraciones, componentes, sonido, presets
+y herramientas en [el catálogo](docs/herramientas.md).
 
 Guardá tus preferencias, aprendizajes y skills personales con la
 [guía de personalización y actualizaciones](docs/tu-agente.md). La guía también
