@@ -6,35 +6,12 @@ te pase la ruta del MP4.
 
 ## Capacitación del equipo
 
-[Descargá la capacitación en HTML](docs/capacitacion.html) y abrila en tu
-navegador. Desde GitHub, usá el botón de descarga del archivo. Si ya clonaste
-el proyecto, abrí el HTML desde la carpeta de documentación.
+Abrí Codex o Claude Code en tu computadora, iniciá sesión y pegá este pedido.
 
-### Primer video
+> Instalá Ventana Video Maker en mi computadora desde https://github.com/matiasjardin-muteado/ventana-videomaker. Descargá el proyecto en una carpeta nueva o usá mi copia local si ya la tengo. Si Git no está disponible, descargá y descomprimí el ZIP de GitHub. Verificá que esté disponible Node.js 24 e instalalo si falta. Leé AGENTS.md, ejecutá npm ci en la carpeta del proyecto y abrí docs/capacitacion.html en mi navegador. Decime cuando esté listo para hacer mi primer video. Si necesitás que intervenga, indicame el paso concreto.
 
-La capacitación empieza con la instalación y el uso del chat. Después
-trabajás el guion, hacés un primer video desde cero, corregís el montaje y
-combinás una toma a cámara con animación y gráficos.
-
-## Preparación
-
-1. Aceptá la invitación al repositorio en GitHub. Instalá [Git](https://git-scm.com/downloads),
-   [Node.js 24 LTS](https://nodejs.org/en/download) y el agente que ya usás,
-   [Codex](https://learn.chatgpt.com/docs/codex/ide) o
-   [Claude Code](https://code.claude.com/docs/en/quickstart). Iniciá sesión con
-   tu propia cuenta. También podés clonar el repositorio con GitHub Desktop.
-2. Si usás la terminal, cloná el proyecto con tu cuenta de GitHub y entrá a la
-   carpeta.
-
-   ```sh
-   git clone https://github.com/matiasjardin-muteado/ventana-videomaker.git
-   cd ventana-videomaker
-   npm ci
-   ```
-
-3. Abrí esa carpeta en el agente. Si quedó pendiente la instalación, pedile
-   que ejecute `npm ci` desde la carpeta. En la capacitación, completá
-   la ficha y copiá el pedido de **Guion** al chat.
+Cuando termine, usá la [guía de capacitación](docs/capacitacion.html) para
+elegir tu gancho, hacer un video propio y revisar el primer corte.
 
 ## Crear y aprender desde el chat
 
