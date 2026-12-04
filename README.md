@@ -6,18 +6,21 @@ te pase la ruta del MP4.
 
 ## Capacitación del equipo
 
-Abrí Codex o Claude Code en tu computadora, iniciá sesión y pegá este pedido.
+En **Documentos**, creá una carpeta vacía llamada **Ventana Video Maker**.
+Abrila en Codex desde la aplicación de ChatGPT en tu computadora y pegá este
+pedido en una conversación de esa carpeta.
 
-> Instalá Ventana Video Maker en mi computadora desde https://github.com/matiasjardin-muteado/ventana-videomaker. Descargá el proyecto en una carpeta nueva o usá mi copia local si ya la tengo. Si Git no está disponible, descargá y descomprimí el ZIP de GitHub. Verificá que esté disponible Node.js 24 e instalalo si falta. Leé AGENTS.md, ejecutá npm ci en la carpeta del proyecto y abrí docs/capacitacion.html en mi navegador. Decime cuando esté listo para hacer mi primer video. Si necesitás que intervenga, indicame el paso concreto.
+> Descargá Ventana Video Maker desde https://github.com/matiasjardin-muteado/ventana-videomaker y poné sus archivos en la carpeta que tengo abierta. Instalá lo que haga falta para crear mi primer video. Avisame cuando esté todo listo. Si necesitás que toque un botón o haga algo, decímelo de a un paso.
 
-Cuando termine, usá la [guía de capacitación](docs/capacitacion.html) para
-elegir tu gancho, hacer un video propio y revisar el primer corte.
+La guía de capacitación del equipo está en [AVANC3 → Capacitación](https://avanc3.pragmato.com.ar/capacitacion?organization=1). Iniciá sesión con tu cuenta de Muteado para abrirla.
 
 ## Crear y aprender desde el chat
 
 Para un video nuevo, pasale al agente el tema, fuentes, material y referencias
 de estilo. Aprobá el guion, la voz y el storyboard. Después pedile un MP4 de
 revisión. Podés elegir un [preset](presets/README.md) o explorar otro formato.
+Si necesitás locución, escuchá las muestras en la guía o usá el
+[catálogo de voces locales](docs/voces.md).
 Cada video de Muteado lleva el logo oficial, con una sola versión visible por
 cuadro. Hay seis videos editables, ilustraciones, componentes, sonido, presets
 y herramientas en [el catálogo](docs/herramientas.md).

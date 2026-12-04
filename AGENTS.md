@@ -23,6 +23,9 @@ español. La salida habitual es MP4 vertical de 1080 × 1920 a 30 fps.
    apertura. Si ya hay locución aprobada, conservá su texto y grabación.
    Cerrá el guion, la voz y el
    storyboard con la persona antes de animar.
+   Para elegir o generar una locución, consultá [Voces](docs/voces.md). Priorizá
+   una voz real, después una voz de IA paga autorizada y después el catálogo local
+   gratuito. Si la persona elige un preset local, usá `scripts/voz/narrar.py`.
 2. Reutilizá `src/componentes/`, `src/diseno/` y `src/ilustraciones/`.
    Poné el video en su propia carpeta de `src/videos/` y sus medios en
    `public/`. El `index.tsx` de cada video se registra automáticamente.
